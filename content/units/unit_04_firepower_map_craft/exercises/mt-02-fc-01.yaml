@@ -1,0 +1,49 @@
+exercise_id: "mt-02-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.linear_control_measures"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "map-traces"
+  - "control-measures"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-08"
+  notes: "Confirm any CAF APP-6(C)/(D) linear control-measure updates superseding 2002 B-GL-331-003 (V-08)."
+prompt_i18n:
+  en: "Review standard CAF linear control measures and defensive position graphics for platoon/section traces."
+payload:
+  cards:
+    - card_id: "cm-flot-feba"
+      front_i18n:
+        en: "FLOT vs. FEBA Graphic Colours"
+      back_i18n:
+        en: "FLOT (Forward Line of Own Troops) is drawn in BLUE. FEBA (Forward Edge of the Battle Area) is drawn in BLACK (RED for enemy FEBA)."
+    - card_id: "cm-pl-ld"
+      front_i18n:
+        en: "Phase / Report Line (PL) & Line of Departure (LD)"
+      back_i18n:
+        en: "PL = BLACK line with code word at BOTH ends; units report crossing and do NOT halt unless ordered. LD = a Phase Line marked 'LD'."
+    - card_id: "cm-boundaries"
+      front_i18n:
+        en: "Lateral Boundaries (Solid vs. Dashed)"
+      back_i18n:
+        en: "Drawn in BLACK with the echelon size indicator along the line. Solid = present boundary; Dashed = planned or on-order boundary."
+    - card_id: "cm-def-oval"
+      front_i18n:
+        en: "Defensive Position Oval"
+      back_i18n:
+        en: "Drawn in affiliation colour with a gap on the side AWAY from the enemy containing the unit size indicator in BLACK."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Two high-frequency mistakes to avoid: Phase Lines never imply an automatic halt (report crossing only unless ordered), and a Defensive Position oval puts the unit-size gap on the side AWAY from the enemy."
+asset_refs: []
+is_active: true

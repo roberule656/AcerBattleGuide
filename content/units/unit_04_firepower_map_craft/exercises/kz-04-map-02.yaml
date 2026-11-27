@@ -1,0 +1,56 @@
+exercise_id: "kz-04-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.map_identify_key_terrain_overwatch"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "map-identify"
+  - "key-terrain"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "Key Terrain identification on neutral Sector Delta; CAF KT hatch SOP tracked under V-09."
+prompt_i18n:
+  en: "Tap the Sector Delta feature that represents Key Terrain (KT) offering concealed observation and fire dominance over the Cedar Flats Defile."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "With Granite Gorge Bridge designated as Vital Ground (VG), identify the concealed elevated feature giving a marked tactical advantage (Key Terrain) to dominate both the bridge exit and Cedar Flats Defile by interlocking fire."
+  candidate_regions:
+    - region_id: "reg_east_spur"
+      label_i18n:
+        en: "East Timbered Spur (Concealed Overwatching Ridge)"
+      center: { x: 0.78, y: 0.50 }
+      radius: 0.12
+    - region_id: "reg_bare_peak"
+      label_i18n:
+        en: "Bare Peak 310 (Off-Axis Exposed Peak)"
+      center: { x: 0.16, y: 0.20 }
+      radius: 0.12
+    - region_id: "reg_north_ravine"
+      label_i18n:
+        en: "North Ravine (Sunken Dead-Ground Gully)"
+      center: { x: 0.44, y: 0.44 }
+      radius: 0.10
+    - region_id: "reg_cedar_flats"
+      label_i18n:
+        en: "Cedar Flats Defile (Low Open Approach Bowl)"
+      center: { x: 0.52, y: 0.58 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_east_spur"
+  model_callout_i18n:
+    en: "East Timbered Spur provides concealed observation and direct-fire dominance across Cedar Flats Defile and Granite Gorge Bridge, making it classic Key Terrain (KT) supporting control of VG."
+explanation_i18n:
+  en: "Key Terrain (KT) gives a marked tactical advantage to whoever holds or dominates it. Concealed timbered spurs overlooking the main defile let your platoon control Vital Ground by fire without sitting exposed on the bridge itself."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

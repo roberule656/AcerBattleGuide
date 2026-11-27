@@ -54,8 +54,22 @@ test('Content repository validates cleanly and builds a queryable SQLite content
   const errors = issues.filter((i) => i.severity === 'error');
   assert.equal(errors.length, 0, `Unexpected validation errors: ${JSON.stringify(errors)}`);
   assert.ok(bundle, 'Expected valid bundle');
-  assert.ok(bundle.units.length >= 3, 'Expected MVP Units 1-3');
-  assert.ok(bundle.exercises.length >= 10, 'Expected seeded Unit 1 exercises');
+  assert.ok(bundle.units.length >= 4, 'Expected Units 1-4');
+  assert.ok(bundle.exercises.length >= 150, 'Expected Units 1-4 exercises');
+
+  const exerciseTypes = new Set(bundle.exercises.map((e) => e.exercise_type));
+  assert.ok(exerciseTypes.has('map_place_symbol'), 'Expected Phase 2 map_place_symbol exercise');
+  assert.ok(exerciseTypes.has('map_trace_draw'), 'Expected Phase 2 map_trace_draw exercise');
+  assert.ok(exerciseTypes.has('map_draw_arc_zone'), 'Expected Phase 2 map_draw_arc_zone exercise');
+
+  const gateIds = new Set([
+    ...bundle.skill_nodes.flatMap((n) => n.verification.gate_ids),
+    ...bundle.lessons.flatMap((l) => l.verification.gate_ids),
+    ...bundle.exercises.flatMap((e) => e.verification.gate_ids),
+  ]);
+  for (const gate of ['V-06', 'V-07', 'V-08', 'V-09']) {
+    assert.ok(gateIds.has(gate), `Expected Phase 2 verification gate ${gate} to be flagged`);
+  }
 
   const tmpOut = mkdtempSync(join(tmpdir(), 'acer-pack-'));
   try {

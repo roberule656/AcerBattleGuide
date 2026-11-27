@@ -1,0 +1,59 @@
+exercise_id: "ws-06-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.map_place_high_angle_dead_ground"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "caf-weapon-stats"
+  - "map-place-symbol"
+doctrine_ref_ids:
+  - "b-gl-382-001"
+  - "b-gl-385-016"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-07"
+  notes: "Dead-ground high-angle fire coverage principle confirmed; exact M203A1 & 60 mm mortar PAM range tables remain under V-07."
+prompt_i18n:
+  en: "Place the high-angle M203A1 / 60 mm Mortar target symbol onto the Sector Charlie terrain feature that flat-trajectory C6/C9 fire cannot reach."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "Your C6 and C9A2 arcs cover Birch Valley Road from West Spur 210, but a deep terrain fold north of the road shields dismounted infantry from direct fire. Place the high-angle indirect/GL coverage symbol on that dead-ground fold."
+  symbol_id: "app6_high_angle_target"
+  symbol_label_i18n:
+    en: "M203A1 / 60 mm High-Angle Target"
+  colour_code: "black"
+  requires_orientation_deg: false
+  candidate_anchors:
+    - anchor_id: "anc_sunken_draw"
+      label_i18n:
+        en: "Sunken Creek Draw (Dead Ground)"
+      center: { x: 0.56, y: 0.36 }
+    - anchor_id: "anc_hill_north"
+      label_i18n:
+        en: "Hilltop 295 (Exposed Skyline)"
+      center: { x: 0.24, y: 0.18 }
+    - anchor_id: "anc_valley_road"
+      label_i18n:
+        en: "Birch Valley Road (Open Flat)"
+      center: { x: 0.52, y: 0.54 }
+    - anchor_id: "anc_bridge_south"
+      label_i18n:
+        en: "Alder Creek Crossing"
+      center: { x: 0.68, y: 0.78 }
+grading_rubric:
+  target_center: { x: 0.56, y: 0.36 }
+  tolerance_radius: 0.10
+  valid_anchor_ids:
+    - "anc_sunken_draw"
+  model_callout_i18n:
+    en: "Sunken Creek Draw is dead ground to flat-trajectory direct fire from West Spur 210 and must be assigned high-angle M203A1, 60 mm mortar, or indirect fires."
+explanation_i18n:
+  en: "Every dead-ground depression inside a platoon fire plan must be covered by high-angle weapons (M203A1 40 mm, 60 mm mortar, or artillery) or Claymores so the enemy cannot form up unopposed."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

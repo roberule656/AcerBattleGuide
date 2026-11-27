@@ -1,0 +1,50 @@
+exercise_id: "ws-02-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c9a2_lmg_core_specs"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "section-support"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-309-003"
+  - "b-gl-385-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-07"
+  notes: "Core C9A2 specs confirmed via canada.ca; V-07 tracks DIN B-GL-385-002/PT-001 barrel-change count confirmation."
+prompt_i18n:
+  en: "Review C9A2 Light Machine Gun (LMG) core stats, dual-feed capability, and Light rifle section role."
+payload:
+  cards:
+    - card_id: "c9-range"
+      front_i18n:
+        en: "C9A2 Effective Range & Max Range"
+      back_i18n:
+        en: "Effective range: 600 m; Maximum range: 3,000 m (5.56x45 mm NATO)."
+    - card_id: "c9-feed-action"
+      front_i18n:
+        en: "C9A2 Feed System, Bolt & Barrel"
+      back_i18n:
+        en: "Dual-feed: 200-round linked belt primary + emergency 30-round C7 magazine; fires from an open bolt; quick-change barrel (QCB)."
+    - card_id: "c9-rates"
+      front_i18n:
+        en: "C9A2 Sustained & Rapid Rates of Fire"
+      back_i18n:
+        en: "Sustained: 50 rpm (short bursts); Rapid: 100 rpm (short bursts). [Exact PAM barrel-change count pending V-07 check against B-GL-385-002/PT-001.]"
+    - card_id: "c9-weight-role"
+      front_i18n:
+        en: "C9A2 Loaded Weight & Rifle Section Role"
+      back_i18n:
+        en: "11.35 kg (full 200-rd box, sight & sling). Two C9A2 LMGs anchor Group 1 and Group 2 in the 2x C9 Light rifle section (never strip both LMGs at once)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "The C9A2 bridges section riflemen (550 m) and platoon C6 GPMG (900 m) with 600 m effective range, dual belt/mag feed, open-bolt cooling, and 50/100 rpm short-burst rates."
+asset_refs: []
+is_active: true

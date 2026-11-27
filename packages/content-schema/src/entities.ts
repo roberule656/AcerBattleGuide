@@ -250,16 +250,37 @@ export const MapIdentifyExerciseSchema = ExerciseBaseSchema.extend({
   }),
 });
 
-// Phase 2 map primitives kept in schema contract so MapAsset & parser stay forward-compatible.
+// Phase 2 map primitives (Workstream D / Workstream E) — backward-compatible with full Skia
+// gesture editors and scaffolded mobile stub renderers.
+export const MapColourCodeSchema = z.enum(['blue', 'red', 'green', 'yellow', 'black']);
+export type MapColourCode = z.infer<typeof MapColourCodeSchema>;
+
 export const MapPlaceSymbolExerciseSchema = ExerciseBaseSchema.extend({
   exercise_type: z.literal('map_place_symbol'),
   payload: z.object({
     map_asset_id: z.string().min(1),
+    mission_directive_i18n: I18nTextSchema.optional(),
     symbol_id: z.string().min(1),
+    symbol_label_i18n: I18nTextSchema.optional(),
+    colour_code: MapColourCodeSchema.default('black'),
+    requires_orientation_deg: z.boolean().default(false),
+    candidate_anchors: z
+      .array(
+        z.object({
+          anchor_id: z.string().min(1),
+          label_i18n: I18nTextSchema,
+          center: NormalizedPointSchema,
+        }),
+      )
+      .optional(),
   }),
   grading_rubric: z.object({
     target_center: NormalizedPointSchema,
     tolerance_radius: z.number().min(0.02).max(0.5),
+    target_orientation_deg: z.number().min(0).max(360).optional(),
+    orientation_tolerance_deg: z.number().min(5).max(180).optional(),
+    valid_anchor_ids: z.array(z.string().min(1)).optional(),
+    model_callout_i18n: I18nTextSchema.optional(),
   }),
 });
 
@@ -267,11 +288,28 @@ export const MapTraceDrawExerciseSchema = ExerciseBaseSchema.extend({
   exercise_type: z.literal('map_trace_draw'),
   payload: z.object({
     map_asset_id: z.string().min(1),
+    mission_directive_i18n: I18nTextSchema.optional(),
     line_type: z.string().min(1),
+    line_label_i18n: I18nTextSchema.optional(),
+    colour_code: MapColourCodeSchema.default('black'),
+    line_style: z.enum(['solid', 'dashed']).default('solid'),
+    label_tag: z.string().min(1).optional(),
+    candidate_traces: z
+      .array(
+        z.object({
+          trace_id: z.string().min(1),
+          label_i18n: I18nTextSchema,
+          waypoints: z.array(NormalizedPointSchema).min(2),
+        }),
+      )
+      .optional(),
   }),
   grading_rubric: z.object({
     corridor_waypoints: z.array(NormalizedPointSchema).min(2),
     buffer_radius: z.number().min(0.01).max(0.3),
+    require_direction_order: z.boolean().default(false),
+    valid_trace_ids: z.array(z.string().min(1)).optional(),
+    model_callout_i18n: I18nTextSchema.optional(),
   }),
 });
 
@@ -279,11 +317,41 @@ export const MapDrawArcZoneExerciseSchema = ExerciseBaseSchema.extend({
   exercise_type: z.literal('map_draw_arc_zone'),
   payload: z.object({
     map_asset_id: z.string().min(1),
-    zone_kind: z.enum(['killing_zone', 'fire_arc', 'vital_ground']),
+    mission_directive_i18n: I18nTextSchema.optional(),
+    zone_kind: z.enum([
+      'killing_zone',
+      'fire_arc',
+      'vital_ground',
+      'key_terrain',
+      'range_fan',
+      'enfilade_fixed_line',
+    ]),
+    zone_label_i18n: I18nTextSchema.optional(),
+    colour_code: MapColourCodeSchema.default('black'),
+    origin: NormalizedPointSchema.optional(),
+    left_arc_deg: z.number().min(0).max(360).optional(),
+    right_arc_deg: z.number().min(0).max(360).optional(),
+    range_m: z.number().positive().optional(),
+    dead_ground_polygons: z.array(z.array(NormalizedPointSchema).min(3)).default([]),
+    candidate_zones: z
+      .array(
+        z.object({
+          zone_id: z.string().min(1),
+          label_i18n: I18nTextSchema,
+          polygon: z.array(NormalizedPointSchema).min(3),
+          origin: NormalizedPointSchema.optional(),
+        }),
+      )
+      .optional(),
   }),
   grading_rubric: z.object({
     target_polygon: z.array(NormalizedPointSchema).min(3),
     min_iou: z.number().min(0.3).max(1).default(0.6),
+    target_origin: NormalizedPointSchema.optional(),
+    target_bearing_deg: z.number().min(0).max(360).optional(),
+    bearing_tolerance_deg: z.number().min(1).max(90).optional(),
+    valid_zone_ids: z.array(z.string().min(1)).optional(),
+    model_callout_i18n: I18nTextSchema.optional(),
   }),
 });
 
@@ -314,6 +382,8 @@ export const MapAssetSchema = z.object({
     scale_label: z.string().min(1),
     north_deg: z.number().default(0),
     simulated_grid_prefix: z.string().min(1),
+    source_attribution: z.string().min(1).optional(),
+    attribution_notice: z.string().min(1).optional(),
   }),
   default_layers: z.object({
     contours: z.boolean().default(true),
@@ -323,7 +393,15 @@ export const MapAssetSchema = z.object({
         z.object({
           id: z.string().min(1),
           label: z.string().min(1),
-          kind: z.enum(['ridge', 'woodline', 'road', 'water', 'objective', 'crossing']),
+          kind: z.enum([
+            'ridge',
+            'woodline',
+            'road',
+            'water',
+            'objective',
+            'crossing',
+            'defile',
+          ]),
           center: NormalizedPointSchema,
         }),
       )

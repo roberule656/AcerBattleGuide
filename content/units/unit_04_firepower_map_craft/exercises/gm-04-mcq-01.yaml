@@ -1,0 +1,43 @@
+exercise_id: "gm-04-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.pairing_and_sf_zero_visibility"
+srs_profile: "numeric_fact"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "sf-kit"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+  notes: "MG pairing (B-GL-300-001 para 765.7b) & SF kit fixed-line capability confirmed; C2A1 vs. C2A2 sight model & barrel-change counts under V-06."
+prompt_i18n:
+  en: "Why does B-GL-300-001/FP-001 (para 765.7b) direct commanders to pair machine guns, and what does the C6 SF tripod kit uniquely enable?"
+payload:
+  options:
+    - id: "opt_pair_sf_correct"
+      label_i18n:
+        en: "Pairing maintains mutual support through barrel changes and stoppages; the SF tripod + indirect dial sight + aiming post enables accurate Fixed Lines and zero-visibility FPF/DF fire."
+    - id: "opt_pair_only_ammo"
+      label_i18n:
+        en: "Pairing doubles the cyclic rate of a single barrel; the SF tripod is only for daytime direct-sight firing."
+    - id: "opt_no_pair_needed"
+      label_i18n:
+        en: "Single isolated C6 guns are preferred in defence so only one gun fires on any approach."
+    - id: "opt_sf_no_fixed_line"
+      label_i18n:
+        en: "The SF tripod removes the need to walk the fixed line or check for dead ground."
+grading_rubric:
+  correct_option_id: "opt_pair_sf_correct"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001 para 765.7b, pairing machine guns ensures uninterrupted mutual support through barrel changes and stoppages. The SF tripod + C2A1 dial sight + aiming post locks in recorded Fixed Lines and DF/FPF tasks in darkness, fog, or smoke."
+asset_refs: []
+is_active: true

@@ -1,0 +1,23 @@
+node_id: "node-map-traces"
+topic_id: "map-traces"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 3
+dag_tier: 2
+node_type: "map_exercise"
+title_i18n:
+  en: "Map Traces & Tactical Overlays"
+description_i18n:
+  en: "Overlay registration marks, B-GL-331-003 5-colour scheme, linear control measures (FLOT, FEBA, PL, LD, boundaries), marginal information, and trace audits."
+prerequisite_node_ids:
+  - "node-battle-task-symbols"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-08"
+  notes: "Confirm exact B-GL-331-002/FP-001 marginal-info block field order, North Arrow requirement alongside grid registration marks, and APP-6(C)/(D) linear control-measure deltas (V-08)."

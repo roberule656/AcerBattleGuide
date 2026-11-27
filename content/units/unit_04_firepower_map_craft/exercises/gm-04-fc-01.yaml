@@ -1,0 +1,51 @@
+exercise_id: "gm-04-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.sf_kit_and_employment_principles"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "sf-kit"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+  - "b-gl-300-001"
+  - "ca-army-equip"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+  notes: "Light vs. SF role & MG pairing confirmed; C2A1 vs. C2A2 sight designation, wartime FPF safety angle (mils), overhead-fire clearance tables, and barrel-change intervals require DIN confirmation in B-GL-385-004/PT-001 (V-06)."
+prompt_i18n:
+  en: "Review C6 Light vs. Sustained Fire (SF) roles, pairing doctrine, and V-06 safety verification gates."
+payload:
+  cards:
+    - card_id: "sf-roles"
+      front_i18n:
+        en: "C6 Light Role vs. Sustained Fire (SF) Role"
+      back_i18n:
+        en: "Light Role = bipod for mobile platoon fire support. SF Role = tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire (darkness, fog, smoke). [V-06: confirm C2A1 vs. C2A2 sight.]"
+    - card_id: "sf-pairing"
+      front_i18n:
+        en: "Why Pair Machine Guns (B-GL-300-001/FP-001 para 765.7b)?"
+      back_i18n:
+        en: "Paired MGs interlock beaten zones and maintain continuous fire through barrel changes and stoppages."
+    - card_id: "sf-walk"
+      front_i18n:
+        en: "Why Walk a Fixed Line During Siting?"
+      back_i18n:
+        en: "Sighting at ground level and walking the fixed line exposes subtle dead-ground folds invisible on a 1:50,000 map so they can be covered by M203A1, 60 mm mortar, artillery, or Claymores."
+    - card_id: "sf-safety-v06"
+      front_i18n:
+        en: "V-06 DIN-Restricted Safety Tables (Do Not Guess)"
+      back_i18n:
+        en: "[NEEDS OFFICIAL CONFIRMATION (V-06)]: Exact B-GL-385-004/PT-001 wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change intervals must be verified directly from the official C6 PAM."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "The SF tripod kit + indirect dial sight + aiming post unlocks accurate fixed-line and zero-visibility fire. Pairing guns sustains fire through barrel changes, and fratricide-critical safety angles are strictly verified from B-GL-385-004/PT-001 (V-06)."
+asset_refs: []
+is_active: true

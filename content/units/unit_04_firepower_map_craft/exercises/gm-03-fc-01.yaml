@@ -1,0 +1,49 @@
+exercise_id: "gm-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.three_classes_of_fire"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "classes-of-fire"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-06"
+  notes: "Standard NATO/ABCA three-axis MG classes of fire; verify exact CAF PAM wording under V-06."
+prompt_i18n:
+  en: "Review the three classification axes of GPMG fire: Ground, Target, and Weapon (Manipulation)."
+payload:
+  cards:
+    - card_id: "cls-ground"
+      front_i18n:
+        en: "Classes of Fire — With Respect to GROUND"
+      back_i18n:
+        en: "1. Grazing Fire (cone stays low over wide danger space)  |  2. Plunging Fire (steep descent confining danger space to beaten zone)."
+    - card_id: "cls-target"
+      front_i18n:
+        en: "Classes of Fire — With Respect to TARGET"
+      back_i18n:
+        en: "1. Enfilade (MOST DESIRABLE: long axis of beaten zone matches long axis of target), 2. Frontal (90 deg to target front), 3. Flanking (against target flank), 4. Oblique (angle other than 90 deg)."
+    - card_id: "cls-enfilade-rule"
+      front_i18n:
+        en: "When is Frontal or Flanking Fire also Enfilade?"
+      back_i18n:
+        en: "Enfilade depends on target formation: FRONTAL fire on an enemy COLUMN is enfilade, AND FLANKING fire on an enemy LINE is enfilade."
+    - card_id: "cls-weapon"
+      front_i18n:
+        en: "Classes of Fire — With Respect to WEAPON (Manipulation)"
+      back_i18n:
+        en: "1. Fixed (point), 2. Traversing (wide — change direction, constant elevation), 3. Searching (deep — change elevation, constant direction), 4. Traversing & Searching (wide & deep/oblique), 5. Swinging Traverse / Free Gun (moving targets)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Enfilade fire is the gold standard of machine gun employment because it aligns the long axis of the beaten zone directly along the long axis of the enemy formation, maximizing hits per burst."
+asset_refs: []
+is_active: true

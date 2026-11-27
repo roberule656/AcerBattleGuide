@@ -1,0 +1,49 @@
+exercise_id: "ws-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c7a2_c8a3_numeric_matching"
+srs_profile: "numeric_fact"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "caf-weapon-stats"
+  - "personal-weapons"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-07"
+  notes: "Matches official canada.ca C7A2 and C8A3 figures."
+prompt_i18n:
+  en: "Match each C7A2 / C8A3 specification to its official CAF figure."
+payload:
+  pairs:
+    - pair_id: "c7-eff"
+      left_i18n:
+        en: "C7A2 Effective Range (canada.ca)"
+      right_i18n:
+        en: "550 m (3,000 m max)"
+    - pair_id: "c8-eff"
+      left_i18n:
+        en: "C8A3 Carbine Effective Range"
+      right_i18n:
+        en: "300 m (2,350 m max)"
+    - pair_id: "c7-rates"
+      left_i18n:
+        en: "C7A2 / C8A3 Sustained & Max Semi-Auto Rates"
+      right_i18n:
+        en: "15 rpm sustained / 65 rpm max semi-auto"
+    - pair_id: "c7-c8-wt"
+      left_i18n:
+        en: "Loaded Weights (C7A2 vs. C8A3)"
+      right_i18n:
+        en: "4.58 kg (C7A2 w/ C79) vs. 4.1 kg (C8A3 w/ holographic sight)"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Remember C7A2 = 550 m effective (canada.ca) vs. C8A3 = 300 m effective; both fire 5.56x45 mm NATO from 30-round magazines at 15 rpm sustained / 65 rpm max semi-auto."
+asset_refs: []
+is_active: true

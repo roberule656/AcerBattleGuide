@@ -1,0 +1,75 @@
+exercise_id: "kz-05-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.map_draw_platoon_killing_zone"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "map-draw-arc-zone"
+  - "killing-zone"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "Phase 2 map_draw_arc_zone (killing_zone) on neutral Sector Delta; exact CAF KZ hatch/border SOP vs. APP-6 EA tracked under V-09."
+prompt_i18n:
+  en: "Draw/select the Platoon Killing Zone (KZ 1) polygon on Sector Delta along the enemy's canalized main approach."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "Enemy forces crossing Granite Gorge Bridge south are canalized into Cedar Flats Defile flanked by concealed West and East Timbered Spurs. Select the Killing Zone (KZ 1) footprint that forces enemy concentration under interlocking direct fire and GREEN obstacles while flagging North Ravine as dead ground."
+  zone_kind: "killing_zone"
+  colour_code: "black"
+  dead_ground_polygons:
+    - - { x: 0.39, y: 0.40 }
+      - { x: 0.49, y: 0.40 }
+      - { x: 0.49, y: 0.48 }
+      - { x: 0.39, y: 0.48 }
+  candidate_zones:
+    - zone_id: "kz_cedar_flats_bowl"
+      label_i18n:
+        en: "KZ 1: Cedar Flats Defile Bowl (canalized south of bridge, interlocked by West & East Timbered Spurs)"
+      polygon:
+        - { x: 0.38, y: 0.50 }
+        - { x: 0.66, y: 0.50 }
+        - { x: 0.66, y: 0.68 }
+        - { x: 0.38, y: 0.68 }
+    - zone_id: "kz_bare_peak_off_axis"
+      label_i18n:
+        en: "Bare Peak 310 Northwest Slope (far off the main gorge approach, out of mutual support)"
+      polygon:
+        - { x: 0.08, y: 0.14 }
+        - { x: 0.24, y: 0.14 }
+        - { x: 0.24, y: 0.30 }
+        - { x: 0.08, y: 0.30 }
+    - zone_id: "kz_behind_east_spur"
+      label_i18n:
+        en: "Far Eastern Woodline behind East Timbered Spur (masked from West Spur fire)"
+      polygon:
+        - { x: 0.82, y: 0.40 }
+        - { x: 0.94, y: 0.40 }
+        - { x: 0.94, y: 0.64 }
+        - { x: 0.82, y: 0.64 }
+grading_rubric:
+  target_polygon:
+    - { x: 0.38, y: 0.50 }
+    - { x: 0.66, y: 0.50 }
+    - { x: 0.66, y: 0.68 }
+    - { x: 0.38, y: 0.68 }
+  min_iou: 0.6
+  valid_zone_ids:
+    - "kz_cedar_flats_bowl"
+  model_callout_i18n:
+    en: "Cedar Flats Defile naturally canalizes enemy movement south of Granite Gorge Bridge and sits cleanly inside interlocking direct-fire ranges from both West and East Timbered Spurs."
+explanation_i18n:
+  en: "A well-sited Killing Zone (KZ 1 — CAF terminology, not US 'EA') exploits canalizing terrain along the highest-rated enemy approach, ties in GREEN obstacles, and sits within interlocking weapon range arcs from concealed flanking spurs."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

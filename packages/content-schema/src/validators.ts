@@ -226,6 +226,17 @@ export function validateReferentialIntegrity(bundle: ContentBundle): ValidationI
         }
       }
     }
+    if (ex.exercise_type === 'true_false_why') {
+      const rationaleIds = new Set(ex.payload.rationale_options.map((r) => r.id));
+      if (!rationaleIds.has(ex.grading_rubric.correct_rationale_id)) {
+        issues.push({
+          code: 'INVALID_CORRECT_RATIONALE',
+          severity: 'error',
+          source: ex.exercise_id,
+          message: `Exercise "${ex.exercise_id}" correct_rationale_id "${ex.grading_rubric.correct_rationale_id}" not in rationale_options`,
+        });
+      }
+    }
     if (ex.exercise_type === 'map_identify') {
       const regionIds = new Set(ex.payload.candidate_regions.map((r) => r.region_id));
       for (const validId of ex.grading_rubric.valid_region_ids) {
@@ -235,6 +246,45 @@ export function validateReferentialIntegrity(bundle: ContentBundle): ValidationI
             severity: 'error',
             source: ex.exercise_id,
             message: `Map identify "${ex.exercise_id}" references unknown region "${validId}"`,
+          });
+        }
+      }
+    }
+    if (ex.exercise_type === 'map_place_symbol' && ex.grading_rubric.valid_anchor_ids) {
+      const anchorIds = new Set((ex.payload.candidate_anchors ?? []).map((a) => a.anchor_id));
+      for (const validId of ex.grading_rubric.valid_anchor_ids) {
+        if (!anchorIds.has(validId)) {
+          issues.push({
+            code: 'INVALID_MAP_ANCHOR',
+            severity: 'error',
+            source: ex.exercise_id,
+            message: `Map place symbol "${ex.exercise_id}" references unknown anchor "${validId}"`,
+          });
+        }
+      }
+    }
+    if (ex.exercise_type === 'map_trace_draw' && ex.grading_rubric.valid_trace_ids) {
+      const traceIds = new Set((ex.payload.candidate_traces ?? []).map((t) => t.trace_id));
+      for (const validId of ex.grading_rubric.valid_trace_ids) {
+        if (!traceIds.has(validId)) {
+          issues.push({
+            code: 'INVALID_MAP_TRACE',
+            severity: 'error',
+            source: ex.exercise_id,
+            message: `Map trace draw "${ex.exercise_id}" references unknown trace "${validId}"`,
+          });
+        }
+      }
+    }
+    if (ex.exercise_type === 'map_draw_arc_zone' && ex.grading_rubric.valid_zone_ids) {
+      const zoneIds = new Set((ex.payload.candidate_zones ?? []).map((z) => z.zone_id));
+      for (const validId of ex.grading_rubric.valid_zone_ids) {
+        if (!zoneIds.has(validId)) {
+          issues.push({
+            code: 'INVALID_MAP_ZONE',
+            severity: 'error',
+            source: ex.exercise_id,
+            message: `Map draw arc/zone "${ex.exercise_id}" references unknown zone "${validId}"`,
           });
         }
       }

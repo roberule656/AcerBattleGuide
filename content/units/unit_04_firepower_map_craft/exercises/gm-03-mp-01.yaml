@@ -1,0 +1,48 @@
+exercise_id: "gm-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.classes_of_fire_matching"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "classes-of-fire"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-06"
+  notes: "Confirm exact PAM terminology under V-06."
+prompt_i18n:
+  en: "Match each GPMG class of fire to its exact tactical meaning."
+payload:
+  pairs:
+    - pair_id: "cf-enfilade"
+      left_i18n:
+        en: "Enfilade Fire"
+      right_i18n:
+        en: "Long axis of beaten zone coincides with long axis of target (most desirable)"
+    - pair_id: "cf-traversing"
+      left_i18n:
+        en: "Traversing Fire"
+      right_i18n:
+        en: "Engaging a wide target by changing direction while keeping elevation constant"
+    - pair_id: "cf-searching"
+      left_i18n:
+        en: "Searching Fire"
+      right_i18n:
+        en: "Engaging a deep target by changing elevation while keeping direction constant"
+    - pair_id: "cf-oblique"
+      left_i18n:
+        en: "Oblique Fire"
+      right_i18n:
+        en: "Fire delivered against a target at an angle other than 90 degrees"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Traversing sweeps width (direction changes, elevation constant), Searching sweeps depth (elevation changes, direction constant), Oblique strikes off-90 degrees, and Enfilade aligns the beaten zone along the target's long axis."
+asset_refs: []
+is_active: true

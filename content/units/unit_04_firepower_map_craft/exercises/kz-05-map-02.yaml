@@ -1,0 +1,60 @@
+exercise_id: "kz-05-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.map_place_df_target_dead_ground"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "map-place-symbol"
+  - "dead-ground"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "DF/indirect target coverage of dead ground inside KZ approach confirmed; CAF target graphic conventions checked under V-09."
+prompt_i18n:
+  en: "Place the indirect DF / 60 mm Mortar target symbol on Sector Delta to close the dead-ground pocket threatening KZ 1."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "Eye-level recce confirms that enemy dismounts can slip into North Ravine just north of Cedar Flats Defile out of view of your C6 and C9A2 positions. Place the indirect DF / high-angle target symbol on that dead-ground pocket."
+  symbol_id: "app6_df_target_cross"
+  symbol_label_i18n:
+    en: "DF Target / High-Angle Indirect (+)"
+  colour_code: "black"
+  requires_orientation_deg: false
+  candidate_anchors:
+    - anchor_id: "anc_north_ravine"
+      label_i18n:
+        en: "North Ravine (Dead-Ground Fold above KZ 1)"
+      center: { x: 0.44, y: 0.44 }
+    - anchor_id: "anc_east_spur"
+      label_i18n:
+        en: "East Timbered Spur (Friendly Fire Posn)"
+      center: { x: 0.78, y: 0.50 }
+    - anchor_id: "anc_west_spur"
+      label_i18n:
+        en: "West Timbered Spur (Friendly Fire Posn)"
+      center: { x: 0.24, y: 0.62 }
+    - anchor_id: "anc_bare_peak"
+      label_i18n:
+        en: "Bare Peak 310 (Off-Axis Knoll)"
+      center: { x: 0.16, y: 0.20 }
+grading_rubric:
+  target_center: { x: 0.44, y: 0.44 }
+  tolerance_radius: 0.10
+  valid_anchor_ids:
+    - "anc_north_ravine"
+  model_callout_i18n:
+    en: "Placing a pre-recorded DF / 60 mm mortar target on North Ravine denies the enemy a covered forming-up fold just short of KZ 1."
+explanation_i18n:
+  en: "Never draw a Killing Zone without covering its dead-ground approaches with high-angle indirect fire (DF artillery, 60 mm mortar, or M203A1) or Claymores."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

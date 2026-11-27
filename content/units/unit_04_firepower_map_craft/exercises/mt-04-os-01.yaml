@@ -1,0 +1,48 @@
+exercise_id: "mt-04-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.pre_issue_qa_checklist"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "map-traces"
+  - "quality-audit"
+doctrine_ref_ids:
+  - "b-gl-331-002"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-08"
+  notes: "Pre-issue trace QA check sequence; exact B-GL-331-002 marginalia block ordering verified under V-08."
+prompt_i18n:
+  en: "Order the Platoon Commander's trace verification checks before issuing an Operations Trace at O Gp."
+payload:
+  items:
+    - id: "qa_s1_reg"
+      label_i18n:
+        en: "Verify >=2 opposite-corner Grid Registration Marks match exact 4-digit Easting/Northing on the base map"
+    - id: "qa_s2_colours"
+      label_i18n:
+        en: "Verify 5-colour compliance (GREEN obstacles, BLACK control measures, 'ENY' on enemy tasks, solid vs. dashed)"
+    - id: "qa_s3_marginalia"
+      label_i18n:
+        en: "Verify complete marginal info block (Title/Purpose, DTG, Map Ref Sheet/No/Series/Scale, Prepared By, Legend if non-standard)"
+    - id: "qa_s4_marking"
+      label_i18n:
+        en: "Verify appropriate security marking (e.g., UNCLASSIFIED for training study) is placed at both top and bottom"
+grading_rubric:
+  correct_order:
+    - "qa_s1_reg"
+    - "qa_s2_colours"
+    - "qa_s3_marginalia"
+    - "qa_s4_marking"
+  critical_step_ids:
+    - "qa_s1_reg"
+    - "qa_s3_marginalia"
+explanation_i18n:
+  en: "Checking registration alignment first prevents distributing a misaligned overlay; verifying colours/annotations, marginalia, and top/bottom security markings ensures subordinates can immediately plot and trust the trace."
+asset_refs: []
+is_active: true

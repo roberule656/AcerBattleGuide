@@ -1,0 +1,42 @@
+exercise_id: "ws-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.cyclic_vs_tactical_rate_trap"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "caf-weapon-stats"
+  - "fire-control"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-07"
+  notes: "Cyclic vs. tactical distinction confirmed; exact C6 Slow/Normal/Rapid tactical burst tables remain under V-07."
+prompt_i18n:
+  en: "Evaluate this statement about C6 GPMG ammunition planning and select the matching doctrinal reason."
+payload:
+  statement_i18n:
+    en: "Because the C6 GPMG has a cyclic rate of 750-1,100 rpm, a platoon commander should plan to fire 800 rounds per minute continuously per gun during a defensive engagement."
+  rationale_options:
+    - id: "rat_cyclic_not_tactical"
+      label_i18n:
+        en: "Cyclic rate is purely mechanical speed; continuous firing at cyclic rate overheats/warps barrels and exhausts ammunition — gunners fire controlled tactical bursts with disciplined barrel changes."
+    - id: "rat_cyclic_is_normal"
+      label_i18n:
+        en: "750-1,100 rpm is the C6 Normal sustained rate of fire."
+    - id: "rat_c6_no_barrel_change"
+      label_i18n:
+        en: "The C6 uses a fixed non-removable barrel designed for continuous cyclic fire."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_cyclic_not_tactical"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Never confuse mechanical cyclic rate (750-1,100 rpm C6 / 650-1,100 rpm C6A1) with practical tactical burst rates. Controlled bursts and disciplined quick-change barrel intervals prevent overheating and conserve ammunition (exact PAM burst/barrel tables under V-07 / V-06)."
+asset_refs: []
+is_active: true

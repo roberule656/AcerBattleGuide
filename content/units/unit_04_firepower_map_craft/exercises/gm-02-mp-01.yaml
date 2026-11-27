@@ -1,0 +1,49 @@
+exercise_id: "gm-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.grazing_plunging_danger_dead_ground"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "ballistics"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+  notes: "Confirm exact CAF grazing-fire height criterion (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range in B-GL-385-004/PT-001 (V-06)."
+prompt_i18n:
+  en: "Match each GPMG fire-to-ground term to its doctrinal definition."
+payload:
+  pairs:
+    - pair_id: "gm-grazing"
+      left_i18n:
+        en: "Grazing Fire"
+      right_i18n:
+        en: "Centre of cone stays below standing/chest height across a wide zone [1.0 m NATO vs. 1.5 m CAF PAM check: V-06]"
+    - pair_id: "gm-plunging"
+      left_i18n:
+        en: "Plunging Fire"
+      right_i18n:
+        en: "Steep descent (long range, hilltop high-to-low, or rising slope) shrinking danger space to the beaten zone"
+    - pair_id: "gm-danger"
+      left_i18n:
+        en: "Danger Space"
+      right_i18n:
+        en: "Horizontal space between muzzle and target where trajectory does not rise above a standing soldier (~1.8 m)"
+    - pair_id: "gm-dead"
+      left_i18n:
+        en: "Dead Ground (Dead Space)"
+      right_i18n:
+        en: "Terrain folds/depressions unreachable by flat-trajectory MG fire; must be covered by high-angle weapons or Claymores"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Maximizing grazing fire stretches danger space across the approach, whereas plunging fire shrinks danger space to the beaten zone alone. Every dead-ground fold must be identified and covered by indirect/high-angle fire."
+asset_refs: []
+is_active: true

@@ -1,0 +1,50 @@
+exercise_id: "ws-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c6_m203a1_role_matching"
+srs_profile: "numeric_fact"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "platoon-support"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-07"
+  notes: "Confirmed core facts from canada.ca & B-GL-382-001; tactical C6 PAM rates and M203A1 min arming flagged V-07."
+prompt_i18n:
+  en: "Match each C6 GPMG or M203A1 characteristic to its verified CAF specification or tactical impact."
+payload:
+  pairs:
+    - pair_id: "c6-left"
+      left_i18n:
+        en: "C6 / C6A1 Feed Direction"
+      right_i18n:
+        en: "LEFT-hand belt feed (dictates battle trench & #2 gunner layout)"
+    - pair_id: "c6-range"
+      left_i18n:
+        en: "C6 / C6A1 Range (canada.ca)"
+      right_i18n:
+        en: "900 m effective / 3,275 m maximum (bipod vs. SF tripod PAM split flagged V-07)"
+    - pair_id: "c6-cyclic"
+      left_i18n:
+        en: "750-1,100 rpm (C6) / 650-1,100 rpm (C6A1)"
+      right_i18n:
+        en: "Mechanical cyclic rate only — NOT practical tactical burst rate"
+    - pair_id: "m203-max"
+      left_i18n:
+        en: "M203A1 40 mm Grenade Launcher"
+      right_i18n:
+        en: "400 m max range (B-GL-382-001); high-angle fire covers dead ground"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Distinguishing mechanical cyclic rate from tactical fire rates, knowing the C6's left-hand feed, and pairing high-angle M203A1 fire with flat-trajectory machine guns are essential platoon fundamentals."
+asset_refs: []
+is_active: true

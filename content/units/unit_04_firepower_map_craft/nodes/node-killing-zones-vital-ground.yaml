@@ -1,0 +1,27 @@
+node_id: "node-killing-zones-vital-ground"
+topic_id: "killing-zones-vital-ground"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 4
+dag_tier: 3
+node_type: "map_exercise"
+title_i18n:
+  en: "Killing Zones & Vital Ground on Maps"
+description_i18n:
+  en: "CAF Vital Ground (VG), Key Terrain (KT), Killing Zone (KZ) selection, FLOCARK/COPPED terrain appreciation, KZ Division Matrix, and interlocking fire siting."
+prerequisite_node_ids:
+  - "node-map-traces"
+  - "node-gpmg-theory"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "b-gl-309-003"
+  - "b-gl-331-003"
+  - "ca-army-equip"
+xp_reward: 30
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "Definitions and selection steps confirmed against B-GL-300-001/FP-001 & B-GL-321-006/FP-001; confirm current CTC Infantry School graphic border/hatch SOP for VG, KT, and KZ vs. APP-6 EA (V-09)."

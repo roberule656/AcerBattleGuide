@@ -1,0 +1,41 @@
+exercise_id: "gm-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.safety_angles_and_barrel_discipline"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+  notes: "Safety-critical discipline rule; exact B-GL-385-004/PT-001 wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change counts MUST be confirmed via DIN before publishing numeric tables (V-06)."
+prompt_i18n:
+  en: "Evaluate this fratricide-critical statement about C6 safety angles and barrel discipline, and select the matching reason."
+payload:
+  statement_i18n:
+    en: "When firing close flank support or overhead fire with a C6 GPMG, a platoon commander may estimate safety angles by eye from unofficial notes and delay barrel changes until accuracy visibly degrades."
+  rationale_options:
+    - id: "rat_pam_mandatory"
+      label_i18n:
+        en: "Wartime FPF safety angles (mils), overhead clearances, and Normal/Rapid barrel-change intervals are fratricide- and safety-critical and must follow official B-GL-385-004/PT-001 tables."
+    - id: "rat_eye_estimate_ok"
+      label_i18n:
+        en: "Eyeball estimates are acceptable because 7.62 mm rounds have negligible dispersion on a tripod."
+    - id: "rat_barrel_warp_rare"
+      label_i18n:
+        en: "Overheated barrels only reduce cyclic rate and never cause cook-offs, warping, or unsafe dispersion."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_pam_mandatory"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE (safety-critical). Never improvise close-support/FPF safety angles or overhead-fire clearances by eye, and never neglect disciplined barrel changes (overheating warps barrels and blows out the cone of fire). Confirm exact mils & barrel-change tables directly from B-GL-385-004/PT-001 (V-06)."
+asset_refs: []
+is_active: true

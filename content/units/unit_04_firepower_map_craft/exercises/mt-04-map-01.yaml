@@ -1,0 +1,67 @@
+exercise_id: "mt-04-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.map_trace_draw_ld"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 3
+skill_tags:
+  - "map-traces"
+  - "map-trace-draw"
+  - "control-measures"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-08"
+  notes: "Phase 2 map_trace_draw for Line of Departure (LD) on neutral Sector Charlie; APP-6(C)/(D) linear control-measure confirmation under V-08."
+prompt_i18n:
+  en: "Draw/select the Line of Departure (LD) trace on Sector Charlie perpendicular to the eastbound attack toward Obj SPRUCE."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "Your platoon will launch an eastbound attack from West Spur 210 along Birch Valley Road to SEIZE Obj SPRUCE. Plot the Line of Departure (LD) in BLACK with 'LD' marked at both ends along an easily recognizable north-south feature short of the objective."
+  line_type: "line_of_departure"
+  colour_code: "black"
+  line_style: "solid"
+  label_tag: "LD"
+  candidate_traces:
+    - trace_id: "tr_ld_correct_ns"
+      label_i18n:
+        en: "BLACK solid North-South line east of West Spur 210, perpendicular to Birch Valley Road, labelled 'LD' at both ends"
+      waypoints:
+        - { x: 0.34, y: 0.24 }
+        - { x: 0.34, y: 0.54 }
+        - { x: 0.34, y: 0.80 }
+    - trace_id: "tr_ld_parallel_road"
+      label_i18n:
+        en: "East-West line running directly along Birch Valley Road into Obj SPRUCE (parallel to axis of advance)"
+      waypoints:
+        - { x: 0.20, y: 0.54 }
+        - { x: 0.52, y: 0.54 }
+        - { x: 0.82, y: 0.50 }
+    - trace_id: "tr_ld_behind_obj"
+      label_i18n:
+        en: "North-South line placed BEYOND Obj SPRUCE on the far eastern edge of the map"
+      waypoints:
+        - { x: 0.90, y: 0.24 }
+        - { x: 0.90, y: 0.78 }
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.34, y: 0.24 }
+    - { x: 0.34, y: 0.54 }
+    - { x: 0.34, y: 0.80 }
+  buffer_radius: 0.08
+  require_direction_order: false
+  valid_trace_ids:
+    - "tr_ld_correct_ns"
+  model_callout_i18n:
+    en: "An LD is a Phase Line marked 'LD' in BLACK at both ends, oriented perpendicular to the direction of attack along a clear terrain feature short of the objective so all assaulting elements cross cleanly at H-Hour."
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001, the Line of Departure (LD) is drawn in BLACK with 'LD' at both ends, oriented perpendicular to the attack axis short of the objective to synchronize H-Hour crossing."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

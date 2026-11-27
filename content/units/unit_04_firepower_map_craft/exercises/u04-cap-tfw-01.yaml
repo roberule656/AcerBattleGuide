@@ -1,0 +1,46 @@
+exercise_id: "u04-cap-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit04_capstone.interleaved_doctrinal_traps"
+srs_profile: "numeric_fact"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "unit-04-capstone"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-331-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+    - "V-07"
+    - "V-08"
+    - "V-09"
+  notes: "Interleaved Unit 4 doctrinal trap check; inherits V-06..V-09."
+prompt_i18n:
+  en: "Evaluate this combined Unit 4 fire-plan statement and choose the matching doctrinal reason."
+payload:
+  statement_i18n:
+    en: "A platoon fire plan trace is doctrinally sound when the C6 is sited on the highest hilltop for grazing fire, obstacles are drawn in RED, and the Killing Zone is labelled 'EA' with one grid registration mark."
+  rationale_options:
+    - id: "rat_u4_all_wrong"
+      label_i18n:
+        en: "High hilltops produce plunging fire (not grazing), ALL obstacles must be GREEN, CAF doctrine uses 'KZ' (not US 'EA'), and traces require >=2 opposite-corner grid registration marks."
+    - id: "rat_u4_ea_ok"
+      label_i18n:
+        en: "Hilltop grazing and RED obstacles are wrong, but 'EA' and a single registration mark are CAF standard."
+    - id: "rat_u4_all_valid"
+      label_i18n:
+        en: "All four practices meet CAF infantry platoon defensive SOP."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_u4_all_wrong"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Every element failed CAF doctrine: site GPMGs low along uniform slopes for grazing enfilade fire, draw ALL obstacles in GREEN, label Killing Zones 'KZ' (not US 'EA'), and anchor every trace with at least two opposite-corner 4-digit grid registration marks."
+asset_refs: []
+is_active: true

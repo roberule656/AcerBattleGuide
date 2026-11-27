@@ -1,0 +1,49 @@
+exercise_id: "kz-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.vital_ground_vs_key_terrain_definitions"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "terrain-definitions"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "Official CAF definitions confirmed against B-GL-300-001/FP-001 para 752.1b(3); exact CAF VG/KT hatch SOP tracked under V-09."
+prompt_i18n:
+  en: "Review official CAF definitions of Vital Ground (VG), Key Terrain (KT), the Relativity Rule, and CAF vs. US terminology."
+payload:
+  cards:
+    - card_id: "vg-def"
+      front_i18n:
+        en: "Vital Ground (VG) — B-GL-300-001/FP-001"
+      back_i18n:
+        en: "Ground of such importance that it MUST be retained or controlled for the success of the mission. If lost, the defence becomes untenable — must be held or recaptured. Pick ONE decisive VG per platoon defence."
+    - card_id: "kt-def"
+      front_i18n:
+        en: "Key Terrain (KT) — B-GL-300-001/FP-001"
+      back_i18n:
+        en: "Any locality or area whose seizure or retention affords a marked tactical advantage to either combatant."
+    - card_id: "vg-relativity"
+      front_i18n:
+        en: "Vital Ground Relativity Rule"
+      back_i18n:
+        en: "VG is relative to command echelon, BUT once higher (Coy/Bn/Bde) designates VG inside a subordinate's sector, it remains constant and vital for that subordinate."
+    - card_id: "vg-caf-lexicon"
+      front_i18n:
+        en: "Official CAF Lexicon (Do Not Mix US Terms)"
+      back_i18n:
+        en: "Use CAF Vital Ground (VG) and Killing Zone (KZ) — NOT US 'Decisive Terrain' or 'Engagement Area (EA)'. [Exact CAF border/hatch SOP tracked under V-09.]"
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Apply the decisive VG test: 'If the enemy takes this ground, does my defence become untenable / mission fail?' YES = Vital Ground (one decisive VG per platoon); marked advantage to either side = Key Terrain."
+asset_refs: []
+is_active: true

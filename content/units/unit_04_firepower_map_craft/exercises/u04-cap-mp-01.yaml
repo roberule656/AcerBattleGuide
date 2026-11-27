@@ -1,0 +1,57 @@
+exercise_id: "u04-cap-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit04_capstone.interleaved_firepower_and_map_craft"
+srs_profile: "numeric_fact"
+exercise_type: "match_pairs"
+difficulty: 3
+skill_tags:
+  - "unit-04-capstone"
+  - "caf-weapon-stats"
+  - "gp-machine-gun-theory"
+  - "map-traces"
+  - "killing-zones-vital-ground"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-385-004"
+  - "b-gl-331-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+    - "V-07"
+    - "V-08"
+    - "V-09"
+  notes: "Interleaved Unit 4 recall check across all four Phase 2 gates."
+prompt_i18n:
+  en: "Match each Unit 4 firepower or tactical map-craft concept to its authoritative CAF standard."
+payload:
+  pairs:
+    - pair_id: "u4-c7-c9-c6"
+      left_i18n:
+        en: "Official canada.ca Ranges (C7A2 / C9A2 / C6)"
+      right_i18n:
+        en: "550 m / 600 m / 900 m (M72A5-C1 = 66 mm HEAT, 220 m)"
+    - pair_id: "u4-enfilade"
+      left_i18n:
+        en: "Most Desirable GPMG Fire Class (Target)"
+      right_i18n:
+        en: "Enfilade — long axis of beaten zone coincides with long axis of target"
+    - pair_id: "u4-green"
+      left_i18n:
+        en: "B-GL-331-003 Obstacle Colour & Registration Rule"
+      right_i18n:
+        en: "ALL obstacles in GREEN; minimum TWO opposite-corner 4-digit grid witness marks"
+    - pair_id: "u4-vg"
+      left_i18n:
+        en: "CAF Vital Ground (VG) Decisive Test"
+      right_i18n:
+        en: "Loss renders the defence untenable / mission fails (control by fire & observation)"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Unit 4 ties weapon overmatch, GPMG enfilade ballistics, B-GL-331-003 overlay discipline, and B-GL-300-001 VG/KZ siting into one coherent platoon fire-planning toolkit."
+asset_refs: []
+is_active: true

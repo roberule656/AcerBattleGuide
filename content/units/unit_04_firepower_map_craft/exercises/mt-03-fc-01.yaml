@@ -1,0 +1,46 @@
+exercise_id: "mt-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.five_colour_and_eny_rules"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "map-traces"
+  - "colour-coding"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review CAF/NATO 5-colour overlay standards, enemy task annotations, and trace types."
+payload:
+  cards:
+    - card_id: "col-green"
+      front_i18n:
+        en: "What Does GREEN Represent on a Map Trace?"
+      back_i18n:
+        en: "Neutral forces AND ALL OBSTACLES (minefields, wire, roadblocks, craters) — whether friendly or enemy."
+    - card_id: "col-black-eny"
+      front_i18n:
+        en: "How Are Enemy Tactical Task Graphics Drawn?"
+      back_i18n:
+        en: "Tactical task graphics and control measures are drawn in BLACK; enemy task graphics are annotated 'ENY' in black."
+    - card_id: "col-yellow"
+      front_i18n:
+        en: "What Does YELLOW Represent on a Map Trace?"
+      back_i18n:
+        en: "Unknown affiliation frames AND all CBRN/NBC contaminated areas or events."
+    - card_id: "col-traces"
+      front_i18n:
+        en: "Four Common Platoon / Section Traces"
+      back_i18n:
+        en: "1. Operations Trace (Op O annex), 2. Defensive / Fire Plan Trace, 3. Intelligence / Enemy Trace (solid = known, dashed = suspected/templated), 4. Route / Recce Trace."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001, ALL obstacles are GREEN, CBRN is YELLOW, tactical task graphics are BLACK (with 'ENY' for enemy tasks), and dense overlays are split by function (Ops, Fire Plan, Intel, Route) to avoid clutter."
+asset_refs: []
+is_active: true

@@ -1,0 +1,49 @@
+exercise_id: "mt-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.principles_and_marginal_info"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "map-traces"
+  - "marginalia"
+doctrine_ref_ids:
+  - "b-gl-331-002"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-08"
+  notes: "Confirm exact B-GL-331-002/FP-001 marginal-info block order & North Arrow rule under V-08."
+prompt_i18n:
+  en: "Match each tactical trace element or principle to its doctrinal requirement."
+payload:
+  pairs:
+    - pair_id: "mt-reg"
+      left_i18n:
+        en: "Grid Registration (Witness) Marks"
+      right_i18n:
+        en: "Minimum TWO opposite-corner grid intersections labelled with exact 4-digit Easting & Northing"
+    - pair_id: "mt-mapref"
+      left_i18n:
+        en: "Map Reference (Marginal Info)"
+      right_i18n:
+        en: "Sheet Name, Sheet Number, Series, and Scale matching the base map"
+    - pair_id: "mt-legend"
+      left_i18n:
+        en: "Trace Legend"
+      right_i18n:
+        en: "Included ONLY if any non-standard symbol is used on the trace"
+    - pair_id: "mt-principles"
+      left_i18n:
+        en: "Three Core Trace Principles"
+      right_i18n:
+        en: "Accuracy (exact location), Speed (current beats artistic), Neatness (readable)"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Per CFSMI PIP and B-GL-331-002/FP-001, prioritize Accuracy, Speed, and Neatness; always anchor with >=2 opposite-corner grid registration marks, cite Sheet Name/No/Series/Scale, and add a legend only for non-standard symbols (exact marginalia field order verified under V-08)."
+asset_refs: []
+is_active: true

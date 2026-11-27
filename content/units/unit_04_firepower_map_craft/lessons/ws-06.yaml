@@ -1,0 +1,20 @@
+lesson_id: "ws-06"
+node_id: "node-weapon-stats"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Platoon Range-Fan & Overmatch Map Drill"
+doctrine_card_i18n:
+  en: "Translate numeric weapon specs into terrain coverage on Sector Charlie: site C6 GPMG range fans to dominate the primary approach out to 900 m (canada.ca), assign M203A1 / 60 mm mortar high-angle fires to dead-ground creek draws unreachable by flat-trajectory weapons, and never calculate sustained ammo expenditure from mechanical cyclic rates."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "ws-06-map-01"
+  - "ws-06-map-02"
+  - "ws-06-tfw-01"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-07"
+  notes: "Uses Phase 2 map_draw_arc_zone and map_place_symbol on neutral plate map_firepower_sector_charlie; C6 bipod/tripod PAM ranges & tactical rates remain under V-07."

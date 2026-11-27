@@ -1,0 +1,45 @@
+exercise_id: "gm-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.walking_fixed_line_dead_ground_fix"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "dead-ground"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-06"
+  notes: "Walking fixed line & covering dead ground confirmed; exact C6 PAM fixed-line recording details tracked under V-06."
+prompt_i18n:
+  en: "What action must the Platoon Commander take after walking the C6 fixed line and discovering a 60 m dead-ground fold?"
+payload:
+  vignette_i18n:
+    en: "While physically walking your C6 GPMG(SF) fixed line across the Killing Zone before last light, you discover a 60 m shallow gully at 350 m where a crouched enemy soldier disappears below the grazing cone of fire."
+  time_limit_sec: 45
+  options:
+    - id: "opt_cover_dead_ground"
+      label_i18n:
+        en: "Record the dead ground on the range card/fire plan, cover the gully with high-angle fire (M203A1, 60 mm mortar, DF artillery, or Claymores), and tie obstacles to deny or canalize enemy out of it."
+    - id: "opt_raise_tripod"
+      label_i18n:
+        en: "Raise the C6 position onto the highest nearby hilltop so gravity pulls the bullets into the bottom of the gully."
+    - id: "opt_ignore_fold"
+      label_i18n:
+        en: "Ignore the 60 m fold because the enemy will still pass through grazing fire on either side."
+    - id: "opt_switch_cyclic"
+      label_i18n:
+        en: "Order the gunner to fire longer bursts at cyclic rate over the gully rim to create extra vertical dispersion."
+grading_rubric:
+  correct_option_id: "opt_cover_dead_ground"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Unattended dead ground inside a Killing Zone becomes an enemy assault staging point. Walk every fixed line at eye level, mark every dead-ground pocket on range cards, and cover it with high-angle weapons (M203A1, 60 mm mortar, artillery) or Claymores plus obstacles."
+asset_refs: []
+is_active: true

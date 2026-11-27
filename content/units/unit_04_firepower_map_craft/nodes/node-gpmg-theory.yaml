@@ -1,0 +1,25 @@
+node_id: "node-gpmg-theory"
+topic_id: "gp-machine-gun-theory"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 2
+dag_tier: 2
+node_type: "map_exercise"
+title_i18n:
+  en: "GPMG (C6) Theory & Fire Support"
+description_i18n:
+  en: "Cone of fire, beaten zone, grazing vs. plunging fire, classes of fire, SF tripod + C2A1 indirect dial sight fixed lines, and dead-ground coverage."
+prerequisite_node_ids:
+  - "node-weapon-stats"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+  - "b-gl-300-001"
+  - "ca-army-equip"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+  notes: "HIGHEST Phase 2 doctrinal gate (V-06): confirm exact B-GL-385-004/PT-001 C6 beaten-zone table by range, grazing-fire ceiling (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range, dial sight model (C2A1 vs. C2A2), wartime FPF safety angle (mils), overhead-fire clearance tables, and barrel-change intervals."

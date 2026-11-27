@@ -1,0 +1,50 @@
+exercise_id: "kz-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.killing_zone_anatomy_and_matrix"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "killing-zone"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-09"
+  notes: "KZ definition & B-GL-321-006 division matrix confirmed; exact CAF KZ border/hatch SOP under V-09."
+prompt_i18n:
+  en: "Match each Killing Zone (KZ) doctrinal concept to its CAF definition or planning element."
+payload:
+  pairs:
+    - pair_id: "kz-def"
+      left_i18n:
+        en: "Killing Zone (KZ) — B-GL-300-001 para 765.6"
+      right_i18n:
+        en: "Area where terrain reinforced with artificial obstacles fixes and destroys concentrating enemy under interlocking fires"
+    - pair_id: "kz-matrix"
+      left_i18n:
+        en: "KZ Division Matrix (B-GL-321-006)"
+      right_i18n:
+        en: "Weapon/callsign tasks, open-fire policy, target priority, location/arcs/day-night ID, mutual support, alternate tasks"
+    - pair_id: "kz-controls"
+      left_i18n:
+        en: "KZ Overlay Control Measures"
+      right_i18n:
+        en: "TRPs, Trigger / Open-Fire Lines, GREEN obstacles, DF/FPF targets, and converging direct-fire arcs"
+    - pair_id: "kz-build-order"
+      left_i18n:
+        en: "Platoon Defensive Siting Priority"
+      right_i18n:
+        en: "Build around the KZ and key direct-fire weapons (anti-armour & GPMGs) first, then site rifle sections to protect them"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "A Killing Zone is an integrated system of canalizing terrain, GREEN obstacles, interlocking direct/indirect fires, and explicit fire-control measures organized through the 6-element KZ Division Matrix."
+asset_refs: []
+is_active: true

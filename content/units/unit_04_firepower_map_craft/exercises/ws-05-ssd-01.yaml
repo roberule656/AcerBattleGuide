@@ -1,0 +1,47 @@
+exercise_id: "ws-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.high_angle_dead_ground_selection"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "caf-weapon-stats"
+  - "fire-layering"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-385-004"
+  - "b-gl-385-016"
+classification_attestation: "unclassified_public"
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-07"
+  notes: "Tactical weapon-to-target pairing confirmed; exact M203A1 point/area & 60 mm mortar PAM range tables remain under V-07."
+prompt_i18n:
+  en: "Select the best platoon weapon pairing to neutralize enemy infantry taking shelter inside a sunken creek draw at 300 m."
+payload:
+  vignette_i18n:
+    en: "Your platoon fire base has a C6 GPMG, C9A2 LMGs, C7A2 rifles, M203A1 40 mm grenade launchers, and a 60 mm mortar available. An enemy dismounted squad dives into a deep sunken creek draw 300 m ahead, completely shielded from flat-trajectory direct fire."
+  time_limit_sec: 45
+  options:
+    - id: "opt_high_angle_plus_mg"
+      label_i18n:
+        en: "Engage the sunken draw with high-angle M203A1 / 60 mm mortar HE while keeping C6/C9 bursts trained on the lip and exits to pin or catch them flushing out."
+    - id: "opt_c6_cyclic_only"
+      label_i18n:
+        en: "Switch the C6 to continuous cyclic fire at the top of the creek bank to shoot through the terrain fold."
+    - id: "opt_m72_heat"
+      label_i18n:
+        en: "Fire M72A5-C1 HEAT rockets over the draw at 300 m to detonate above the enemy."
+    - id: "opt_c8_semi"
+      label_i18n:
+        en: "Assign C8A3 carbines alone to suppress the bottom of the sunken draw."
+grading_rubric:
+  correct_option_id: "opt_high_angle_plus_mg"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Flat-trajectory direct fire (C6, C9A2, C7A2/C8A3) cannot reach into dead ground. Pair high-angle weapons (M203A1 40 mm / 60 mm mortar) to plunge fire into the fold while C6/C9 guns dominate the exits."
+asset_refs: []
+is_active: true

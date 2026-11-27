@@ -1,0 +1,40 @@
+exercise_id: "kz-01-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.highest_hill_and_exposed_vg_trap"
+srs_profile: "visual_symbol"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "terrain-analysis"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this common misconception about selecting and controlling Vital Ground, then select the correct doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "The highest hilltop in a platoon sector is always its Vital Ground, and the platoon must physically dig in on top of that hilltop to control it."
+  rationale_options:
+    - id: "rat_vg_mission_control_by_fire"
+      label_i18n:
+        en: "Vital Ground is mission-dependent (e.g., a bridge or defile blocking the main approach) and is controlled by observation and interlocking fire — you do NOT have to sit exposed on top of it."
+    - id: "rat_vg_always_highest"
+      label_i18n:
+        en: "Highest elevation always dictates Vital Ground regardless of enemy approaches or mission."
+    - id: "rat_vg_must_occupy"
+      label_i18n:
+        en: "Vital Ground can be a bridge, but troops must always dig in directly on top of the Vital Ground feature itself."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_vg_mission_control_by_fire"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Never equate 'highest hill' with Vital Ground — VG depends on the mission and enemy approaches (such as a choke-point crossing). Moreover, you control VG/KT by observation and fire from concealed mutually supporting positions rather than sitting exposed on top."
+asset_refs: []
+is_active: true

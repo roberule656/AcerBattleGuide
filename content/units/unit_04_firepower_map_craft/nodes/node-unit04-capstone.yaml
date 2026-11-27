@@ -1,0 +1,33 @@
+node_id: "node-unit04-capstone"
+topic_id: "unit-04-capstone"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 5
+dag_tier: 3
+node_type: "boss_check"
+title_i18n:
+  en: "Unit 4 Capstone: Firepower & Map Craft Check"
+description_i18n:
+  en: "Interleaved Unit 4 mastery check combining CAF weapon overmatch, C6 GPMG enfilade fixed-line theory, B-GL-331-003 map traces, and VG/KT/KZ tactical siting."
+prerequisite_node_ids:
+  - "node-weapon-stats"
+  - "node-gpmg-theory"
+  - "node-map-traces"
+  - "node-killing-zones-vital-ground"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-331-002"
+  - "b-gl-331-003"
+  - "b-gl-382-001"
+  - "b-gl-385-004"
+  - "b-gl-321-006"
+xp_reward: 40
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-06"
+    - "V-07"
+    - "V-08"
+    - "V-09"
+  notes: "Phase 2 capstone gated behind DIN SME confirmation of V-06 (C6 PAM), V-07 (B-GL-385 weapon PAMs), V-08 (B-GL-331-002 trace marginalia), and V-09 (VG/KT/KZ hatch SOP)."
