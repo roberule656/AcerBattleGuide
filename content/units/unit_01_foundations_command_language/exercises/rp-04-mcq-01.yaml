@@ -1,0 +1,42 @@
+exercise_id: "rp-04-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.net_security_and_report_triggers"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-security"
+doctrine_ref_ids:
+  - "acp-125-g"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-03"
+  notes: "ACP 125(G) para 213d/248 & B-GL-309-003 consolidation SITREP confirmed; full CAF Contact/SITREP/LOCSTAT line templates pending V-03."
+prompt_i18n:
+  en: "Under ACP 125(G) para 213d and para 248, which practice is doctrinally required when sending tactical reports on a non-secure voice net?"
+payload:
+  options:
+    - id: "opt_20s_encode"
+      label_i18n:
+        en: "Keep individual transmissions <= 20 seconds and properly encode locations, timings, and intentions instead of using informal veiled speech."
+    - id: "opt_veiled"
+      label_i18n:
+        en: "Use informal 'veiled speech' (casual slang/nicknames) for locations and timings because it is faster than encoding."
+    - id: "opt_hold_ptt"
+      label_i18n:
+        en: "Hold PTT continuously for 45-60 seconds so the whole Contact Report stays in one uninterrupted transmission."
+    - id: "opt_i_spell_grid"
+      label_i18n:
+        en: "Always precede every grid reference with 'FIGURES' and every callsign with 'I SPELL'."
+grading_rubric:
+  correct_option_id: "opt_20s_encode"
+  is_safety_critical: false
+explanation_i18n:
+  en: "ACP 125(G) limits individual transmissions to <= 20 seconds (para 213d) to reduce intercept/DF exposure, warns that informal veiled speech provides poor security (para 248), and omits 'I SPELL'/'FIGURES' before grids and callsigns (paras 307/310)."
+asset_refs: []
+is_active: true

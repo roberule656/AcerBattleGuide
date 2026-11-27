@@ -1,0 +1,18 @@
+lesson_id: "bp16-06"
+node_id: "node-bp-16-steps"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Concurrent Activity & Time Compression Drill"
+doctrine_card_i18n:
+  en: "Battle Procedure is parallel/concurrent across echelons — push a Wng O early so your 2IC runs concurrent activity (kit, ammo, meals, rest) while you plan and recce. During Mission Analysis, do NOT list routine SOP tasks (sending SITREPs, routine refuelling) as implied tasks. Under severe time pressure (B-GL-309-003/FT-001, 3-2-2), the minimum streamlined steps are: Issue Wng O, Move to RV and Receive Orders, and Issue Orders."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "bp16-06-tfw-01"
+  - "bp16-06-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-300-001/FP-001 & B-GL-309-003/FT-001 (3-2-2)."

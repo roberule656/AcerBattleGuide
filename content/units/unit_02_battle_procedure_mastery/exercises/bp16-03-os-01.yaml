@@ -1,0 +1,48 @@
+exercise_id: "bp16-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.steps_9_to_12_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-01"
+  notes: "Follows 2021 Line of Sight / BattlePro merged Step 9; V-01 checks CTC phrasing vs Fig 6-12."
+prompt_i18n:
+  en: "Order Steps 9 to 12 of CAF Battle Procedure from ninth to twelfth."
+payload:
+  items:
+    - id: "bp_09"
+      label_i18n:
+        en: "9. Recce Plan and Conduct Recce"
+    - id: "bp_10"
+      label_i18n:
+        en: "10. Complete Estimate and Plan; Deliver Back Brief"
+    - id: "bp_11"
+      label_i18n:
+        en: "11. Issue a Supplementary Warning Order"
+    - id: "bp_12"
+      label_i18n:
+        en: "12. Prepare and Issue Orders (SMESC)"
+grading_rubric:
+  correct_order:
+    - "bp_09"
+    - "bp_10"
+    - "bp_11"
+    - "bp_12"
+  critical_step_ids:
+    - "bp_09"
+    - "bp_12"
+explanation_i18n:
+  en: "Steps 9-12 close out PLAN: conduct recce (9), complete estimate/plan and back-brief higher if required (10), push a Supplementary Warning Order for any newly discovered timings/kit/prelim moves (11), and issue formal SMESC orders (12)."
+asset_refs: []
+is_active: true

@@ -1,0 +1,42 @@
+exercise_id: "hs-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.send_up_the_count_application"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 2
+skill_tags:
+  - "hand-signals"
+  - "night-discipline"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Your patrol just crossed a linear danger area in near-zero visibility. How do you confirm accountability silently?"
+payload:
+  vignette_i18n:
+    en: "It is 0230 hrs in dense bush. Your patrol has just finished crossing a track (danger area) and taken up a brief halt on the far side. You cannot see the rear of the file."
+  time_limit_sec: 35
+  options:
+    - id: "opt_count_up"
+      label_i18n:
+        en: "Initiate 'Send Up the Count': last man taps the soldier ahead and whispers 'one', next whispers 'two', up to Patrol Comd."
+    - id: "opt_radio_roll"
+      label_i18n:
+        en: "Do a full radio roll call by callsign on the platoon net."
+    - id: "opt_bird_call"
+      label_i18n:
+        en: "Have the rear man give two quiet owl calls once clear of the track."
+    - id: "opt_wait_dawn"
+      label_i18n:
+        en: "Continue moving immediately and check headcount at the next major RV."
+grading_rubric:
+  correct_option_id: "opt_count_up"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001 para 81, 'Send Up the Count' (tactile tap + whispered sequential number from rear man forward to Patrol Comd) is mandatory after danger areas, obstacles, contact, and halts."
+asset_refs: []
+is_active: true

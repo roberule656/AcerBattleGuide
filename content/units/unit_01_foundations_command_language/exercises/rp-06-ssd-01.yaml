@@ -1,0 +1,44 @@
+exercise_id: "rp-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.no_play_and_readback_drill"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "radio-procedure-prowords"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-03"
+  notes: "NO PLAY proword confirmed in ACP 125(G) Ch 3 Annex A; local callsign conventions tracked under V-03."
+prompt_i18n:
+  en: "During a field exercise, a soldier suffers a real severe ankle fracture while the net is busy with simulated contact traffic. Which proword breaks through to announce a real-world emergency?"
+payload:
+  vignette_i18n:
+    en: "Your platoon is conducting a simulated tactical advance on exercise. A rifleman falls into a gully and sustains a genuine suspected fracture requiring immediate real-world medical evacuation."
+  time_limit_sec: 30
+  options:
+    - id: "opt_no_play"
+      label_i18n:
+        en: "Transmit 'NO PLAY' to distinguish a real-world non-exercise emergency from exercise traffic."
+    - id: "opt_beadwindow"
+      label_i18n:
+        en: "Transmit 'BEADWINDOW' to halt simulated combat traffic."
+    - id: "opt_wait_out"
+      label_i18n:
+        en: "Transmit 'WAIT OUT' and wait until the simulated attack concludes."
+    - id: "opt_words_twice"
+      label_i18n:
+        en: "Transmit 'WORDS TWICE' so everyone realizes the injury is real."
+grading_rubric:
+  correct_option_id: "opt_no_play"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per ACP 125(G) Ch 3 Annex A, NO PLAY unambiguously flags a real-world non-exercise emergency on an exercise net. BEADWINDOW is for EEFI security breaches."
+asset_refs: []
+is_active: true

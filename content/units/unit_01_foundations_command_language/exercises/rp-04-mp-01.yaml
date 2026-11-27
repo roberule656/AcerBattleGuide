@@ -1,0 +1,46 @@
+exercise_id: "rp-04-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.rsvp_speech_method"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "radio-procedure-prowords"
+  - "rsvp"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each letter of ACP 125(G) R.S.V.P. (para 302) to its exact speech technique."
+payload:
+  pairs:
+    - pair_id: "rsvp-r"
+      left_i18n:
+        en: "R — Rhythm"
+      right_i18n:
+        en: "Short sensible phrases; release PTT during pauses"
+    - pair_id: "rsvp-s"
+      left_i18n:
+        en: "S — Speed"
+      right_i18n:
+        en: "Slightly slower than normal conversation by lengthening pauses between phrases"
+    - pair_id: "rsvp-v"
+      left_i18n:
+        en: "V — Volume"
+      right_i18n:
+        en: "Normal conversational volume (shouting distorts)"
+    - pair_id: "rsvp-p"
+      left_i18n:
+        en: "P — Pitch"
+      right_i18n:
+        en: "Slightly higher than normal conversation for clarity"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "ACP 125(G) para 302 defines R.S.V.P.: Rhythm (short phrases, release PTT), Speed (lengthen pauses between phrases rather than dragging words), Volume (normal, or whisper on whisper setting), Pitch (slightly higher)."
+asset_refs: []
+is_active: true

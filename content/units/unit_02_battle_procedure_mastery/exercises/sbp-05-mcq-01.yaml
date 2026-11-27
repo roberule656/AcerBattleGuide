@@ -1,0 +1,39 @@
+exercise_id: "sbp-05-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.getm_battle_order_application"
+srs_profile: "tactical_scenario"
+exercise_type: "mcq"
+difficulty: 3
+skill_tags:
+  - "section-battle-procedure"
+  - "getm"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Your section takes fire from a bunker 120 m ahead. Group 1 is suppressing. Which immediate order follows CAF G.E.T.M. structure cleanly while preserving group integrity?"
+payload:
+  options:
+    - id: "opt_getm_clean"
+      label_i18n:
+        en: "'Group 2 — enemy bunker at the lone pine 120 m — flank right and assault — section fire & movement, NOW!'"
+    - id: "opt_full_smesc"
+      label_i18n:
+        en: "Call both groups back into a shell scrape and deliver a 5-paragraph SMESC order with Service and Support."
+    - id: "opt_split_teams"
+      label_i18n:
+        en: "Pull one rifleman from Group 1 and one from Group 2 to form an ad-hoc assault pair without naming the enemy or move order."
+    - id: "opt_missing_task"
+      label_i18n:
+        en: "'Everyone — move right soon!' without naming group, enemy, or cover vs. assault task."
+grading_rubric:
+  correct_option_id: "opt_getm_clean"
+  is_safety_critical: true
+explanation_i18n:
+  en: "G.E.T.M. supplies Group (Group 2), Enemy (bunker at lone pine 120 m), Task (flank right and assault), and Move Order (movement type and time: NOW), while keeping Group 1 / Group 2 integrity intact."
+asset_refs: []
+is_active: true

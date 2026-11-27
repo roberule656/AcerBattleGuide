@@ -1,0 +1,45 @@
+exercise_id: "pbp-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.wngo_four_mandatory_contents"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "warning-order"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 4 mandatory Warning Order contents per B-GL-309-003/FT-001 (3-2-13)."
+payload:
+  items:
+    - id: "wngo_1_sit"
+      label_i18n:
+        en: "1. General outline of situation and probable task / intent"
+    - id: "wngo_2_ogp"
+      label_i18n:
+        en: "2. Location and time of O Gp RV"
+    - id: "wngo_3_deg"
+      label_i18n:
+        en: "3. Degree of warning ('NO MOVE BEFORE ...' or 'BE AT ... NOTICE TO MOVE FROM ...')"
+    - id: "wngo_4_ack"
+      label_i18n:
+        en: "4. Acknowledgement"
+grading_rubric:
+  correct_order:
+    - "wngo_1_sit"
+    - "wngo_2_ogp"
+    - "wngo_3_deg"
+    - "wngo_4_ack"
+  critical_step_ids:
+    - "wngo_2_ogp"
+    - "wngo_3_deg"
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-13), every Warning Order must contain: 1. Situation & probable task/intent, 2. O Gp RV location & time, 3. Degree of warning (NMB/NTM), and 4. Acknowledgement (plus any helpful admin/kit/prelim move details)."
+asset_refs: []
+is_active: true

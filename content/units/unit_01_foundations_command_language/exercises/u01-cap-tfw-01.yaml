@@ -1,0 +1,40 @@
+exercise_id: "u01-cap-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit01.capstone_safety_and_symbol_check"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "unit-01-capstone"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "acp-125-g"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this combined command-language statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "On a tactical overlay, an enemy minefield is drawn in RED and a Phase Line requires the lead platoon to halt automatically upon reaching it."
+  rationale_options:
+    - id: "rat_green_report"
+      label_i18n:
+        en: "ALL obstacles (friendly or enemy) are drawn in GREEN, and units report crossing a Phase Line without halting unless ordered."
+    - id: "rat_red_halt"
+      label_i18n:
+        en: "Enemy obstacles are always red, and every Phase Line is an automatic halt line."
+    - id: "rat_black_halt"
+      label_i18n:
+        en: "Enemy minefields are drawn in yellow, and Phase Lines apply only to vehicle moves."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_green_report"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Both parts violate B-GL-331-003/FP-001: ALL obstacles are drawn in GREEN, and Phase Lines (PL) are report lines that units do NOT halt at unless explicitly ordered."
+asset_refs: []
+is_active: true

@@ -1,0 +1,50 @@
+exercise_id: "orv-05-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.five_point_contingency_verbatim_order"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "occupying-an-orv"
+  - "five-point-contingency"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 5 points of the official CAF Five-Point Contingency Plan (B-GL-392-004/FP-001 para 82) from Point 1 to Point 5."
+payload:
+  items:
+    - id: "fpc_1_what"
+      label_i18n:
+        en: "1. What are you going to do?"
+    - id: "fpc_2_who"
+      label_i18n:
+        en: "2. Who is going (element / team / individual)?"
+    - id: "fpc_3_where"
+      label_i18n:
+        en: "3. Where are you going (bearing in mils & distance)?"
+    - id: "fpc_4_howlong"
+      label_i18n:
+        en: "4. How long will you be gone & what to do if timings are missed?"
+    - id: "fpc_5_contact"
+      label_i18n:
+        en: "5. What to do if any part of the patrol comes under contact? (Close: 'Confirm what I've just said.')"
+grading_rubric:
+  correct_order:
+    - "fpc_1_what"
+    - "fpc_2_who"
+    - "fpc_3_where"
+    - "fpc_4_howlong"
+    - "fpc_5_contact"
+  critical_step_ids:
+    - "fpc_3_where"
+    - "fpc_4_howlong"
+    - "fpc_5_contact"
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001 para 82: 1. What, 2. Who, 3. Where (bearing in mils & distance), 4. How long & missed timings, 5. Contact actions — always ending with 'Confirm what I've just said.'"
+asset_refs: []
+is_active: true

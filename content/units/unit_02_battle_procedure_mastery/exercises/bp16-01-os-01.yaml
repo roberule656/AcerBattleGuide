@@ -1,0 +1,48 @@
+exercise_id: "bp16-01-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.steps_1_to_4_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-01"
+  notes: "Follows 2021 Line of Sight / BattlePro 16-step sequence; V-01 confirms CTC/PLQ wording vs B-GL-300-001/FP-001 Fig 6-12."
+prompt_i18n:
+  en: "Order Steps 1 to 4 of CAF Battle Procedure from first to fourth."
+payload:
+  items:
+    - id: "bp_01"
+      label_i18n:
+        en: "1. Receive Warning Order (Wng O)"
+    - id: "bp_02"
+      label_i18n:
+        en: "2. Quick Time (Quick Time Appreciation / 1/3-2/3 check)"
+    - id: "bp_03"
+      label_i18n:
+        en: "3. Quick Map (Quick Map Study)"
+    - id: "bp_04"
+      label_i18n:
+        en: "4. Receive Orders"
+grading_rubric:
+  correct_order:
+    - "bp_01"
+    - "bp_02"
+    - "bp_03"
+    - "bp_04"
+  critical_step_ids:
+    - "bp_01"
+    - "bp_04"
+explanation_i18n:
+  en: "Steps 1-4 are: 1. Receive Wng O, 2. Quick Time, 3. Quick Map, 4. Receive Orders. (Note: B-GL-300-001/FP-001 Fig 6-12 merges Quick Map & Time into one step and splits Prepare/Conduct Recce — both yield 16 steps.)"
+asset_refs: []
+is_active: true

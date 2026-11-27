@@ -7,7 +7,7 @@ node_type: "boss_check"
 title_i18n:
   en: "Unit 2 Capstone: Battle Procedure Check"
 description_i18n:
-  en: "Unit 2 mastery gate across 16 Steps, Section BP, and Platoon BP (stub awaiting Unit 2 lessons)."
+  en: "Unit 2 mastery check integrating 16 Steps of Battle Procedure, Section Battle Procedure, and Platoon Battle Procedure."
 prerequisite_node_ids:
   - "node-section-bp"
   - "node-platoon-bp"
@@ -18,8 +18,8 @@ xp_reward: 40
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "likely"
+  status: "needs_official_confirmation"
   gate_ids:
     - "V-01"
     - "V-05"
-  notes: "Stub node awaiting Unit 2 lesson authoring."
+  notes: "Capstone authored from confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."

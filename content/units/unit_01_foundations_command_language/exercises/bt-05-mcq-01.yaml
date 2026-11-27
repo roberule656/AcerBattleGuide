@@ -1,0 +1,40 @@
+exercise_id: "bt-05-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.decisive_engagement_obligation"
+srs_profile: "tactical_scenario"
+exercise_type: "mcq"
+difficulty: 3
+skill_tags:
+  - "battle-task-words-symbols"
+  - "confusion-pair"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Which CAF Mission Task Verb explicitly trades space for time by slowing enemy momentum WITHOUT, in principle, becoming decisively engaged?"
+payload:
+  options:
+    - id: "opt_delay"
+      label_i18n:
+        en: "DELAY"
+    - id: "opt_block"
+      label_i18n:
+        en: "BLOCK"
+    - id: "opt_retain"
+      label_i18n:
+        en: "RETAIN"
+    - id: "opt_seize"
+      label_i18n:
+        en: "SEIZE"
+grading_rubric:
+  correct_option_id: "opt_delay"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001: DELAY trades space for time without, in principle, becoming decisively engaged. By contrast, BLOCK may require retaining terrain and accepting decisive engagement."
+asset_refs: []
+is_active: true

@@ -1,0 +1,39 @@
+exercise_id: "u02-cap-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit02.capstone_battle_drill_1_and_sentry_rule"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "unit-02-capstone"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Section Battle Procedure decision and select the doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "If a Section Commander has not received Platoon Commander authorization to test fire, they should still test fire one 3-round C7 burst per rifleman during Battle Drill 1 to be certain weapons function."
+  rationale_options:
+    - id: "rat_only_plcomd_auth"
+      label_i18n:
+        en: "Battle Drill 1 test fire is conducted ONLY when explicitly authorized by the Platoon Commander (B-GL-309-003 Fig 5-2-1) so tactical security is not compromised."
+    - id: "rat_always_fire"
+      label_i18n:
+        en: "Test firing is mandatory before every operation regardless of Pl Comd authorization."
+    - id: "rat_c9_only"
+      label_i18n:
+        en: "Unauthorized test firing is allowed for C7 rifles but prohibited only for C9 LMGs."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_only_plcomd_auth"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Unauthorized test firing compromises platoon security. Per B-GL-309-003/FT-001 Fig 5-2-1, test fire during Battle Drill 1 ONLY if explicitly authorized by the Platoon Commander."
+asset_refs: []
+is_active: true

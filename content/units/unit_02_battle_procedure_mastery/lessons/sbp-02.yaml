@@ -1,0 +1,18 @@
+lesson_id: "sbp-02"
+node_id: "node-section-bp"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Section BP Sequence, Battle Drill 1 & Rehearsal Priorities"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 Ch 3 Sec 2 & Ch 5 Sec 2 (Fig 5-2-1): Rehearsal priority order is 1. Action on Objective / Contingencies, 2. Fire & Movement, 3. Action on Contact, 4. Movement techniques, 5. CASEVAC. Battle Drill 1 (Preparation for Battle) checks darkened skin, foliage/scrim, sights/zero, loaded mags & tracer, grenades, no rattles — and test fires ONLY if authorized by the Platoon Commander (C7 min 3 rds rep / 2x3 auto; C9 min 2x3 bursts)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "sbp-02-os-01"
+  - "sbp-02-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2 & Ch 5 Sec 2 Fig 5-2-1."

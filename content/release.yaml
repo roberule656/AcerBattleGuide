@@ -1,10 +1,11 @@
-release_id: "2026.11.0-mvp-seed"
-doctrine_baseline: "CAF Unclassified Study Seed (Workstream A/B/F v1.0.0 — pending SME gates V-01..V-05)"
-published_at: "2026-11-27T17:00:00Z"
+release_id: "2026.11.1-mvp-units-1-3"
+doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-3 Complete (Workstream A/B/F v1.0.0; SME gates V-01..V-05 flagged)"
+published_at: "2026-11-27T18:30:00Z"
 min_app_version: "0.1.0"
 classification_attestation: "unclassified_public"
 changelog_md: |
-  Initial MVP scaffold seed pack:
-  - Unit 1 (Foundations & Command Language): starter lessons for Hand Signals, Radio Voice Procedure & Prowords, and Battle Task Words & Tactical Symbols (including synthetic starter map_identify drill).
-  - Units 2 & 3 (Battle Procedure Mastery, Patrolling & Field Execution): canonical MVP v1.0 DAG node stubs ready for SME-verified lesson authoring.
-  - All open verification gates (V-01 through V-05, V-13) are explicitly flagged in content metadata.
+  Units 1-3 MVP v1.0 Curriculum Release:
+  - Unit 1 (Foundations & Command Language): all 17 core lessons + Unit 1 Capstone across Hand Signals (hs-01..05), Radio Voice Procedure & Prowords (rp-01..06), and Battle Task Words & Tactical Symbols (bt-01..06).
+  - Unit 2 (Battle Procedure Mastery): all 18 core lessons + Unit 2 Capstone across 16 Steps of Battle Procedure (bp16-01..07), Section Battle Procedure (sbp-01..05), and Platoon Battle Procedure (pbp-01..06).
+  - Unit 3 (Patrolling & Field Execution): all 5 core lessons + Unit 3 Capstone across Occupying an ORV (orv-01..05) with synthetic Sector Bravo map_identify drills.
+  - All confirmed doctrine authored strictly from Workstreams A/B/F; every item impacted by ship-blocking gates V-01..V-05 is explicitly flagged needs_official_confirmation with gate_ids, and V-13 post-launch spot-checks are tagged on pbp-01 and orv-02.

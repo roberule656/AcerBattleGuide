@@ -1,0 +1,47 @@
+exercise_id: "u02-cap-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit02.capstone_mnemonics_and_groups"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 3
+skill_tags:
+  - "unit-02-capstone"
+  - "interleaved-recall"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Unit 2 Battle Procedure acronym or group to its exact CAF doctrinal meaning."
+payload:
+  pairs:
+    - pair_id: "u2-smesc"
+      left_i18n:
+        en: "SMESC"
+      right_i18n:
+        en: "Situation, Mission, Execution, Service and Support, Command and Signals"
+    - pair_id: "u2-getm"
+      left_i18n:
+        en: "G.E.T.M."
+      right_i18n:
+        en: "Group, Enemy, Task (cover/assault), Move Order — Section immediate battle orders"
+    - pair_id: "u2-rgp"
+      left_i18n:
+        en: "Platoon R Gp"
+      right_i18n:
+        en: "Pl Comd, Signaller, and attached support weapons reps for tactical recce"
+    - pair_id: "u2-recce-party"
+      left_i18n:
+        en: "Platoon Recce Party"
+      right_i18n:
+        en: "Pl 2IC + section guide(s) sent ahead to clear/prep a new area and guide Main Body in"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Mastery of Unit 2 prevents mixing CAF SMESC with US SMEAC, distinguishes R Gp from Recce Party, and locks in G.E.T.M. for immediate section battle orders."
+asset_refs: []
+is_active: true

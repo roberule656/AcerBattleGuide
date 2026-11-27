@@ -1,0 +1,18 @@
+lesson_id: "bt-05"
+node_id: "node-battle-task-symbols"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Discriminating Confusable Task Words"
+doctrine_card_i18n:
+  en: "Interleaved contrast drill on the top CAF leadership exam traps: DESTROY (until reconstituted) vs NEUTRALIZE (temporary/mission-scoped) vs FIX (deny mobility); BLOCK (may accept decisive engagement) vs DELAY & SCREEN (avoid decisive engagement); SEIZE vs OCCUPY vs SECURE vs RETAIN."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "bt-05-tfw-01"
+  - "bt-05-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-331-003/FP-001 pp. 35-39 & Workstream A contrast rules."

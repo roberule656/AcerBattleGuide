@@ -7,7 +7,7 @@ node_type: "core"
 title_i18n:
   en: "Section Battle Procedure"
 description_i18n:
-  en: "Section Comd vs 2IC concurrent duties, G.E.T.M. battle orders, Battle Drill 1, and rehearsal priorities. Stub awaiting V-05 check."
+  en: "Section Comd vs 2IC concurrent duties, Battle Drill 1, rehearsal priorities, Section Combat Estimate (COPPED), SMESC, and G.E.T.M. battle orders."
 prerequisite_node_ids:
   - "node-bp-16-steps"
   - "node-hand-signals"

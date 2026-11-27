@@ -1,0 +1,18 @@
+lesson_id: "pbp-02"
+node_id: "node-platoon-bp"
+order_index: 2
+mode: "memorize"
+srs_profile: "numeric_fact"
+title_i18n:
+  en: "Time Appreciation & Backward Planning (1/3-2/3 Rule)"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-5): Reverse-plan backward from H-Hour / NMB / fixed milestones (first/last light, movement, final briefing, inspections, rehearsals, rest). Commanders take NO MORE THAN 1/3 of the remaining time for planning and issuing orders, leaving AT LEAST 2/3 for subordinate preparation."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "pbp-02-fc-01"
+  - "pbp-02-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 (3-2-5) & B-GL-300-001/FP-001."

@@ -1,0 +1,49 @@
+exercise_id: "sbp-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.rehearsal_priority_order"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "rehearsals"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 5 Section rehearsal priorities from highest priority (1) to lowest (5)."
+payload:
+  items:
+    - id: "reh_1_obj"
+      label_i18n:
+        en: "1. Action on Objective / Contingencies"
+    - id: "reh_2_fm"
+      label_i18n:
+        en: "2. Fire & Movement"
+    - id: "reh_3_contact"
+      label_i18n:
+        en: "3. Action on Contact"
+    - id: "reh_4_move"
+      label_i18n:
+        en: "4. Movement techniques"
+    - id: "reh_5_casevac"
+      label_i18n:
+        en: "5. CASEVAC"
+grading_rubric:
+  correct_order:
+    - "reh_1_obj"
+    - "reh_2_fm"
+    - "reh_3_contact"
+    - "reh_4_move"
+    - "reh_5_casevac"
+  critical_step_ids:
+    - "reh_1_obj"
+    - "reh_2_fm"
+explanation_i18n:
+  en: "When time is short, rehearse in strict priority order: 1. Action on Objective/Contingencies, 2. Fire & Movement, 3. Action on Contact, 4. Movement techniques, 5. CASEVAC."
+asset_refs: []
+is_active: true

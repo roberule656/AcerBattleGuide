@@ -1,0 +1,39 @@
+exercise_id: "bp16-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.implied_tasks_vs_routine_sops"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "mission-analysis"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Mission Analysis habit and choose the correct doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "During Step 5 (Mission Analysis), a commander should record routine SOP actions such as sending scheduled SITREPs and routine refuelling as 'implied tasks'."
+  rationale_options:
+    - id: "rat_not_implied"
+      label_i18n:
+        en: "Routine SOP tasks (e.g., sending SITREPs, routine refuelling) are NOT implied tasks; implied tasks are unstated mission-specific tasks required to accomplish assigned tasks."
+    - id: "rat_all_implied"
+      label_i18n:
+        en: "Every recurring administrative SOP must be listed as an implied task in Mission Analysis."
+    - id: "rat_skip_ma"
+      label_i18n:
+        en: "Platoon commanders do not perform Mission Analysis; only battalion staffs do."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_not_implied"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Treating routine SOP tasks (like routine SITREPs or routine refuelling) as implied tasks is a classic Battle Procedure error that clutters Mission Analysis and wastes planning time."
+asset_refs: []
+is_active: true

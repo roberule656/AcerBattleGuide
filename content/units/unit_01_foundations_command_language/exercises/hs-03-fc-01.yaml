@@ -1,0 +1,54 @@
+exercise_id: "hs-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.roles_obstacles_night"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "hand-signals"
+  - "night-signals"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-02"
+  notes: "Text confirmed from B-GL-392-004/FP-001 Fig 4-13 & para 76; Annex B mounted visual plates pending V-02."
+prompt_i18n:
+  en: "Review patrol group, obstacle, and night/silent-count signals, then confirm recall."
+payload:
+  cards:
+    - card_id: "hs-fc-groups"
+      front_i18n:
+        en: "RECCE GROUP vs. ASSAULT GROUP vs. SUPPORT / GUN GROUP"
+      back_i18n:
+        en: "RECCE GROUP: clenched fist, forefinger upright. ASSAULT GROUP: clenched fist. SUPPORT / GUN GROUP: fingers forming a 'V'."
+    - card_id: "hs-fc-ogp-recce"
+      front_i18n:
+        en: "O GROUP vs. RECCE"
+      back_i18n:
+        en: "O GROUP: hand open/closed in a 'talking' motion. RECCE: hand held up to eye like a monocle."
+    - card_id: "hs-fc-obs-mines"
+      front_i18n:
+        en: "OBSTACLE vs. MINES vs. AMBUSH"
+      back_i18n:
+        en: "OBSTACLE: arm crossed with weapon forming an 'X'. MINES: open flower, fingers open, palm down. AMBUSH: hand held to chin, palm in, fingers open (ENEMY AMBUSH = preceded by ENEMY thumb-down)."
+    - card_id: "hs-fc-night-light"
+      front_i18n:
+        en: "Light Recognition Signal (Night)"
+      back_i18n:
+        en: "Short/long flash sequence using ONE flashlight filter colour only (e.g., 3 short -> reply 1 short, 2 long)."
+    - card_id: "hs-fc-count"
+      front_i18n:
+        en: "Send Up the Count (B-GL-392-004 para 81)"
+      back_i18n:
+        en: "Last man taps the soldier ahead and whispers 'one', next whispers 'two', up to Patrol Comd — mandatory after danger areas, obstacles, contact, and halts."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Distinguish OBSTACLE ('X' with weapon) from MINES (open flower palm down), and Pl WO (3 fingers against arm) from Pl/Ptl Comd (2 fingers on shoulder) and Sect Comd (2 fingers against arm)."
+asset_refs: []
+is_active: true

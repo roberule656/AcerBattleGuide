@@ -1,0 +1,48 @@
+exercise_id: "bt-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "symbols.control_measure_rules_match"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "battle-task-words-symbols"
+  - "control-measures"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-04"
+  notes: "Core B-GL-331-003/FP-001 rules confirmed; APP-6(C)/(D) graphic delta check pending V-04."
+prompt_i18n:
+  en: "Match each tactical map graphic rule to its B-GL-331-003/FP-001 convention."
+payload:
+  pairs:
+    - pair_id: "cm-p-flot"
+      left_i18n:
+        en: "FLOT (Forward Line of Own Troops)"
+      right_i18n:
+        en: "Drawn in BLUE"
+    - pair_id: "cm-p-obs"
+      left_i18n:
+        en: "Minefields, wire, roadblocks, craters"
+      right_i18n:
+        en: "Drawn in GREEN (all obstacles)"
+    - pair_id: "cm-p-pl"
+      left_i18n:
+        en: "Phase Line (PL)"
+      right_i18n:
+        en: "Report crossing; do NOT halt unless ordered"
+    - pair_id: "cm-p-oval"
+      left_i18n:
+        en: "Defensive Position oval gap"
+      right_i18n:
+        en: "Placed on the side AWAY from the enemy with unit size in black"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Every obstacle is GREEN, FLOT is BLUE, Phase Lines are report lines (never automatic halts), and defensive oval gaps always sit on the side away from the enemy."
+asset_refs: []
+is_active: true

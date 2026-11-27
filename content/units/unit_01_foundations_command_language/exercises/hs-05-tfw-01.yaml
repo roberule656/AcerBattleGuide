@@ -1,0 +1,39 @@
+exercise_id: "hs-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.night_filter_and_bird_call_prohibition"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "hand-signals"
+  - "night-discipline"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this night patrol signalling plan and pick the doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "To make night recognition signals harder for the enemy to spoof, a patrol should alternate between red and green flashlight filters during a challenge-and-reply sequence."
+  rationale_options:
+    - id: "rat_one_colour"
+      label_i18n:
+        en: "B-GL-392-004/FP-001 para 76 specifies a short/long flash sequence using ONE flashlight filter colour only."
+    - id: "rat_multi_ok"
+      label_i18n:
+        en: "Alternating filter colours is recommended whenever two patrol elements link up at night."
+    - id: "rat_bird_call"
+      label_i18n:
+        en: "Flashlights are forbidden at night; patrols should use bird calls instead."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_one_colour"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Per B-GL-392-004/FP-001 para 76, light recognition signals use a rehearsed short/long flash sequence with ONE flashlight filter colour only (multi-coloured filters cause confusion/compromise, and bird/animal calls are explicitly discouraged under para 72)."
+asset_refs: []
+is_active: true

@@ -1,0 +1,49 @@
+exercise_id: "bp16-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.steps_1_to_4_outputs"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "battle-procedure-basics"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-01"
+  notes: "Overarching model and 1/3-2/3 confirmed; step 2/3 split tracked under V-01."
+prompt_i18n:
+  en: "Review the overarching CAF Battle Procedure model and key outputs of Steps 1-4."
+payload:
+  cards:
+    - card_id: "bp-fc-model"
+      front_i18n:
+        en: "Overarching CAF Battle Procedure Model (B-GL-300-001 para 631)"
+      back_i18n:
+        en: "Plan (Steps 1-12) -> Prepare (Steps 13-14) -> Execute (Steps 15-16), with continuous Assess throughout."
+    - card_id: "bp-fc-13-23"
+      front_i18n:
+        en: "1/3 - 2/3 Rule (B-GL-309-003, 3-2-5)"
+      back_i18n:
+        en: "Commanders take no more than 1/3 of remaining time to H-Hour for planning and issuing orders, leaving 2/3 for subordinate preparation."
+    - card_id: "bp-fc-qmap"
+      front_i18n:
+        en: "Quick Map Study Output"
+      back_i18n:
+        en: "Identify general area, distances, preliminary moves, best location for orders, and immediate concurrent activity."
+    - card_id: "bp-fc-rec-orders"
+      front_i18n:
+        en: "Step 4: Receive Orders"
+      back_i18n:
+        en: "Receive formal orders from superior commander (OC for Pl Comd; Pl Comd for Sect Comd) and ask pertinent clarifying questions."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Quick Time and Quick Map immediately follow the Warning Order so the commander respects the 1/3-2/3 rule and starts concurrent activity before formal orders."
+asset_refs: []
+is_active: true

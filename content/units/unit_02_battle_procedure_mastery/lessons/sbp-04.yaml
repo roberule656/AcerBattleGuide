@@ -1,0 +1,18 @@
+lesson_id: "sbp-04"
+node_id: "node-section-bp"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Section 1/3-2/3 Split & Rapid Wng O Drill"
+doctrine_card_i18n:
+  en: "Never leave the section idle while you attend Platoon O Gp: pass Wng O immediately and task the Section 2IC with concurrent prep (weapons/kit inspection, ammo/POL/special stores top-up, cam, meals, rest). When issuing Section Orders, extract ONLY section-relevant facts from Platoon Orders — never read Platoon Orders verbatim — and brief every absent sentry ASAP."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "sbp-04-ssd-01"
+  - "sbp-04-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2."

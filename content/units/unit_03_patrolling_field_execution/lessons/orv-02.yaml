@@ -1,0 +1,19 @@
+lesson_id: "orv-02"
+node_id: "node-occupying-orv"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Platoon Recce & Occupy Sequence (9-Step Drill)"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 Ch 4 Sec 1 (paras 32-34, 46-47): Halt 100-200 m short -> confirm security halt -> 5-Pt Contingency to 2IC & depart with Point Security/Nav/Sig -> box search, post 12 & 6 o'clock sentries, 5-Pt Contingency to Point Security -> return to security halt -> be CHALLENGED -> lead main body in -> 6 o'clock directs & counts patrolmen in -> occupy all-round formation (support element at/near 12 o'clock) & 10-min listening halt -> element comds report."
+estimated_minutes: 4
+min_accuracy_pct: 95
+exercise_ids:
+  - "orv-02-os-01"
+  - "orv-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Confirmed directly from B-GL-392-004/FP-001; V-13 is a post-launch spot-check on local CTC listening-halt timing norms (10 min standard)."

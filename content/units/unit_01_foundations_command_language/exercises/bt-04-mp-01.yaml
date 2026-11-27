@@ -1,0 +1,49 @@
+exercise_id: "bt-04-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.terrain_security_match"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "battle-task-words-symbols"
+  - "mission-task-verbs"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-04"
+  notes: "Confirmed definitions from B-GL-331-003/FP-001 pp. 35-39; V-04 checks APP-6(C)/(D) graphic symbols."
+prompt_i18n:
+  en: "Match each CAF Mission Task Verb to its exact B-GL-331-003/FP-001 definition."
+payload:
+  pairs:
+    - pair_id: "p-secure"
+      left_i18n:
+        en: "SECURE"
+      right_i18n:
+        en: "Gain possession (with/without force) and prevent destruction or loss by enemy action"
+    - pair_id: "p-retain"
+      left_i18n:
+        en: "RETAIN"
+      right_i18n:
+        en: "Occupy and hold a terrain feature to ensure it is free of enemy occupation or use"
+    - pair_id: "p-clear"
+      left_i18n:
+        en: "CLEAR"
+      right_i18n:
+        en: "Remove all enemy forces and organized resistance from a specific area or zone"
+    - pair_id: "p-canalize"
+      left_i18n:
+        en: "CANALIZE"
+      right_i18n:
+        en: "Restrict enemy operations to a narrow zone by obstacles, fires, and/or positioning"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Distinguish SECURE (prevent destruction/loss of a feature like a bridge) from RETAIN (hold terrain free of enemy) and CLEAR (remove all organized resistance)."
+asset_refs: []
+is_active: true

@@ -1,0 +1,46 @@
+exercise_id: "bp16-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.steps_5_to_8_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Steps 5 to 8 of CAF Battle Procedure from fifth to eighth."
+payload:
+  items:
+    - id: "bp_05"
+      label_i18n:
+        en: "5. Mission Analysis"
+    - id: "bp_06"
+      label_i18n:
+        en: "6. Issue Warning Order (Initial Wng O)"
+    - id: "bp_07"
+      label_i18n:
+        en: "7. Detailed Time (Detailed Time Estimate)"
+    - id: "bp_08"
+      label_i18n:
+        en: "8. Detailed Map (Detailed Map Study via COPPED & Outline Plan)"
+grading_rubric:
+  correct_order:
+    - "bp_05"
+    - "bp_06"
+    - "bp_07"
+    - "bp_08"
+  critical_step_ids:
+    - "bp_05"
+    - "bp_06"
+explanation_i18n:
+  en: "Always conduct Mission Analysis (Step 5) and push an Initial Warning Order (Step 6) BEFORE sinking time into Detailed Time (Step 7) and Detailed Map (Step 8) so subordinates can run concurrent activity."
+asset_refs: []
+is_active: true

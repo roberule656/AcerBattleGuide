@@ -1,0 +1,21 @@
+lesson_id: "u01-cap-01"
+node_id: "node-unit01-capstone"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Unit 1 Capstone (Part 1): Interleaved Recall Check"
+doctrine_card_i18n:
+  en: "Interleaved no-hint recall check across Unit 1: B-GL-392-004/FP-001 hand signals, ACP 125(G) prowords & speech rules, and B-GL-331-003/FP-001 Mission Task Verbs & 5-colour symbology."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "u01-cap-mp-01"
+  - "u01-cap-tfw-01"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-02"
+    - "V-03"
+    - "V-04"
+  notes: "Tests confirmed Unit 1 doctrine; capstone inherits Unit 1 ship-blocking SME gates V-02, V-03, V-04."

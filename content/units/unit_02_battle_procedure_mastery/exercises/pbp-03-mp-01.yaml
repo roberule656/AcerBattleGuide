@@ -1,0 +1,47 @@
+exercise_id: "pbp-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.initial_vs_supp_wngo_triggers"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "warning-order"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Platoon Battle Procedure action to the right order or leader."
+payload:
+  pairs:
+    - pair_id: "p-init-wngo"
+      left_i18n:
+        en: "Initial Platoon Warning Order"
+      right_i18n:
+        en: "Issued immediately after Coy Wng O / Quick Map & Time so Pl 2IC starts concurrent prep"
+    - pair_id: "p-supp-wngo"
+      left_i18n:
+        en: "Supplementary Warning Order"
+      right_i18n:
+        en: "Passes updated timings, preliminary moves, groupings, or special kit discovered during planning/recce"
+    - pair_id: "p-dispatch-rgp"
+      left_i18n:
+        en: "Assembling & dispatching R Gp to RV"
+      right_i18n:
+        en: "Executed by Pl 2IC while Pl Comd conducts planning and recce prep"
+    - pair_id: "p-omit-nmb"
+      left_i18n:
+        en: "Omitting NMB / NTM in Wng O"
+      right_i18n:
+        en: "Keeps troops unnecessarily tense and unable to eat, rest, or clean weapons"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Early Wng O + timely Supplementary Wng O + clear NMB/NTM timings unlock parallel preparation across the entire platoon."
+asset_refs: []
+is_active: true

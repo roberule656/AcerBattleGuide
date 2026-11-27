@@ -1,0 +1,42 @@
+exercise_id: "sbp-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.time_compressed_rehearsal_choice"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "section-battle-procedure"
+  - "rehearsals"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Late Platoon orders leave your section only 12 minutes for rehearsals before final inspection. Which rehearsal takes #1 priority?"
+payload:
+  vignette_i18n:
+    en: "You have finished oral Section Orders and Battle Drill 1 kit checks. Only 12 minutes remain before assembling for the Platoon final briefing — enough for just ONE focused rehearsal."
+  time_limit_sec: 35
+  options:
+    - id: "opt_obj_cont"
+      label_i18n:
+        en: "Action on the Objective and Contingencies"
+    - id: "opt_casevac"
+      label_i18n:
+        en: "CASEVAC evacuation drills"
+    - id: "opt_move_tech"
+      label_i18n:
+        en: "Basic movement techniques and formations"
+    - id: "opt_contact"
+      label_i18n:
+        en: "Action on Contact"
+grading_rubric:
+  correct_option_id: "opt_obj_cont"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Section rehearsal priority order is strictly: 1. Action on Objective/Contingencies, 2. Fire & Movement, 3. Action on Contact, 4. Movement techniques, 5. CASEVAC. With time for only one, rehearse Action on Objective/Contingencies."
+asset_refs: []
+is_active: true

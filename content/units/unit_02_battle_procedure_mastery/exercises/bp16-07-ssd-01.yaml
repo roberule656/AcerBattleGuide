@@ -1,0 +1,43 @@
+exercise_id: "bp16-07-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.protect_two_thirds_and_early_wngo"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "concurrent-activity"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Diagnose the root Battle Procedure failure in this post-mortem vignette."
+payload:
+  vignette_i18n:
+    en: "A platoon had 6 hours from Coy Orders to H-Hour. The Pl Comd waited to brief anyone until polished SMESC orders were ready at 4.5 hours elapsed. Sections arrived at the FUP unfed, short of special stores, and without rehearsals."
+  time_limit_sec: 45
+  options:
+    - id: "opt_ate_two_thirds"
+      label_i18n:
+        en: "Violated the 1/3-2/3 rule (used 75% of time) and skipped Step 6 Initial Wng O, preventing the 2IC from running concurrent activity."
+    - id: "opt_wrong_aar"
+      label_i18n:
+        en: "Failed to run Step 16 AAR before crossing the Line of Departure."
+    - id: "opt_too_many_wngos"
+      label_i18n:
+        en: "Issued too many Supplementary Warning Orders during recce."
+    - id: "opt_skipped_copped"
+      label_i18n:
+        en: "Used COPPED during Step 8 Detailed Map Study instead of waiting until Step 14."
+grading_rubric:
+  correct_option_id: "opt_ate_two_thirds"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Eating into subordinates' 2/3 preparation time by over-polishing orders and failing to push an early Step 6 Warning Order starves the 2IC of concurrent prep time for meals, ammo, kit, rest, and rehearsals."
+asset_refs: []
+is_active: true

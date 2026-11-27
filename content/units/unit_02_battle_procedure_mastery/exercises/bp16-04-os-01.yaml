@@ -1,0 +1,46 @@
+exercise_id: "bp16-04-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.steps_13_to_16_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Steps 13 to 16 (PREPARE and EXECUTE phases) of CAF Battle Procedure."
+payload:
+  items:
+    - id: "bp_13"
+      label_i18n:
+        en: "13. Coordinate Activities and Requirements of Subordinates"
+    - id: "bp_14"
+      label_i18n:
+        en: "14. Supervise Deployment"
+    - id: "bp_15"
+      label_i18n:
+        en: "15. Execute Mission"
+    - id: "bp_16"
+      label_i18n:
+        en: "16. After Action Review (AAR)"
+grading_rubric:
+  correct_order:
+    - "bp_13"
+    - "bp_14"
+    - "bp_15"
+    - "bp_16"
+  critical_step_ids:
+    - "bp_13"
+    - "bp_14"
+    - "bp_15"
+explanation_i18n:
+  en: "Steps 13-14 (PREPARE) ensure rehearsals, admin, and final inspection/briefing happen before stepping off; Steps 15-16 (EXECUTE) carry out the mission and conduct an all-ranks After Action Review (AAR)."
+asset_refs: []
+is_active: true

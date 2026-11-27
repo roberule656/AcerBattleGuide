@@ -1,0 +1,46 @@
+exercise_id: "sbp-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.comd_vs_2ic_duties"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "section-battle-procedure"
+  - "concurrent-activity"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Section Battle Procedure responsibility to the correct leader or group."
+payload:
+  pairs:
+    - pair_id: "s-comd"
+      left_i18n:
+        en: "Section Commander"
+      right_i18n:
+        en: "Attends Platoon O Gp, conducts Combat Estimate & brief recce, issues oral SMESC orders"
+    - pair_id: "s-2ic"
+      left_i18n:
+        en: "Section 2IC"
+      right_i18n:
+        en: "Runs concurrent battle admin (ammo/rations/water/stores/kit/rest) and commands Assault / Group 2"
+    - pair_id: "s-ogp"
+      left_i18n:
+        en: "Section Orders Group (O Gp)"
+      right_i18n:
+        en: "ALL members of the section (brief absent sentries at earliest opportunity)"
+    - pair_id: "s-integrity"
+      left_i18n:
+        en: "Fire Team / Assault Group Rule"
+      right_i18n:
+        en: "Preserve Assault Group / Fire Team integrity when reorganizing"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-6 & Ch 3 Sec 2), delegating concurrent battle admin to the Section 2IC ensures the section is never idle while the Section Commander attends Platoon O Gp."
+asset_refs: []
+is_active: true

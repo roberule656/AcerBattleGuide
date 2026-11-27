@@ -1,0 +1,43 @@
+exercise_id: "sbp-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.ogp_and_group_structure"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "section-organization"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-05"
+  notes: "Section O Gp and 2IC duties confirmed; legacy 1996 Fig 5-2-1 numbering-off noted pending V-05 modern Light vs Mechanized ORBAT confirmation."
+prompt_i18n:
+  en: "Review Section O Gp rules, Section 2IC duties, and Group 1 / Group 2 context (V-05 tracks modern Light vs Mech ORBAT)."
+payload:
+  cards:
+    - card_id: "sbp-fc-ogp"
+      front_i18n:
+        en: "Section O Gp Composition (B-GL-309-003, 3-2-6)"
+      back_i18n:
+        en: "ALL members of the section. Anyone absent (such as a sentry) must be briefed at the earliest opportunity."
+    - card_id: "sbp-fc-2ic"
+      front_i18n:
+        en: "Section 2IC Four Core Duties"
+      back_i18n:
+        en: "1. Command section in Comd's absence; 2. Run concurrent activity & battle admin (ammo, rations, water, stores, kits, rest); 3. Assist training/discipline; 4. Command Assault / Group 2 in action."
+    - card_id: "sbp-fc-groups"
+      front_i18n:
+        en: "Legacy B-GL-309-003 Fig 5-2-1 Group 1 / Group 2 Context (V-05 Check)"
+      back_i18n:
+        en: "1996 Fig 5-2-1 lists Group 1 (Rifleman 1, Rifleman 2, LMG Gunner 1) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, LMG Gunner 2), plus driver/gunner if mechanized. Exact modern Light vs LAV 6.0 numbering-off awaits V-05 SME confirmation."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Always preserve Group 1 / Group 2 and fire-team integrity, brief every soldier in the Section O Gp, and follow current unit/CTC establishment tables once V-05 clears."
+asset_refs: []
+is_active: true

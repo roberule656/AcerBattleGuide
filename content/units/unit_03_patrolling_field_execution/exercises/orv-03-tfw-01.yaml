@@ -1,0 +1,39 @@
+exercise_id: "orv-03-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.challenge_and_accountability_safety"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "occupying-an-orv"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this ORV security-halt practice and choose the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "When the Patrol Commander returns to the security halt with the Navigator and Signaller after clearing the ORV, the security halt can skip challenging them because they were only gone for 10 minutes."
+  rationale_options:
+    - id: "rat_always_challenge"
+      label_i18n:
+        en: "The security halt MUST always challenge the returning recce party — skipping the challenge creates a severe compromise and fratricide risk."
+    - id: "rat_skip_short"
+      label_i18n:
+        en: "Challenging is only required if the recce party was away for more than 30 minutes."
+    - id: "rat_radio_only"
+      label_i18n:
+        en: "Patrols rely strictly on open voice radio instead of challenging at the security halt."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_always_challenge"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Failing to challenge the returning recce party at the security halt or ORV is a major safety-critical error in B-GL-392-004/FP-001 (compromise / blue-on-blue fratricide risk)."
+asset_refs: []
+is_active: true

@@ -1,0 +1,57 @@
+exercise_id: "bp16-05-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.full_chain_milestones"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-01"
+  notes: "Tests confirmed milestone progression across all 16 steps; V-01 tracks Step 2/3 & Step 9 wording."
+prompt_i18n:
+  en: "Order these 6 key milestones across the full 16 Steps of Battle Procedure from earliest to latest."
+payload:
+  items:
+    - id: "ms_rec_orders"
+      label_i18n:
+        en: "Step 4: Receive Orders"
+    - id: "ms_init_wngo"
+      label_i18n:
+        en: "Step 6: Issue Initial Warning Order"
+    - id: "ms_det_map"
+      label_i18n:
+        en: "Step 8: Detailed Map Study (COPPED) & Outline Plan"
+    - id: "ms_supp_wngo"
+      label_i18n:
+        en: "Step 11: Issue Supplementary Warning Order"
+    - id: "ms_smesc"
+      label_i18n:
+        en: "Step 12: Prepare and Issue Orders (SMESC)"
+    - id: "ms_aar"
+      label_i18n:
+        en: "Step 16: After Action Review (AAR)"
+grading_rubric:
+  correct_order:
+    - "ms_rec_orders"
+    - "ms_init_wngo"
+    - "ms_det_map"
+    - "ms_supp_wngo"
+    - "ms_smesc"
+    - "ms_aar"
+  critical_step_ids:
+    - "ms_rec_orders"
+    - "ms_init_wngo"
+    - "ms_smesc"
+explanation_i18n:
+  en: "After receiving orders (4) and conducting Mission Analysis (5), push the Initial Wng O (6) before Detailed Time/Map (7-8), then Recce (9), Complete Plan (10), Supplementary Wng O (11), SMESC Orders (12), Prepare (13-14), Execute (15), and AAR (16)."
+asset_refs: []
+is_active: true

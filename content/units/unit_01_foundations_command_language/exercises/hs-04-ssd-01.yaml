@@ -1,0 +1,42 @@
+exercise_id: "hs-04-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.apply_relay_and_ambush_alert"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "hand-signals"
+  - "patrol-control"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Select the doctrinally correct silent action when your point man relays a suspected enemy ambush ahead."
+payload:
+  vignette_i18n:
+    en: "You are #3 in a dismounted patrol moving in single file. The soldier ahead of you freezes, signals ENEMY (thumb down) followed by AMBUSH (hand to chin, palm in, fingers open), and looks back at you."
+  time_limit_sec: 35
+  options:
+    - id: "opt_ack_relay"
+      label_i18n:
+        en: "Acknowledge with a thumbs-up, then gain visual attention of the soldier behind you and relay HALT / ENEMY / AMBUSH rearward."
+    - id: "opt_relay_only"
+      label_i18n:
+        en: "Relay the signal rearward immediately without acknowledging forward so you save time."
+    - id: "opt_whistle"
+      label_i18n:
+        en: "Give a low bird call to freeze the rear of the patrol faster than hand signals."
+    - id: "opt_drop_pack"
+      label_i18n:
+        en: "Signal REMOVE PACKS and move forward to inspect the ambush site yourself."
+grading_rubric:
+  correct_option_id: "opt_ack_relay"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001 paras 72-73: acknowledge EVERY hand signal with a thumbs-up and relay it down the formation. Bird/animal calls are explicitly discouraged."
+asset_refs: []
+is_active: true

@@ -1,0 +1,19 @@
+lesson_id: "sbp-01"
+node_id: "node-section-bp"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Section Comd vs 2IC Concurrent Duties"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-6 & Ch 3 Sec 2): Section O Gp includes ALL members of the section (brief absent sentries ASAP). Section 2IC commands in the Comd's absence, runs concurrent activity/battle admin (ammo, rations, water, stores, kits, rest), assists training/discipline, and commands Assault/Group 2 in action. Note (V-05): modern Light vs Mechanized rifle section establishment (8- vs 10-person; 2x C9 vs C9+M203A1) is flagged for SME confirmation."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "sbp-01-mp-01"
+  - "sbp-01-fc-01"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-05"
+  notes: "Comd/2IC duties & Section O Gp composition confirmed from B-GL-309-003/FT-001; V-05 checks current Light vs Mechanized rifle section establishment & Group 1/Group 2 numbering-off table."

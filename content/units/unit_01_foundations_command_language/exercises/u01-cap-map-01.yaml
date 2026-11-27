@@ -1,0 +1,56 @@
+exercise_id: "u01-cap-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit01.capstone_map_occupy_check"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "unit-01-capstone"
+  - "map-identify"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-04"
+  notes: "Synthetic training plate map_starter_sector_alpha; inherits Unit 1 V-04 graphic check."
+prompt_i18n:
+  en: "Tap the feature on Sector Alpha that matches an OCCUPY tasking."
+payload:
+  map_asset_id: "map_starter_sector_alpha"
+  mission_directive_i18n:
+    en: "Higher orders task your platoon to OCCUPY terrain without opposition to establish an observation vantage before Company moves. Tap the feature on Sector Alpha matching OCCUPY."
+  candidate_regions:
+    - region_id: "reg_spur_north"
+      label_i18n:
+        en: "Spur 214 (Unoccupied)"
+      center: { x: 0.28, y: 0.26 }
+      radius: 0.12
+    - region_id: "reg_bridge_east"
+      label_i18n:
+        en: "Pine Creek Bridge"
+      center: { x: 0.74, y: 0.34 }
+      radius: 0.12
+    - region_id: "reg_obj_maple"
+      label_i18n:
+        en: "Obj MAPLE (Enemy Squad)"
+      center: { x: 0.56, y: 0.68 }
+      radius: 0.14
+    - region_id: "reg_woodline_west"
+      label_i18n:
+        en: "West Woodline"
+      center: { x: 0.22, y: 0.70 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_spur_north"
+  model_callout_i18n:
+    en: "Spur 214 is unoccupied high ground, matching OCCUPY (move onto without opposition and control)."
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001, OCCUPY means moving onto an objective, key terrain, or area WITHOUT opposition and controlling that entire area — contrasting directly with SEIZE (enemy-held Obj MAPLE)."
+asset_refs:
+  - "map_starter_sector_alpha"
+is_active: true

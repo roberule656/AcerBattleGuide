@@ -1,0 +1,52 @@
+exercise_id: "rp-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.acp125g_opening_syntax"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "callsign-syntax"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-03"
+  notes: "Follows strict ACP 125(G) '[Called] THIS IS [Calling] — OVER' (no 'Hello'); V-03 confirms CAF callsign numbering and local opening SOP."
+prompt_i18n:
+  en: "Assemble the standard ACP 125(G) initial call opening in exact order (no 'Hello')."
+payload:
+  items:
+    - id: "open_called"
+      label_i18n:
+        en: "[Called Callsign]"
+    - id: "open_this_is"
+      label_i18n:
+        en: "THIS IS"
+    - id: "open_calling"
+      label_i18n:
+        en: "[Calling Callsign]"
+    - id: "open_offer"
+      label_i18n:
+        en: "[Optional Offer / Message Type]"
+    - id: "open_over"
+      label_i18n:
+        en: "OVER"
+grading_rubric:
+  correct_order:
+    - "open_called"
+    - "open_this_is"
+    - "open_calling"
+    - "open_offer"
+    - "open_over"
+  critical_step_ids:
+    - "open_called"
+    - "open_this_is"
+    - "open_calling"
+explanation_i18n:
+  en: "Per ACP 125(G), establish contact with '[Called Callsign] THIS IS [Calling Callsign] — [Optional Offer] — OVER'. Abbreviate or omit callsigns once contact is established."
+asset_refs: []
+is_active: true

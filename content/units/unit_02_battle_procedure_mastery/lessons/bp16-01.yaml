@@ -1,0 +1,19 @@
+lesson_id: "bp16-01"
+node_id: "node-bp-16-steps"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Steps 1-4: Receipt, Quick Estimates & Receive Orders"
+doctrine_card_i18n:
+  en: "Overarching CAF Battle Procedure model (B-GL-300-001/FP-001 para 631): PLAN (Steps 1-12) -> PREPARE (Steps 13-14) -> EXECUTE (Steps 15-16), with continuous ASSESS throughout. Steps 1-4 (2021 Line of Sight / BattlePro phrasing; V-01 checks Fig 6-12 grouping): 1. Receive Warning Order (Wng O), 2. Quick Time (reverse-plan using 1/3-2/3 rule), 3. Quick Map (area, distances, prelim moves, orders loc, concurrent activity), 4. Receive Orders."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "bp16-01-os-01"
+  - "bp16-01-fc-01"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-01"
+  notes: "V-01 ship-blocking check: confirm CTC/PLQ phrasing between 2021 Line of Sight/BattlePro (splits Quick Time #2 & Quick Map #3) and B-GL-300-001/FP-001 Fig 6-12 (combines Quick Map & Time)."

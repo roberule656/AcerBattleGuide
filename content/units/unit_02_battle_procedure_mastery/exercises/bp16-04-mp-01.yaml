@@ -1,0 +1,46 @@
+exercise_id: "bp16-04-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.phase_to_step_mapping"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "phase-mapping"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each B-GL-300-001/FP-001 Battle Procedure phase to its step range or role."
+payload:
+  pairs:
+    - pair_id: "ph-plan"
+      left_i18n:
+        en: "PLAN"
+      right_i18n:
+        en: "Steps 1-12 (from Receive Wng O through Prepare & Issue SMESC Orders)"
+    - pair_id: "ph-prepare"
+      left_i18n:
+        en: "PREPARE"
+      right_i18n:
+        en: "Steps 13-14 (Coordinate Subordinate Activities & Supervise Deployment)"
+    - pair_id: "ph-execute"
+      left_i18n:
+        en: "EXECUTE"
+      right_i18n:
+        en: "Steps 15-16 (Execute Mission & After Action Review)"
+    - pair_id: "ph-assess"
+      left_i18n:
+        en: "ASSESS"
+      right_i18n:
+        en: "Continuous throughout all 16 steps against higher intent"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "B-GL-300-001/FP-001 Fig 6-12 organizes the 16 steps for Commanders Without Staff into PLAN (1-12), PREPARE (13-14), and EXECUTE (15-16), with continuous ASSESS running across the entire cycle."
+asset_refs: []
+is_active: true

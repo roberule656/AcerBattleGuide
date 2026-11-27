@@ -1,0 +1,42 @@
+exercise_id: "pbp-02-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.one_third_two_thirds_rule"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "platoon-battle-procedure"
+  - "time-appreciation"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review the CAF 1/3-2/3 rule and reverse-planning milestones."
+payload:
+  cards:
+    - card_id: "time-13-23"
+      front_i18n:
+        en: "1/3 - 2/3 Allocation Ratio"
+      back_i18n:
+        en: "Max 1/3 of remaining time for Pl Comd planning, recce, and issuing orders; min 2/3 left for subordinate sections to plan, prepare, rehearse, inspect, rest, and move."
+    - card_id: "time-reverse"
+      front_i18n:
+        en: "Direction of Time Planning"
+      back_i18n:
+        en: "Always reverse-plan BACKWARD from H-Hour / NMB through movement, final briefing, inspections, rehearsals, rest, orders, recce, and planning."
+    - card_id: "time-nmb-ntm"
+      front_i18n:
+        en: "Degree of Warning (NMB vs. NTM)"
+      back_i18n:
+        en: "'NO MOVE BEFORE ...' (NMB) or 'BE AT ... NOTICE TO MOVE FROM ...' (NTM) — lets troops eat, rest, and maintain kit without unnecessary tension."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Backward planning from H-Hour with a hard 1/3 commander cap guarantees sections get 2/3 of available time for their own orders, rehearsals, inspections, and forced rest."
+asset_refs: []
+is_active: true

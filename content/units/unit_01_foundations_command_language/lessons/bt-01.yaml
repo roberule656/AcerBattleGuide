@@ -10,6 +10,7 @@ doctrine_card_i18n:
 estimated_minutes: 3
 min_accuracy_pct: 90
 exercise_ids:
+  - "bt-01-fc-01"
   - "bt-01-mp-01"
 verification:
   status: "confirmed"

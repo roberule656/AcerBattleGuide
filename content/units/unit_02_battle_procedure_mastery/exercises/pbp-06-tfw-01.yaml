@@ -1,0 +1,39 @@
+exercise_id: "pbp-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.ogp_security_and_final_brief"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "ogp-conduct"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Platoon O Gp security and final-briefing statement and select the correct doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "Once Platoon O Gp concludes, there is no need for the Platoon Commander to brief the entire platoon before deployment, and the communicator and runner should sit inside the O Gp taking notes rather than providing site protection."
+  rationale_options:
+    - id: "rat_protect_and_brief"
+      label_i18n:
+        en: "The communicator and runner provide O Gp site protection, and Pl Comd delivers a final briefing to the entire platoon (assembled by Pl 2IC) before deployment."
+    - id: "rat_no_final_brief"
+      label_i18n:
+        en: "Pl Comd never addresses the entire platoon after O Gp."
+    - id: "rat_no_security"
+      label_i18n:
+        en: "Platoon O Gp sites do not require local security once inside friendly lines."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_protect_and_brief"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Per B-GL-309-003/FT-001 Ch 3 Sec 2, the communicator and runner secure the O Gp site, and Pl 2IC assembles the entire platoon so Pl Comd delivers the final briefing before deployment."
+asset_refs: []
+is_active: true

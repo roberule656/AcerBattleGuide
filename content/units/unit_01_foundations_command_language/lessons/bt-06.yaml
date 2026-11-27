@@ -1,19 +1,20 @@
 lesson_id: "bt-06"
 node_id: "node-battle-task-symbols"
-order_index: 3
+order_index: 6
 mode: "apply"
 srs_profile: "tactical_scenario"
 title_i18n:
   en: "Decode the Commander's Tasking Graphic"
 doctrine_card_i18n:
-  en: "Apply CAF Mission Task Verbs directly to tactical terrain: match the commander's required effect (SEIZE, OCCUPY, SECURE, BLOCK) to the right feature on the synthetic Sector Alpha training plate."
-estimated_minutes: 4
+  en: "Apply CAF Mission Task Verbs directly to tactical terrain: match the commander's required effect (SEIZE, OCCUPY, SECURE, SUPPORT BY FIRE) to the right feature on the synthetic Sector Alpha training plate."
+estimated_minutes: 5
 min_accuracy_pct: 80
 exercise_ids:
   - "bt-06-ssd-01"
   - "bt-06-map-01"
+  - "bt-06-map-02"
 verification:
-  status: "confirmed"
+  status: "needs_official_confirmation"
   gate_ids:
     - "V-04"
-  notes: "Starter apply + map_identify exercise on synthetic training plate; V-04 tracks APP-6(C)/(D) graphic symbols."
+  notes: "Apply + rotated map_identify exercises on synthetic training plate; V-04 tracks APP-6(C)/(D) graphic symbols."

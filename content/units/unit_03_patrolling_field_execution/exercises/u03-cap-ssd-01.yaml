@@ -1,0 +1,43 @@
+exercise_id: "u03-cap-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit03.capstone_ambush_orv_and_listening_halt"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "unit-03-capstone"
+  - "patrol-execution"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "b-gl-392-008"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Your platoon fighting patrol is conducting a night ambush and is 400 m from the ambush site. A section commander suggests moving straight onto the ambush site to save 20 minutes. What is your doctrinal decision?"
+payload:
+  vignette_i18n:
+    en: "Your platoon is moving under night discipline toward a planned ambush site on a secondary track. A subordinate suggests skipping ORV occupation to get into ambush positions faster."
+  time_limit_sec: 40
+  options:
+    - id: "opt_secure_orv_first"
+      label_i18n:
+        en: "Reject skipping the ORV: halt 100-200 m short of the tentative ORV, run full Platoon Recce & Occupy (box search, 12/6 sentries, challenge, 6 o'clock count-in, 10-min listening halt), then conduct leader's recce from the secured ORV."
+    - id: "opt_go_straight"
+      label_i18n:
+        en: "Move the entire platoon directly onto the ambush site without an ORV to save 20 minutes."
+    - id: "opt_skip_listen"
+      label_i18n:
+        en: "Occupy the ORV without a listening halt or 6 o'clock count-in so element commanders can meet immediately."
+    - id: "opt_skip_5pt"
+      label_i18n:
+        en: "Run Recce & Occupy but omit the 5-Point Contingency Plans to save time."
+grading_rubric:
+  correct_option_id: "opt_secure_orv_first"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-392-008/FP-001 para 73 and B-GL-392-004/FP-001, never move directly onto an objective or ambush site without first securing an ORV short of it with full security halt, 5-Pt Contingency Plans, challenge, 6 o'clock count-in, and listening halt."
+asset_refs: []
+is_active: true

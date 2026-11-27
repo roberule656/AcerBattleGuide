@@ -1,0 +1,19 @@
+lesson_id: "rp-06"
+node_id: "node-radio-prowords"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Under-Fire Radio Drill"
+doctrine_card_i18n:
+  en: "Under time compression, apply ACP 125(G) discipline cleanly: keep transmissions <= 20 seconds, use READ BACK / I READ BACK for critical coordinates or orders, use NO PLAY for real-world non-exercise emergencies, and self-authenticate SILENCE SILENCE SILENCE on non-secure nets. Local CAF callsign/report line templates remain flagged for SME confirmation (V-03)."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "rp-06-ssd-01"
+  - "rp-06-os-01"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-03"
+  notes: "ACP 125(G) exchange rules confirmed; V-03 tracks CAF tactical callsign numbering and Contact Report / SITREP line-letter templates."

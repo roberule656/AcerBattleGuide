@@ -1,0 +1,46 @@
+exercise_id: "bt-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "symbols.affiliation_frames_and_line_conventions"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "battle-task-words-symbols"
+  - "affiliation-frames"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review B-GL-331-003/FP-001 affiliation frames, frame-vs-icon colour rules, and solid vs. dashed conventions."
+payload:
+  cards:
+    - card_id: "sym-frames"
+      front_i18n:
+        en: "Four Affiliation Frame Shapes"
+      back_i18n:
+        en: "Friendly = BLUE rectangle; Hostile = RED diamond; Neutral = GREEN square; Unknown = YELLOW quatrefoil."
+    - card_id: "sym-frame-icon"
+      front_i18n:
+        en: "Frame vs. Icon Colour Rule"
+      back_i18n:
+        en: "Affiliation colour draws the FRAME; internal unit icons and all surrounding text are drawn in BLACK."
+    - card_id: "sym-solid-dashed"
+      front_i18n:
+        en: "Solid vs. Dashed Lines"
+      back_i18n:
+        en: "Solid = present / confirmed; Dashed = planned / on-order (friendly) or suspected / templated (enemy)."
+    - card_id: "sym-def-oval"
+      front_i18n:
+        en: "Defensive Position Oval"
+      back_i18n:
+        en: "Oval in affiliation colour with a gap on the side AWAY from the enemy containing the unit size indicator in black."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001 and CFSMI PIP: frame colour encodes affiliation, internal icons and text stay black, solid means present/confirmed, dashed means planned/suspected, and defensive ovals place the unit-size gap away from the enemy."
+asset_refs: []
+is_active: true

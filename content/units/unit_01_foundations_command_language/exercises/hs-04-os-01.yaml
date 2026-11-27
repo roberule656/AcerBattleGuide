@@ -1,0 +1,45 @@
+exercise_id: "hs-04-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.chance_contact_far_chain"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "hand-signals"
+  - "patrol-control"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the silent hand-signal chain for Chance Contact - Far so the patrol freezes and receives enemy cueing."
+payload:
+  items:
+    - id: "sig_halt"
+      label_i18n:
+        en: "HALT / FREEZE (open palm held up, fingers together)"
+    - id: "sig_enemy"
+      label_i18n:
+        en: "ENEMY (thumb down)"
+    - id: "sig_distance"
+      label_i18n:
+        en: "DISTANCE (indicate range silently)"
+    - id: "sig_direction"
+      label_i18n:
+        en: "DIRECTION (indicate bearing/direction silently)"
+grading_rubric:
+  correct_order:
+    - "sig_halt"
+    - "sig_enemy"
+    - "sig_distance"
+    - "sig_direction"
+  critical_step_ids:
+    - "sig_halt"
+    - "sig_enemy"
+explanation_i18n:
+  en: "In Chance Contact - Far, immediately freeze the patrol first (HALT/FREEZE), then pass ENEMY -> DISTANCE -> DIRECTION silently. Every soldier acknowledges with a thumbs-up and relays rearward."
+asset_refs: []
+is_active: true

@@ -1,0 +1,39 @@
+exercise_id: "sbp-04-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.extract_orders_and_brief_sentries"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "section-orders"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Section Orders delivery practice and choose the doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "To guarantee nothing is missed, a Section Commander should read the Platoon Commander's orders verbatim to the Section O Gp and let the relief sentry pick up details later from their buddy."
+  rationale_options:
+    - id: "rat_extract_and_brief"
+      label_i18n:
+        en: "Extract and tailor only section-relevant facts from Pl Orders, and ensure any absent sentry is briefed formally at the earliest opportunity."
+    - id: "rat_verbatim_best"
+      label_i18n:
+        en: "Reading Platoon Orders word-for-word is required so riflemen hear all higher-level details."
+    - id: "rat_written_only"
+      label_i18n:
+        en: "Section Orders must always be issued in writing rather than orally."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_extract_and_brief"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Section Orders are delivered orally in a secure area after christening the ground; extract only section-relevant facts (never read Pl Orders verbatim), and brief every absent sentry at the earliest opportunity (B-GL-309-003, 3-2-6)."
+asset_refs: []
+is_active: true

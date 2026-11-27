@@ -1,0 +1,54 @@
+exercise_id: "bt-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.effects_verbs_core"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "battle-task-words-symbols"
+  - "mission-task-verbs"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-04"
+  notes: "Definitions confirmed from B-GL-331-003/FP-001 pp. 35-39; V-04 checks post-2008 APP-6(C)/(D) additions (SUPPRESS, DEFEAT, TURN)."
+prompt_i18n:
+  en: "Review these confirmed B-GL-331-003/FP-001 fire-effect and enemy-focused Mission Task Verbs."
+payload:
+  cards:
+    - card_id: "mtv-destroy"
+      front_i18n:
+        en: "DESTROY vs. NEUTRALIZE"
+      back_i18n:
+        en: "DESTROY: physically render an enemy force combat-ineffective unless reconstituted. NEUTRALIZE: render enemy personnel or materiel incapable of interfering with a particular operation (temporary/mission-scoped)."
+    - card_id: "mtv-fix-contain"
+      front_i18n:
+        en: "FIX vs. CONTAIN"
+      back_i18n:
+        en: "FIX: prevent the enemy from moving any part of their forces from a specific location and/or for a specific period. CONTAIN: stop, hold, or surround enemy forces to restrict movement and prevent withdrawal for use elsewhere."
+    - card_id: "mtv-block-disrupt"
+      front_i18n:
+        en: "BLOCK vs. DISRUPT"
+      back_i18n:
+        en: "BLOCK: deny enemy access to a given area or prevent advance in a direction (may require retaining terrain and accepting decisive engagement). DISRUPT: integrate fires and obstacles to break apart enemy formation and tempo."
+    - card_id: "mtv-interdict-isolate"
+      front_i18n:
+        en: "INTERDICT vs. ISOLATE"
+      back_i18n:
+        en: "INTERDICT: divert, disrupt, delay, or destroy enemy military potential before effective use; prevent/hinder use of an area or route. ISOLATE: seal off enemy physically and psychologically from support and contact with other enemy forces."
+    - card_id: "mtv-sbf-abf"
+      front_i18n:
+        en: "SUPPORT BY FIRE (SBF) vs. ATTACK BY FIRE"
+      back_i18n:
+        en: "SBF: engage enemy by direct fire supporting another manoeuvring element; does NOT attempt to capture forces/terrain. ATTACK BY FIRE: employ direct fire (supported by indirect) to destroy the enemy from a distance without assaulting or occupying."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Notice the crisp distinctions in B-GL-331-003/FP-001: DESTROY (until reconstituted) vs NEUTRALIZE (temporary/mission-scoped), BLOCK (may accept decisive engagement), and SBF (supports another manoeuvring element) vs ATTACK BY FIRE (destroys from a distance)."
+asset_refs: []
+is_active: true

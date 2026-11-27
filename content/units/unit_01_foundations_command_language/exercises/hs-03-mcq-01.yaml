@@ -1,0 +1,41 @@
+exercise_id: "hs-03-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.relay_and_role_discrimination"
+srs_profile: "visual_symbol"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "hand-signals"
+  - "command-control"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-02"
+  notes: "Role gesture distinction confirmed from B-GL-392-004/FP-001 Fig 4-13; SVG plates pending V-02."
+prompt_i18n:
+  en: "During a silent patrol halt, the Platoon Commander holds three fingers against their arm. Who is being summoned?"
+payload:
+  options:
+    - id: "opt_pl_wo"
+      label_i18n:
+        en: "Platoon Warrant Officer (Pl WO)"
+    - id: "opt_pl_comd"
+      label_i18n:
+        en: "Platoon / Patrol Commander"
+    - id: "opt_sect_comd"
+      label_i18n:
+        en: "Element / Section Commander"
+    - id: "opt_support"
+      label_i18n:
+        en: "Support / Gun Group"
+grading_rubric:
+  correct_option_id: "opt_pl_wo"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001 Fig 4-13: Pl WO = three fingers against the ARM; Element/Section Comd = two fingers against the ARM; Platoon/Patrol Comd = two fingers on the SHOULDER."
+asset_refs: []
+is_active: true

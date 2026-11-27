@@ -1,0 +1,43 @@
+exercise_id: "pbp-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.authoring_vs_extracting_smesc_paras"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "platoon-battle-procedure"
+  - "smesc-orders"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Which parts of Platoon SMESC Orders must Pl Comd author from their own estimate rather than extracting from Company Orders?"
+payload:
+  vignette_i18n:
+    en: "A new Platoon Commander is preparing formal SMESC orders after completing their estimate and recce. They ask which paragraphs can be extracted selectively from Company Orders versus written from their own platoon estimate."
+  time_limit_sec: 45
+  options:
+    - id: "opt_author_2_3ab"
+      label_i18n:
+        en: "Author Para 2 (Mission) and Para 3a-b (CONOPS & Groupings/Tasks) from your own estimate; extract only platoon-relevant info from Coy Orders for Paras 1, 3c, 4, and 5."
+    - id: "opt_copy_all"
+      label_i18n:
+        en: "Copy Company Orders Paras 1 through 5 verbatim so nothing changes."
+    - id: "opt_author_4_5"
+      label_i18n:
+        en: "Extract Paras 2 and 3a-b verbatim from Company Orders and invent Para 4 Service and Support from scratch."
+    - id: "opt_skip_para_3"
+      label_i18n:
+        en: "Omit Para 3 Execution until Section Commanders arrive at the FUP."
+grading_rubric:
+  correct_option_id: "opt_author_2_3ab"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Pl Comd extracts only platoon-relevant details from Coy Orders for Paras 1 (Situation), 3c (Coordinating Instructions), 4 (Service & Support), and 5 (Command & Signals), while authoring Para 2 (Mission) and Para 3a-b (CONOPS, Groupings & Tasks) from their own estimate."
+asset_refs: []
+is_active: true

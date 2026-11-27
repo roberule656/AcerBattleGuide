@@ -1,0 +1,40 @@
+exercise_id: "bp16-03-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.smesc_orders_format"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "smesc-orders"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Which 5-paragraph heading sequence is the official CAF SMESC orders format?"
+payload:
+  options:
+    - id: "opt_smesc"
+      label_i18n:
+        en: "1. Situation, 2. Mission, 3. Execution, 4. Service and Support, 5. Command and Signals"
+    - id: "opt_smeac"
+      label_i18n:
+        en: "1. Situation, 2. Mission, 3. Execution, 4. Administration and Logistics, 5. Command and Signal"
+    - id: "opt_smec"
+      label_i18n:
+        en: "1. Situation, 2. Mission, 3. Service and Support, 4. Execution, 5. Command and Signals"
+    - id: "opt_msesc"
+      label_i18n:
+        en: "1. Mission, 2. Situation, 3. Execution, 4. Service and Support, 5. Command and Signals"
+grading_rubric:
+  correct_option_id: "opt_smesc"
+  is_safety_critical: false
+explanation_i18n:
+  en: "CAF doctrine uses SMESC: 1. Situation (Enemy, Friendly, Atts/Dets), 2. Mission, 3. Execution (CONOPS, Groupings & Tasks, Actions On, Coordinating Instructions), 4. Service and Support, 5. Command and Signals. Never substitute US SMEAC."
+asset_refs: []
+is_active: true

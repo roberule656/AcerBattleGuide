@@ -1,0 +1,18 @@
+lesson_id: "pbp-06"
+node_id: "node-platoon-bp"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Platoon O Gp & Coordination Audit"
+doctrine_card_i18n:
+  en: "Audit Platoon Orders against B-GL-309-003/FT-001: extract only platoon-relevant details from Coy Orders for Paras 1, 3c, 4, 5, while authoring Para 2 (Mission) and Para 3a-b (CONOPS / Groupings & Tasks) from your own estimate; wargame COAs & set Decision Points (DPs) when time allows; secure the O Gp site with communicator & runner; and deliver a final briefing to the entire platoon."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "pbp-06-ssd-01"
+  - "pbp-06-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2."

@@ -1,0 +1,48 @@
+exercise_id: "pbp-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.three_bp_groups"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "bp-groups"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Confirmed from B-GL-309-003/FT-001 3-2-5; V-13 post-launch spot-check only."
+prompt_i18n:
+  en: "Match each Platoon Battle Procedure Group (B-GL-309-003, 3-2-5) to its exact composition and role."
+payload:
+  pairs:
+    - pair_id: "grp-rgp"
+      left_i18n:
+        en: "Reconnaissance Group (R Gp)"
+      right_i18n:
+        en: "Pl Comd, Signaller, and attached support weapons reps advising on tactical recce"
+    - pair_id: "grp-ogp"
+      left_i18n:
+        en: "Orders Group (O Gp)"
+      right_i18n:
+        en: "Pl Comd, Pl 2IC (if available), Sect Comds, weapons det comds, Communicator & Runner (protection)"
+    - pair_id: "grp-recce-party"
+      left_i18n:
+        en: "Reconnaissance Party (Recce Party)"
+      right_i18n:
+        en: "Pl 2IC + at least one section guide (under Coy 2IC) to clear/protect/prep a new area and guide Main Body in"
+    - pair_id: "grp-entity"
+      left_i18n:
+        en: "Smallest Tactical Entity (5-3-1)"
+      right_i18n:
+        en: "The Infantry Platoon"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Classic trap: never confuse the R Gp (Pl Comd's tactical recce advisory group) with the Recce Party (Pl 2IC + section guides sent ahead to clear/prep a new harbour or defensive area and guide the Main Body in)."
+asset_refs: []
+is_active: true

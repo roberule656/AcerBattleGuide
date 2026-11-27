@@ -1,0 +1,19 @@
+lesson_id: "bt-02"
+node_id: "node-battle-task-symbols"
+order_index: 2
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Control Measures & Symbology Conventions"
+doctrine_card_i18n:
+  en: "Per B-GL-331-003/FP-001: FLOT is BLUE; enemy FEBA is RED/BLACK; ALL obstacles are GREEN; control measures, boundaries, phase lines, text, and tactical task graphics are BLACK (enemy task graphics annotated 'ENY'). Phase Lines carry a code word at both ends — units report crossing and do NOT halt unless ordered. Line of Departure (LD) is a Phase Line marked 'LD'. Weapon modifier ticks for APP-6(C)/(D) remain gated on V-04."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "bt-02-fc-01"
+  - "bt-02-mp-01"
+verification:
+  status: "needs_official_confirmation"
+  gate_ids:
+    - "V-04"
+  notes: "Core B-GL-331-003/FP-001 control-measure and colour rules confirmed; APP-6(C)/(D) weapon modifier ticks (C9 vs C6 vs 84 mm) held pending V-04 SME verification."

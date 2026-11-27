@@ -1,0 +1,52 @@
+exercise_id: "orv-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.platoon_recce_and_occupy_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "occupying-an-orv"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "9-step Platoon ORV drill confirmed from B-GL-392-004/FP-001; V-13 post-launch spot-check on listening halt timing norm."
+prompt_i18n:
+  en: "Order the key phases of the Platoon-Size Patrol ORV Recce & Occupy drill from approach to confirmatory orders."
+payload:
+  items:
+    - id: "orv_s1_halt"
+      label_i18n:
+        en: "Halt 100-200 m short ('long halt'), confirm security halt, give 5-Pt Contingency to 2IC, depart w/ Point Sec, Nav & Sig"
+    - id: "orv_s2_box"
+      label_i18n:
+        en: "Point Security runs standard box search, posts at 12 & 6 o'clock; Ptl Comd gives them 5-Pt Contingency & returns"
+    - id: "orv_s3_challenge"
+      label_i18n:
+        en: "Security halt challenges returning recce party; Ptl Comd leads remainder of patrol to ORV"
+    - id: "orv_s4_countin"
+      label_i18n:
+        en: "Soldier at 6 o'clock directs & counts all patrolmen in; occupy all-round formation with support element at/near 12 o'clock"
+    - id: "orv_s5_listen"
+      label_i18n:
+        en: "Cease all movement for 10-minute listening halt; then element commanders report to Ptl Comd for confirmatory orders"
+grading_rubric:
+  correct_order:
+    - "orv_s1_halt"
+    - "orv_s2_box"
+    - "orv_s3_challenge"
+    - "orv_s4_countin"
+    - "orv_s5_listen"
+  critical_step_ids:
+    - "orv_s1_halt"
+    - "orv_s3_challenge"
+    - "orv_s4_countin"
+explanation_i18n:
+  en: "Every critical safety gate in B-GL-392-004/FP-001 must stay intact: 100-200 m security halt, 5-Pt Contingency Plans on both departures, challenging the returning recce party, 6 o'clock count-in, 12 o'clock support element, and 10-min listening halt."
+asset_refs: []
+is_active: true

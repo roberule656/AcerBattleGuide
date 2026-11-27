@@ -1,0 +1,45 @@
+exercise_id: "pbp-04-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.quick_battle_orders_and_rehearsals"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "quick-battle-orders"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 4 headings of Platoon Quick Dismounted Attack Battle Orders per B-GL-309-003/FT-001 (3-2-24)."
+payload:
+  items:
+    - id: "qbo_1_terrain"
+      label_i18n:
+        en: "1. Terrain (christen ground, name objectives)"
+    - id: "qbo_2_enemy"
+      label_i18n:
+        en: "2. Enemy"
+    - id: "qbo_3_mission"
+      label_i18n:
+        en: "3. Mission (task and purpose)"
+    - id: "qbo_4_execution"
+      label_i18n:
+        en: "4. Execution (intent, flanking/frontal, fire section posn, assault posn & route, battle drill variations)"
+grading_rubric:
+  correct_order:
+    - "qbo_1_terrain"
+    - "qbo_2_enemy"
+    - "qbo_3_mission"
+    - "qbo_4_execution"
+  critical_step_ids:
+    - "qbo_1_terrain"
+    - "qbo_3_mission"
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-24), Platoon Quick Dismounted Attack Battle Orders follow: Terrain (christen ground, name objectives) -> Enemy -> Mission (task & purpose) -> Execution."
+asset_refs: []
+is_active: true

@@ -1,0 +1,18 @@
+lesson_id: "sbp-03"
+node_id: "node-section-bp"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Section Combat Estimate, SMESC & G.E.T.M. Orders"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-21): Section Combat Estimate = 1. Mission Analysis -> 2. Ground (Left, Right, Centre using COPPED) -> 3. Simple, bold, aggressive Plan. Oral Section Orders (SMESC) are delivered in a secure area after christening the ground left-to-right, front-to-rear. For immediate battle orders in contact, use G.E.T.M.: Group, Enemy, Task (cover or assault), Move Order (type of movement and time)."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "sbp-03-os-01"
+  - "sbp-03-fc-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 (3-2-21 & Ch 3 Sec 2)."

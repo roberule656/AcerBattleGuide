@@ -1,0 +1,40 @@
+exercise_id: "bp16-05-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.current_16_vs_legacy_17_trap"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "doctrine-gotcha"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "How does current official CAF Battle Procedure (B-GL-300-001/FP-001) differ from the legacy 1996 B-GL-309-003/FT-001 infantry step list?"
+payload:
+  options:
+    - id: "opt_16_with_aar"
+      label_i18n:
+        en: "Current CAF doctrine has 16 steps concluding with After Action Review (AAR), whereas legacy 1996 B-GL-309-003 listed 17 steps without AAR."
+    - id: "opt_17_current"
+      label_i18n:
+        en: "Current CAF doctrine still uses the 1996 17-step list and omits AAR."
+    - id: "opt_12_only"
+      label_i18n:
+        en: "Current CAF doctrine ends at Step 12 once SMESC orders are issued."
+    - id: "opt_no_wngo"
+      label_i18n:
+        en: "Current CAF doctrine removed Warning Orders in favour of verbal back-briefs."
+grading_rubric:
+  correct_option_id: "opt_16_with_aar"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Current official CAF Battle Procedure has 16 steps ending with Step 16 After Action Review (AAR). The older 1996 B-GL-309-003/FT-001 list had 17 steps and lacked AAR."
+asset_refs: []
+is_active: true
