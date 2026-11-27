@@ -1,0 +1,20 @@
+{
+  "name": "@acer/content-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "tsx src/cli.ts validate",
+    "build": "tsx src/cli.ts build",
+    "test": "tsx --test src/__tests__/pipeline.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@acer/content-schema": "*",
+    "sql.js": "^1.17.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0"
+  }
+}

@@ -1,0 +1,19 @@
+lesson_id: "rp-01"
+node_id: "node-radio-prowords"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Core Flow & Acknowledgement Prowords"
+doctrine_card_i18n:
+  en: "Per ACP 125(G), establish contact with '[Called] THIS IS [Calling] — OVER'. Keep each transmission <= 20 seconds using R.S.V.P. (Rhythm, Speed, Volume, Pitch). Never combine 'OVER AND OUT' or 'ROGER WILCO', and never say 'REPEAT' to ask for a re-read."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "rp-01-fc-01"
+  - "rp-01-mp-01"
+  - "rp-01-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly against ACP 125(G) Ch 2-3 & Ch 3 Annex A."

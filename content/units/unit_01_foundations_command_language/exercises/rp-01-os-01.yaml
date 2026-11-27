@@ -1,0 +1,49 @@
+exercise_id: "rp-01-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.transmission_flow_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 5-step ACP 125(G) voice transmission sequence from first action to close."
+payload:
+  items:
+    - id: "step_listen"
+      label_i18n:
+        en: "Listen before transmitting and rehearse exact message before pressing PTT"
+    - id: "step_call"
+      label_i18n:
+        en: "Establish contact: '[Called] THIS IS [Calling] — OVER'"
+    - id: "step_answer"
+      label_i18n:
+        en: "Wait for answer ('[Calling] THIS IS [Called] — SEND — OVER')"
+    - id: "step_transmit"
+      label_i18n:
+        en: "Transmit concisely (<= 20 s) applying R.S.V.P. and release PTT in pauses"
+    - id: "step_close"
+      label_i18n:
+        en: "Receiver closes cleanly with ROGER or WILCO followed by OUT"
+grading_rubric:
+  correct_order:
+    - "step_listen"
+    - "step_call"
+    - "step_answer"
+    - "step_transmit"
+    - "step_close"
+  critical_step_ids:
+    - "step_listen"
+    - "step_call"
+explanation_i18n:
+  en: "Per ACP 125(G), always listen and rehearse before keying PTT, establish contact with '[Called] THIS IS [Calling] — OVER', wait for SEND, keep transmissions <= 20 seconds using R.S.V.P., and close with ROGER/WILCO — OUT."
+asset_refs: []
+is_active: true

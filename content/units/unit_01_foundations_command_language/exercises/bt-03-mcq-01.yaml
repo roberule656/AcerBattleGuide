@@ -1,0 +1,42 @@
+exercise_id: "bt-03-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.terrain_verb_quartet"
+srs_profile: "visual_symbol"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "battle-task-words-symbols"
+  - "terrain-verbs"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-04"
+  notes: "Definitions confirmed against B-GL-331-003/FP-001 pp. 35-39; V-04 tracks post-2008 additions."
+prompt_i18n:
+  en: "Which CAF Mission Task Verb specifically means 'move onto an objective, key terrain, or area WITHOUT opposition and control that entire area'?"
+payload:
+  options:
+    - id: "opt_occupy"
+      label_i18n:
+        en: "OCCUPY"
+    - id: "opt_seize"
+      label_i18n:
+        en: "SEIZE"
+    - id: "opt_secure"
+      label_i18n:
+        en: "SECURE"
+    - id: "opt_retain"
+      label_i18n:
+        en: "RETAIN"
+grading_rubric:
+  correct_option_id: "opt_occupy"
+  is_safety_critical: false
+explanation_i18n:
+  en: "OCCUPY means moving onto ground WITHOUT opposition and controlling it. By contrast, SEIZE implies clearing/fighting opposition to gain control, SECURE gains possession and prevents loss/destruction, and RETAIN holds ground free of enemy use."
+asset_refs: []
+is_active: true

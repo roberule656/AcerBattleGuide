@@ -1,0 +1,47 @@
+exercise_id: "rp-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.core_prowords_pairs"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "radio-procedure-prowords"
+  - "acp-125-g"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed verbatim against ACP 125(G) Ch 3 Annex A."
+prompt_i18n:
+  en: "Review these essential ACP 125(G) proword distinctions."
+payload:
+  cards:
+    - card_id: "rp-fc-over-out"
+      front_i18n:
+        en: "OVER vs. OUT"
+      back_i18n:
+        en: "OVER = end of transmission, reply expected. OUT = end of transmission, NO reply expected. Never say 'OVER AND OUT'."
+    - card_id: "rp-fc-roger-wilco"
+      front_i18n:
+        en: "ROGER vs. WILCO"
+      back_i18n:
+        en: "ROGER = received satisfactorily. WILCO = received, understood, AND will comply. Never pair as 'ROGER WILCO'."
+    - card_id: "rp-fc-say-again"
+      front_i18n:
+        en: "SAY AGAIN (never REPEAT)"
+      back_i18n:
+        en: "SAY AGAIN requests re-transmission of all or part of a message. REPEAT is reserved for indirect fire (artillery/mortars)."
+    - card_id: "rp-fc-wait"
+      front_i18n:
+        en: "WAIT vs. WAIT OUT"
+      back_i18n:
+        en: "WAIT = pause <= 5 seconds (holds the net). WAIT OUT = pause > 5 seconds (others may transmit)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "ACP 125(G) strictly forbids 'OVER AND OUT' (contradictory), 'ROGER WILCO' (redundant), and 'REPEAT' for voice re-reads (safety-critical fire-support conflict)."
+asset_refs: []
+is_active: true

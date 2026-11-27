@@ -1,0 +1,56 @@
+exercise_id: "bt-06-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.map_identify_seize_vs_occupy"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "battle-task-words-symbols"
+  - "map-identify"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-04"
+  notes: "Uses synthetic training terrain plate map_starter_sector_alpha (zero real base imagery)."
+prompt_i18n:
+  en: "Tap the feature on Sector Alpha that matches the commander's SEIZE tasking."
+payload:
+  map_asset_id: "map_starter_sector_alpha"
+  mission_directive_i18n:
+    en: "Company Orders direct your platoon to SEIZE the enemy-held objective while another platoon will OCCUPY the unoccupied northern spur. Tap the feature your platoon must SEIZE."
+  candidate_regions:
+    - region_id: "reg_spur_north"
+      label_i18n:
+        en: "Spur 214 (Unoccupied)"
+      center: { x: 0.28, y: 0.26 }
+      radius: 0.12
+    - region_id: "reg_bridge_east"
+      label_i18n:
+        en: "Pine Creek Bridge"
+      center: { x: 0.74, y: 0.34 }
+      radius: 0.12
+    - region_id: "reg_obj_maple"
+      label_i18n:
+        en: "Obj MAPLE (Enemy Squad)"
+      center: { x: 0.56, y: 0.68 }
+      radius: 0.14
+    - region_id: "reg_woodline_west"
+      label_i18n:
+        en: "West Woodline"
+      center: { x: 0.22, y: 0.70 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_obj_maple"
+  model_callout_i18n:
+    en: "Obj MAPLE is enemy-held, so clearing and controlling it requires SEIZE. Unoccupied Spur 214 corresponds to OCCUPY."
+explanation_i18n:
+  en: "SEIZE (B-GL-331-003/FP-001) means clearing a designated area of opposition and obtaining control of it — matching enemy-held Obj MAPLE rather than unoccupied Spur 214."
+asset_refs:
+  - "map_starter_sector_alpha"
+is_active: true

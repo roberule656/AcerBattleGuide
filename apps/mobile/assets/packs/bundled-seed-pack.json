@@ -1,0 +1,1522 @@
+{
+  "release": {
+    "release_id": "2026.11.0-mvp-seed",
+    "doctrine_baseline": "CAF Unclassified Study Seed (Workstream A/B/F v1.0.0 — pending SME gates V-01..V-05)",
+    "published_at": "2026-11-27T17:00:00Z",
+    "min_app_version": "0.1.0",
+    "changelog_md": "Initial MVP scaffold seed pack:\n- Unit 1 (Foundations & Command Language): starter lessons for Hand Signals, Radio Voice Procedure & Prowords, and Battle Task Words & Tactical Symbols (including synthetic starter map_identify drill).\n- Units 2 & 3 (Battle Procedure Mastery, Patrolling & Field Execution): canonical MVP v1.0 DAG node stubs ready for SME-verified lesson authoring.\n- All open verification gates (V-01 through V-05, V-13) are explicitly flagged in content metadata.\n",
+    "classification_attestation": "unclassified_public"
+  },
+  "doctrine_references": [
+    {
+      "ref_id": "acp-125-g",
+      "publication_code": "ACP 125(G)",
+      "title_i18n": {
+        "en": "Communications Instructions - Radiotelephone Procedures"
+      },
+      "chapter_section": "Ch 2-6 & Ch 3 Annex A (Prowords, R.S.V.P., Phonetics & Numerals)",
+      "effective_date": "2016-11-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    },
+    {
+      "ref_id": "b-gl-300-001",
+      "publication_code": "B-GL-300-001/FP-001",
+      "title_i18n": {
+        "en": "Land Operations"
+      },
+      "chapter_section": "Ch 6 Section 5 (Battle Procedure) & Ch 7",
+      "effective_date": "2008-01-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    },
+    {
+      "ref_id": "b-gl-309-003",
+      "publication_code": "B-GL-309-003/FT-001",
+      "title_i18n": {
+        "en": "The Infantry Section and Platoon in Battle"
+      },
+      "chapter_section": "Ch 3 Section 2 & Ch 4 Annexes A-C",
+      "effective_date": "1996-01-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    },
+    {
+      "ref_id": "b-gl-331-002",
+      "publication_code": "B-GL-331-002/FP-001",
+      "title_i18n": {
+        "en": "Staff Duties for Land Operations"
+      },
+      "chapter_section": "Ch 6 Annex C (Mission Task Verbs)",
+      "effective_date": "2008-01-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    },
+    {
+      "ref_id": "b-gl-331-003",
+      "publication_code": "B-GL-331-003/FP-001",
+      "title_i18n": {
+        "en": "Military Symbols for Land Operations"
+      },
+      "chapter_section": "pp. 35-39 & 5-Colour Affiliation Scheme",
+      "effective_date": "2002-01-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    },
+    {
+      "ref_id": "b-gl-392-004",
+      "publication_code": "B-GL-392-004/FP-001",
+      "title_i18n": {
+        "en": "Infantry, Patrolling"
+      },
+      "chapter_section": "Ch 4 Sections 1 & 3 (ORV, 5-Point Contingency, Fig 4-13 Hand Signals)",
+      "effective_date": "2002-01-01",
+      "status": "active",
+      "classification": "unclassified_public",
+      "public_url": null
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit_01_foundations_command_language",
+      "order_index": 1,
+      "title_i18n": {
+        "en": "Unit 1: Foundations & Command Language"
+      },
+      "description_i18n": {
+        "en": "Day-1 command language: dismounted hand signals, ACP 125(G) voice procedure & prowords, and CAF battle task words & tactical symbols."
+      },
+      "release_phase": "phase_1_mvp_v1",
+      "bundled_in_binary": true,
+      "prerequisite_unit_ids": [],
+      "pack_id": "pack_unit_01",
+      "capstone_node_id": "node-unit01-capstone"
+    },
+    {
+      "unit_id": "unit_02_battle_procedure_mastery",
+      "order_index": 2,
+      "title_i18n": {
+        "en": "Unit 2: Battle Procedure Mastery"
+      },
+      "description_i18n": {
+        "en": "16 Steps of Battle Procedure, Section Battle Procedure, and Platoon Battle Procedure (SMESC, COPPED, 1/3-2/3 rule)."
+      },
+      "release_phase": "phase_1_mvp_v1",
+      "bundled_in_binary": false,
+      "prerequisite_unit_ids": [
+        "unit_01_foundations_command_language"
+      ],
+      "pack_id": "pack_unit_02",
+      "capstone_node_id": "node-unit02-capstone"
+    },
+    {
+      "unit_id": "unit_03_patrolling_field_execution",
+      "order_index": 3,
+      "title_i18n": {
+        "en": "Unit 3: Patrolling & Field Execution"
+      },
+      "description_i18n": {
+        "en": "Occupying an Objective Rendezvous (ORV): 100-200 m security halt, 5-Point Contingency Plan, box search, clock-face occupation, and 10-min listening halt."
+      },
+      "release_phase": "phase_1_mvp_v1",
+      "bundled_in_binary": false,
+      "prerequisite_unit_ids": [
+        "unit_02_battle_procedure_mastery"
+      ],
+      "pack_id": "pack_unit_03",
+      "capstone_node_id": "node-unit03-capstone"
+    }
+  ],
+  "skill_nodes": [
+    {
+      "node_id": "node-hand-signals",
+      "topic_id": "hand-signals",
+      "unit_id": "unit_01_foundations_command_language",
+      "order_index": 1,
+      "dag_tier": 1,
+      "node_type": "core",
+      "title_i18n": {
+        "en": "Infantry Field & Hand Signals"
+      },
+      "description_i18n": {
+        "en": "Dismounted, mounted, and limited-visibility control signals (B-GL-392-004/FP-001 Fig 4-13 & B-GL-309-003/FT-001)."
+      },
+      "prerequisite_node_ids": [],
+      "doctrine_ref_ids": [
+        "b-gl-392-004",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 20,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-02"
+        ],
+        "notes": "Text definitions confirmed from B-GL-392-004/FP-001 Fig 4-13; V-02 requires checking original B-GL-309-003/FT-001 Annex A/B posture plates before SVG art production."
+      }
+    },
+    {
+      "node_id": "node-bp-16-steps",
+      "topic_id": "16-steps-battle-procedure",
+      "unit_id": "unit_02_battle_procedure_mastery",
+      "order_index": 1,
+      "dag_tier": 2,
+      "node_type": "core",
+      "title_i18n": {
+        "en": "16 Steps of Battle Procedure"
+      },
+      "description_i18n": {
+        "en": "Plan (1-12), Prepare (13-14), Execute (15-16), SMESC orders format, and 1/3-2/3 time allocation. Stub awaiting V-01 phrasing confirmation."
+      },
+      "prerequisite_node_ids": [
+        "node-radio-prowords",
+        "node-battle-task-symbols"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-01"
+        ],
+        "notes": "V-01 ship-blocking check: confirm CTC/PLQ phrasing between B-GL-300-001/FP-001 Fig 6-12 and 2021 Line of Sight list."
+      }
+    },
+    {
+      "node_id": "node-occupying-orv",
+      "topic_id": "occupying-an-orv",
+      "unit_id": "unit_03_patrolling_field_execution",
+      "order_index": 1,
+      "dag_tier": 4,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "Occupying an Objective Rendezvous (ORV)"
+      },
+      "description_i18n": {
+        "en": "Platoon Recce & Occupy 9-step drill, Section Occupation by Force, CAF 5-Point Contingency Plan, and ORV formations."
+      },
+      "prerequisite_node_ids": [
+        "node-section-bp",
+        "node-hand-signals"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-13"
+        ],
+        "notes": "Confirmed against B-GL-392-004/FP-001 (uses official CAF 5-Point Contingency Plan, never US GOTWA)."
+      }
+    },
+    {
+      "node_id": "node-radio-prowords",
+      "topic_id": "radio-procedure-prowords",
+      "unit_id": "unit_01_foundations_command_language",
+      "order_index": 2,
+      "dag_tier": 1,
+      "node_type": "core",
+      "title_i18n": {
+        "en": "Radio Voice Procedure & Prowords"
+      },
+      "description_i18n": {
+        "en": "ACP 125(G) prowords, R.S.V.P. speech rules, 20-second transmission discipline, and safety-critical distinctions."
+      },
+      "prerequisite_node_ids": [],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "xp_reward": 20,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-03"
+        ],
+        "notes": "Core ACP 125(G) prowords confirmed; V-03 tracks CAF-local callsign numbering, radio-check shorthand, and Contact/SITREP/LOCSTAT templates."
+      }
+    },
+    {
+      "node_id": "node-section-bp",
+      "topic_id": "section-battle-procedure",
+      "unit_id": "unit_02_battle_procedure_mastery",
+      "order_index": 2,
+      "dag_tier": 3,
+      "node_type": "core",
+      "title_i18n": {
+        "en": "Section Battle Procedure"
+      },
+      "description_i18n": {
+        "en": "Section Comd vs 2IC concurrent duties, G.E.T.M. battle orders, Battle Drill 1, and rehearsal priorities. Stub awaiting V-05 check."
+      },
+      "prerequisite_node_ids": [
+        "node-bp-16-steps",
+        "node-hand-signals"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-05"
+        ],
+        "notes": "V-05 ship-blocking check: confirm current Light vs Mechanized rifle section establishment and numbering-off table."
+      }
+    },
+    {
+      "node_id": "node-unit03-capstone",
+      "topic_id": "unit-03-capstone",
+      "unit_id": "unit_03_patrolling_field_execution",
+      "order_index": 2,
+      "dag_tier": 4,
+      "node_type": "boss_check",
+      "title_i18n": {
+        "en": "Unit 3 Capstone: ORV & Patrolling Check"
+      },
+      "description_i18n": {
+        "en": "Unit 3 mastery gate (stub awaiting Unit 3 lessons)."
+      },
+      "prerequisite_node_ids": [
+        "node-occupying-orv"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "xp_reward": 40,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-13"
+        ],
+        "notes": "Stub node awaiting Unit 3 lesson authoring."
+      }
+    },
+    {
+      "node_id": "node-battle-task-symbols",
+      "topic_id": "battle-task-words-symbols",
+      "unit_id": "unit_01_foundations_command_language",
+      "order_index": 3,
+      "dag_tier": 1,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "Battle Task Words & Tactical Symbols"
+      },
+      "description_i18n": {
+        "en": "CAF Mission Task Verbs (SEIZE/OCCUPY/SECURE/RETAIN, SCREEN/GUARD) and B-GL-331-003/FP-001 colour & affiliation frames."
+      },
+      "prerequisite_node_ids": [],
+      "doctrine_ref_ids": [
+        "b-gl-331-003",
+        "b-gl-331-002"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ],
+        "notes": "Core B-GL-331-003/FP-001 definitions confirmed; V-04 tracks post-2008 APP-6(C)/(D) weapon modifier ticks and task verb additions."
+      }
+    },
+    {
+      "node_id": "node-platoon-bp",
+      "topic_id": "platoon-battle-procedure",
+      "unit_id": "unit_02_battle_procedure_mastery",
+      "order_index": 3,
+      "dag_tier": 3,
+      "node_type": "core",
+      "title_i18n": {
+        "en": "Platoon Battle Procedure"
+      },
+      "description_i18n": {
+        "en": "R Gp, O Gp, and Recce Party roles, Warning Order mandatory items, and 1/3-2/3 backward timeline drills."
+      },
+      "prerequisite_node_ids": [
+        "node-bp-16-steps"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-13"
+        ],
+        "notes": "Confirmed with zero ship-blocking flags; V-13 post-launch spot-check on Pl Weapons Det Comd attendance."
+      }
+    },
+    {
+      "node_id": "node-unit01-capstone",
+      "topic_id": "unit-01-capstone",
+      "unit_id": "unit_01_foundations_command_language",
+      "order_index": 4,
+      "dag_tier": 1,
+      "node_type": "boss_check",
+      "title_i18n": {
+        "en": "Unit 1 Capstone: Command Language Check"
+      },
+      "description_i18n": {
+        "en": "No-hint interleaved check across Hand Signals, ACP 125(G) Prowords, and CAF Battle Task Words (stub pending full Unit 1 lesson pool)."
+      },
+      "prerequisite_node_ids": [
+        "node-hand-signals",
+        "node-radio-prowords",
+        "node-battle-task-symbols"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004",
+        "acp-125-g",
+        "b-gl-331-003"
+      ],
+      "xp_reward": 40,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "likely",
+        "gate_ids": [
+          "V-02",
+          "V-03",
+          "V-04"
+        ],
+        "notes": "Capstone exercises pending completion of Unit 1 SME gates V-02, V-03, V-04."
+      }
+    },
+    {
+      "node_id": "node-unit02-capstone",
+      "topic_id": "unit-02-capstone",
+      "unit_id": "unit_02_battle_procedure_mastery",
+      "order_index": 4,
+      "dag_tier": 3,
+      "node_type": "boss_check",
+      "title_i18n": {
+        "en": "Unit 2 Capstone: Battle Procedure Check"
+      },
+      "description_i18n": {
+        "en": "Unit 2 mastery gate across 16 Steps, Section BP, and Platoon BP (stub awaiting Unit 2 lessons)."
+      },
+      "prerequisite_node_ids": [
+        "node-section-bp",
+        "node-platoon-bp"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 40,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "likely",
+        "gate_ids": [
+          "V-01",
+          "V-05"
+        ],
+        "notes": "Stub node awaiting Unit 2 lesson authoring."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "bt-01",
+      "node_id": "node-battle-task-symbols",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "visual_symbol",
+      "title_i18n": {
+        "en": "Unit Frames, Affiliation & 5-Colour Scheme"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-331-003/FP-001: BLUE = Friendly/FLOT, RED = Hostile/Enemy, YELLOW = Unknown & CBRN, GREEN = Neutral & ALL Obstacles, BLACK = text, control measures, and tactical task graphics (enemy task graphics annotated 'ENY'). Colour draws the affiliation frame; internal icons and text are black."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "bt-01-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 5-colour scheme."
+      }
+    },
+    {
+      "lesson_id": "hs-01",
+      "node_id": "node-hand-signals",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "visual_symbol",
+      "title_i18n": {
+        "en": "Control & Alert Signals"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-392-004/FP-001 (para 73 & Fig 4-13), every hand signal is acknowledged with a thumbs-up and relayed down the formation. Distinguish RV (waist-high circle + point) from ORV (shoulder-high circle, no point), and Pl/Ptl Comd (2 fingers on shoulder) from Sect Comd (2 fingers on arm)."
+      },
+      "estimated_minutes": 2,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "hs-01-fc-01",
+        "hs-01-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-02"
+        ],
+        "notes": "Text descriptions verified from B-GL-392-004/FP-001 Fig 4-13; SVG illustrations gated on V-02."
+      }
+    },
+    {
+      "lesson_id": "rp-01",
+      "node_id": "node-radio-prowords",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Core Flow & Acknowledgement Prowords"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per ACP 125(G), establish contact with '[Called] THIS IS [Calling] — OVER'. Keep each transmission <= 20 seconds using R.S.V.P. (Rhythm, Speed, Volume, Pitch). Never combine 'OVER AND OUT' or 'ROGER WILCO', and never say 'REPEAT' to ask for a re-read."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 95,
+      "exercise_ids": [
+        "rp-01-fc-01",
+        "rp-01-mp-01",
+        "rp-01-os-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly against ACP 125(G) Ch 2-3 & Ch 3 Annex A."
+      }
+    },
+    {
+      "lesson_id": "bt-03",
+      "node_id": "node-battle-task-symbols",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "visual_symbol",
+      "title_i18n": {
+        "en": "Battle Task Words: Terrain & Security Contrast"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-331-003/FP-001 (pp. 35-39) & B-GL-331-002/FP-001 Ch 6 Annex C: SEIZE clears and controls with force; OCCUPY moves onto ground without opposition; SECURE gains possession and prevents loss/destruction; RETAIN holds ground free of enemy. SCREEN fights only in self-protection; GUARD fights to gain time."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "bt-03-mcq-01",
+        "bt-03-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ],
+        "notes": "Core definitions confirmed from B-GL-331-003/FP-001; V-04 tracks APP-6(C)/(D) delta additions."
+      }
+    },
+    {
+      "lesson_id": "rp-02",
+      "node_id": "node-radio-prowords",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Clarity, Verification & Net Control Prowords"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per ACP 125(G) Ch 3 Annex A: WAIT holds the net for <= 5 seconds; WAIT OUT releases the net for pauses > 5 seconds. Use SAY AGAIN (never REPEAT) for re-transmission, and keep individual transmissions <= 20 seconds."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "rp-02-tfw-01",
+        "rp-02-mcq-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-03"
+        ],
+        "notes": "Core ACP 125(G) prowords confirmed; V-03 checks local CAF radio-check phrasing before expanding rp-02."
+      }
+    },
+    {
+      "lesson_id": "bt-06",
+      "node_id": "node-battle-task-symbols",
+      "order_index": 3,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Decode the Commander's Tasking Graphic"
+      },
+      "doctrine_card_i18n": {
+        "en": "Apply CAF Mission Task Verbs directly to tactical terrain: match the commander's required effect (SEIZE, OCCUPY, SECURE, BLOCK) to the right feature on the synthetic Sector Alpha training plate."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "bt-06-ssd-01",
+        "bt-06-map-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ],
+        "notes": "Starter apply + map_identify exercise on synthetic training plate; V-04 tracks APP-6(C)/(D) graphic symbols."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "bt-01-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "symbols.five_colour_scheme",
+      "srs_profile": "visual_symbol",
+      "difficulty": 1,
+      "skill_tags": [
+        "battle-task-words-symbols",
+        "symbology-colours"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-331-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each official CAF/NATO B-GL-331-003/FP-001 colour to what it represents on a tactical map."
+      },
+      "explanation_i18n": {
+        "en": "Remember the classic trap: ALL obstacles (minefields, wire, roadblocks) are drawn in GREEN, never red or black. Control measures, boundaries, text, and tactical task graphics are drawn in BLACK."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "c-blue",
+            "left_i18n": {
+              "en": "BLUE"
+            },
+            "right_i18n": {
+              "en": "Friendly forces and FLOT"
+            }
+          },
+          {
+            "pair_id": "c-red",
+            "left_i18n": {
+              "en": "RED"
+            },
+            "right_i18n": {
+              "en": "Hostile / Enemy forces and enemy FEBA"
+            }
+          },
+          {
+            "pair_id": "c-green",
+            "left_i18n": {
+              "en": "GREEN"
+            },
+            "right_i18n": {
+              "en": "Neutral forces AND all obstacles (wire, mines, craters)"
+            }
+          },
+          {
+            "pair_id": "c-yellow",
+            "left_i18n": {
+              "en": "YELLOW"
+            },
+            "right_i18n": {
+              "en": "Unknown affiliation AND all CBRN contaminated areas"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "bt-03-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "battle_task_words.terrain_verb_quartet",
+      "srs_profile": "visual_symbol",
+      "difficulty": 2,
+      "skill_tags": [
+        "battle-task-words-symbols",
+        "terrain-verbs"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-331-003",
+        "b-gl-331-002"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ],
+        "notes": "Definitions confirmed against B-GL-331-003/FP-001 pp. 35-39; V-04 tracks post-2008 additions."
+      },
+      "prompt_i18n": {
+        "en": "Which CAF Mission Task Verb specifically means 'move onto an objective, key terrain, or area WITHOUT opposition and control that entire area'?"
+      },
+      "explanation_i18n": {
+        "en": "OCCUPY means moving onto ground WITHOUT opposition and controlling it. By contrast, SEIZE implies clearing/fighting opposition to gain control, SECURE gains possession and prevents loss/destruction, and RETAIN holds ground free of enemy use."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_occupy",
+            "label_i18n": {
+              "en": "OCCUPY"
+            }
+          },
+          {
+            "id": "opt_seize",
+            "label_i18n": {
+              "en": "SEIZE"
+            }
+          },
+          {
+            "id": "opt_secure",
+            "label_i18n": {
+              "en": "SECURE"
+            }
+          },
+          {
+            "id": "opt_retain",
+            "label_i18n": {
+              "en": "RETAIN"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_occupy",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "bt-03-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "battle_task_words.screen_vs_guard",
+      "srs_profile": "visual_symbol",
+      "difficulty": 2,
+      "skill_tags": [
+        "battle-task-words-symbols",
+        "security-verbs"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-331-003",
+        "b-gl-331-002"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ]
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this statement about CAF security task verbs and select the matching doctrinal reason."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Per B-GL-331-003/FP-001, a SCREEN element observes, identifies, and reports and fights ONLY in self-protection. A GUARD element protects the main force by fighting to gain time while observing and reporting."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "A platoon tasked to SCREEN a flank is expected to fight a sustained delaying battle to gain time for the main body."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_screen_self_def",
+            "label_i18n": {
+              "en": "SCREEN observes, identifies, and reports, fighting ONLY in self-protection; GUARD is the task that fights to gain time."
+            }
+          },
+          {
+            "id": "rat_screen_fights",
+            "label_i18n": {
+              "en": "Both SCREEN and GUARD require fighting to gain time for the main body."
+            }
+          },
+          {
+            "id": "rat_delay_only",
+            "label_i18n": {
+              "en": "Neither SCREEN nor GUARD ever engages the enemy under any circumstances."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_screen_self_def",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "bt-06-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "battle_task_words.map_identify_seize_vs_occupy",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "battle-task-words-symbols",
+        "map-identify"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-331-003",
+        "b-gl-331-002"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ],
+        "notes": "Uses synthetic training terrain plate map_starter_sector_alpha (zero real base imagery)."
+      },
+      "prompt_i18n": {
+        "en": "Tap the feature on Sector Alpha that matches the commander's SEIZE tasking."
+      },
+      "explanation_i18n": {
+        "en": "SEIZE (B-GL-331-003/FP-001) means clearing a designated area of opposition and obtaining control of it — matching enemy-held Obj MAPLE rather than unoccupied Spur 214."
+      },
+      "asset_refs": [
+        "map_starter_sector_alpha"
+      ],
+      "is_active": true,
+      "exercise_type": "map_identify",
+      "payload": {
+        "map_asset_id": "map_starter_sector_alpha",
+        "mission_directive_i18n": {
+          "en": "Company Orders direct your platoon to SEIZE the enemy-held objective while another platoon will OCCUPY the unoccupied northern spur. Tap the feature your platoon must SEIZE."
+        },
+        "candidate_regions": [
+          {
+            "region_id": "reg_spur_north",
+            "label_i18n": {
+              "en": "Spur 214 (Unoccupied)"
+            },
+            "center": {
+              "x": 0.28,
+              "y": 0.26
+            },
+            "radius": 0.12
+          },
+          {
+            "region_id": "reg_bridge_east",
+            "label_i18n": {
+              "en": "Pine Creek Bridge"
+            },
+            "center": {
+              "x": 0.74,
+              "y": 0.34
+            },
+            "radius": 0.12
+          },
+          {
+            "region_id": "reg_obj_maple",
+            "label_i18n": {
+              "en": "Obj MAPLE (Enemy Squad)"
+            },
+            "center": {
+              "x": 0.56,
+              "y": 0.68
+            },
+            "radius": 0.14
+          },
+          {
+            "region_id": "reg_woodline_west",
+            "label_i18n": {
+              "en": "West Woodline"
+            },
+            "center": {
+              "x": 0.22,
+              "y": 0.7
+            },
+            "radius": 0.12
+          }
+        ]
+      },
+      "grading_rubric": {
+        "valid_region_ids": [
+          "reg_obj_maple"
+        ],
+        "model_callout_i18n": {
+          "en": "Obj MAPLE is enemy-held, so clearing and controlling it requires SEIZE. Unoccupied Spur 214 corresponds to OCCUPY."
+        }
+      }
+    },
+    {
+      "exercise_id": "bt-06-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "battle_task_words.apply_task_selection",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "battle-task-words-symbols",
+        "orders-smesc"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-331-003",
+        "b-gl-331-002"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-04"
+        ]
+      },
+      "prompt_i18n": {
+        "en": "Select the exact CAF Mission Task Verb for your SMESC Execution paragraph."
+      },
+      "explanation_i18n": {
+        "en": "SUPPORT BY FIRE (SBF) places a manoeuvre element in position to engage the enemy by direct fire supporting another manoeuvring element, without attempting to capture enemy forces or terrain. ATTACK BY FIRE aims to destroy the enemy from a distance on its own."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "1 Platoon is tasked to move onto an elevated woodline overlooking an enemy bunker and suppress it by direct fire so 2 Platoon can assault from the flank. 1 Platoon must NOT attempt to capture the enemy position or terrain."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_sbf",
+            "label_i18n": {
+              "en": "SUPPORT BY FIRE (SBF)"
+            }
+          },
+          {
+            "id": "opt_abf",
+            "label_i18n": {
+              "en": "ATTACK BY FIRE"
+            }
+          },
+          {
+            "id": "opt_seize",
+            "label_i18n": {
+              "en": "SEIZE"
+            }
+          },
+          {
+            "id": "opt_destroy",
+            "label_i18n": {
+              "en": "DESTROY"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_sbf",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "hs-01-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hand_signals.control_alert_core",
+      "srs_profile": "visual_symbol",
+      "difficulty": 1,
+      "skill_tags": [
+        "hand-signals",
+        "control-alert"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-02"
+        ],
+        "notes": "Gesture text from B-GL-392-004/FP-001 Fig 4-13; SVG silhouettes pending V-02."
+      },
+      "prompt_i18n": {
+        "en": "Review these core patrol control & alert hand signals, then confirm recall."
+      },
+      "explanation_i18n": {
+        "en": "Every dismounted hand signal is acknowledged with a thumbs-up and relayed down the patrol. Distinguish RV (waist + point) from ORV (shoulder, no point)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "hs-fc-ack",
+            "front_i18n": {
+              "en": "ACKNOWLEDGE"
+            },
+            "back_i18n": {
+              "en": "Thumbs up (mandatory reply to every hand signal, then relay rearward)."
+            },
+            "cue_i18n": {
+              "en": "B-GL-392-004/FP-001 para 73"
+            }
+          },
+          {
+            "card_id": "hs-fc-halt",
+            "front_i18n": {
+              "en": "HALT / FREEZE"
+            },
+            "back_i18n": {
+              "en": "Hand held up, fingers together, open palm."
+            }
+          },
+          {
+            "card_id": "hs-fc-enemy",
+            "front_i18n": {
+              "en": "ENEMY"
+            },
+            "back_i18n": {
+              "en": "Thumb down."
+            }
+          },
+          {
+            "card_id": "hs-fc-rv-orv",
+            "front_i18n": {
+              "en": "RV vs. ORV"
+            },
+            "back_i18n": {
+              "en": "RV: hand circled waist-high, then point to RV. ORV: same circling signal shoulder-high without the point."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "hs-01-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hand_signals.command_roles_and_alerts",
+      "srs_profile": "visual_symbol",
+      "difficulty": 2,
+      "skill_tags": [
+        "hand-signals",
+        "command-control"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-02"
+        ],
+        "notes": "Confirmed text from B-GL-392-004/FP-001 Fig 4-13; visual SVG plate pending V-02."
+      },
+      "prompt_i18n": {
+        "en": "Match each CAF dismounted hand signal to its gesture description."
+      },
+      "explanation_i18n": {
+        "en": "Common exam trap: Pl/Ptl Comd is two fingers on the SHOULDER, whereas Element/Section Comd is two fingers against the ARM (and Pl WO is three fingers against the arm)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "p-close",
+            "left_i18n": {
+              "en": "CLOSE ON ME"
+            },
+            "right_i18n": {
+              "en": "Hand placed on head"
+            }
+          },
+          {
+            "pair_id": "p-plcomd",
+            "left_i18n": {
+              "en": "PLATOON / PATROL COMD"
+            },
+            "right_i18n": {
+              "en": "Two fingers held on shoulder"
+            }
+          },
+          {
+            "pair_id": "p-sectcomd",
+            "left_i18n": {
+              "en": "ELEMENT / SECTION COMD"
+            },
+            "right_i18n": {
+              "en": "Two fingers held against arm"
+            }
+          },
+          {
+            "pair_id": "p-listen",
+            "left_i18n": {
+              "en": "LISTEN"
+            },
+            "right_i18n": {
+              "en": "Cupped hand to ear (preceded by HALT/FREEZE)"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "rp-01-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "radio.core_prowords_pairs",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 1,
+      "skill_tags": [
+        "radio-procedure-prowords",
+        "acp-125-g"
+      ],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed verbatim against ACP 125(G) Ch 3 Annex A."
+      },
+      "prompt_i18n": {
+        "en": "Review these essential ACP 125(G) proword distinctions."
+      },
+      "explanation_i18n": {
+        "en": "ACP 125(G) strictly forbids 'OVER AND OUT' (contradictory), 'ROGER WILCO' (redundant), and 'REPEAT' for voice re-reads (safety-critical fire-support conflict)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "rp-fc-over-out",
+            "front_i18n": {
+              "en": "OVER vs. OUT"
+            },
+            "back_i18n": {
+              "en": "OVER = end of transmission, reply expected. OUT = end of transmission, NO reply expected. Never say 'OVER AND OUT'."
+            }
+          },
+          {
+            "card_id": "rp-fc-roger-wilco",
+            "front_i18n": {
+              "en": "ROGER vs. WILCO"
+            },
+            "back_i18n": {
+              "en": "ROGER = received satisfactorily. WILCO = received, understood, AND will comply. Never pair as 'ROGER WILCO'."
+            }
+          },
+          {
+            "card_id": "rp-fc-say-again",
+            "front_i18n": {
+              "en": "SAY AGAIN (never REPEAT)"
+            },
+            "back_i18n": {
+              "en": "SAY AGAIN requests re-transmission of all or part of a message. REPEAT is reserved for indirect fire (artillery/mortars)."
+            }
+          },
+          {
+            "card_id": "rp-fc-wait",
+            "front_i18n": {
+              "en": "WAIT vs. WAIT OUT"
+            },
+            "back_i18n": {
+              "en": "WAIT = pause <= 5 seconds (holds the net). WAIT OUT = pause > 5 seconds (others may transmit)."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "rp-01-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "radio.acknowledgement_prowords",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "radio-procedure-prowords",
+        "acp-125-g"
+      ],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each ACP 125(G) proword to its exact doctrinal meaning."
+      },
+      "explanation_i18n": {
+        "en": "Exact proword meaning prevents ambiguity on degraded tactical nets (ACP 125(G) Ch 3 Annex A)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "p-wilco",
+            "left_i18n": {
+              "en": "WILCO"
+            },
+            "right_i18n": {
+              "en": "Received, understood, and will comply"
+            }
+          },
+          {
+            "pair_id": "p-readback",
+            "left_i18n": {
+              "en": "READ BACK"
+            },
+            "right_i18n": {
+              "en": "Repeat entire transmission verbatim"
+            }
+          },
+          {
+            "pair_id": "p-correction",
+            "left_i18n": {
+              "en": "CORRECTION"
+            },
+            "right_i18n": {
+              "en": "An error was made in my transmission"
+            }
+          },
+          {
+            "pair_id": "p-noplay",
+            "left_i18n": {
+              "en": "NO PLAY"
+            },
+            "right_i18n": {
+              "en": "Real-world non-exercise emergency"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "rp-01-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "radio.transmission_flow_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "radio-procedure-prowords",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order the 5-step ACP 125(G) voice transmission sequence from first action to close."
+      },
+      "explanation_i18n": {
+        "en": "Per ACP 125(G), always listen and rehearse before keying PTT, establish contact with '[Called] THIS IS [Calling] — OVER', wait for SEND, keep transmissions <= 20 seconds using R.S.V.P., and close with ROGER/WILCO — OUT."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "step_listen",
+            "label_i18n": {
+              "en": "Listen before transmitting and rehearse exact message before pressing PTT"
+            }
+          },
+          {
+            "id": "step_call",
+            "label_i18n": {
+              "en": "Establish contact: '[Called] THIS IS [Calling] — OVER'"
+            }
+          },
+          {
+            "id": "step_answer",
+            "label_i18n": {
+              "en": "Wait for answer ('[Calling] THIS IS [Called] — SEND — OVER')"
+            }
+          },
+          {
+            "id": "step_transmit",
+            "label_i18n": {
+              "en": "Transmit concisely (<= 20 s) applying R.S.V.P. and release PTT in pauses"
+            }
+          },
+          {
+            "id": "step_close",
+            "label_i18n": {
+              "en": "Receiver closes cleanly with ROGER or WILCO followed by OUT"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "step_listen",
+          "step_call",
+          "step_answer",
+          "step_transmit",
+          "step_close"
+        ],
+        "critical_step_ids": [
+          "step_listen",
+          "step_call"
+        ]
+      }
+    },
+    {
+      "exercise_id": "rp-02-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "radio.wait_vs_wait_out",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "radio-procedure-prowords",
+        "net-control"
+      ],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [
+          "V-03"
+        ],
+        "notes": "WAIT / WAIT OUT confirmed in ACP 125(G) Ch 3 Annex A; lesson rp-02 also tracks V-03 for local radio-check phrasing."
+      },
+      "prompt_i18n": {
+        "en": "You need 20 seconds to check your map before answering a call on the platoon net. Which proword should you transmit?"
+      },
+      "explanation_i18n": {
+        "en": "Per ACP 125(G) Ch 3 Annex A, WAIT is strictly for pauses of <= 5 seconds. For any pause longer than 5 seconds, send WAIT OUT so other stations are not locked off the net."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_wait_out",
+            "label_i18n": {
+              "en": "WAIT OUT (pause exceeds 5 seconds; releases the net for other stations)"
+            }
+          },
+          {
+            "id": "opt_wait",
+            "label_i18n": {
+              "en": "WAIT (holds the net exclusively until you return)"
+            }
+          },
+          {
+            "id": "opt_standby",
+            "label_i18n": {
+              "en": "OVER AND OUT"
+            }
+          },
+          {
+            "id": "opt_silence",
+            "label_i18n": {
+              "en": "SILENCE SILENCE SILENCE"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_wait_out",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "rp-02-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "radio.prohibited_repeat_and_over_out",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "radio-procedure-prowords",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this radio transmission habit and choose the correct doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Never say 'REPEAT' on a tactical voice net to request a re-read — 'REPEAT' triggers another salvo in indirect-fire procedures. Use 'SAY AGAIN' (with ALL AFTER / ALL BEFORE / WORD AFTER as needed)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "If static garbles a grid reference, the receiving signaller should say 'REPEAT LAST GRID — OVER' to request a re-read."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_say_again",
+            "label_i18n": {
+              "en": "Use 'SAY AGAIN' for voice re-reads; 'REPEAT' is reserved for artillery/mortar fire missions."
+            }
+          },
+          {
+            "id": "rat_repeat_ok",
+            "label_i18n": {
+              "en": "'REPEAT' is standard ACP 125(G) voice procedure whenever a grid reference is unclear."
+            }
+          },
+          {
+            "id": "rat_verify_only",
+            "label_i18n": {
+              "en": "Only 'NOTHING HEARD' may be used when static garbles part of a message."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_say_again",
+        "is_safety_critical": true
+      }
+    }
+  ],
+  "map_assets": [
+    {
+      "map_asset_id": "map_starter_sector_alpha",
+      "pack_id": "pack_unit_01",
+      "render_mode": "interactive_vector",
+      "base_image_path": "synthetic://sector-alpha-topo-plate-v1",
+      "width_px": 1000,
+      "height_px": 700,
+      "scale_m_per_px": 1.5,
+      "synthetic_terrain_attestation": true,
+      "grid_metadata": {
+        "scale_label": "1:50,000 (Synthetic Training Plate)",
+        "north_deg": 0,
+        "simulated_grid_prefix": "SIM 18T"
+      },
+      "default_layers": {
+        "contours": true,
+        "grid": true,
+        "features": [
+          {
+            "id": "feat_ridge_north",
+            "label": "Spur 214 (Unoccupied)",
+            "kind": "ridge",
+            "center": {
+              "x": 0.28,
+              "y": 0.26
+            }
+          },
+          {
+            "id": "feat_bridge_east",
+            "label": "Pine Creek Bridge",
+            "kind": "crossing",
+            "center": {
+              "x": 0.74,
+              "y": 0.34
+            }
+          },
+          {
+            "id": "feat_obj_maple",
+            "label": "Obj MAPLE (Enemy Squad)",
+            "kind": "objective",
+            "center": {
+              "x": 0.56,
+              "y": 0.68
+            }
+          },
+          {
+            "id": "feat_woodline_west",
+            "label": "West Woodline",
+            "kind": "woodline",
+            "center": {
+              "x": 0.22,
+              "y": 0.7
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

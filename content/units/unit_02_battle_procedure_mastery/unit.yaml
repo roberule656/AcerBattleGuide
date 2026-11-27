@@ -1,0 +1,12 @@
+unit_id: "unit_02_battle_procedure_mastery"
+order_index: 2
+title_i18n:
+  en: "Unit 2: Battle Procedure Mastery"
+description_i18n:
+  en: "16 Steps of Battle Procedure, Section Battle Procedure, and Platoon Battle Procedure (SMESC, COPPED, 1/3-2/3 rule)."
+release_phase: "phase_1_mvp_v1"
+bundled_in_binary: false
+prerequisite_unit_ids:
+  - "unit_01_foundations_command_language"
+pack_id: "pack_unit_02"
+capstone_node_id: "node-unit02-capstone"

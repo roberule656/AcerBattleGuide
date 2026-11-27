@@ -1,0 +1,44 @@
+exercise_id: "bt-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.apply_task_selection"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "battle-task-words-symbols"
+  - "orders-smesc"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-04"
+prompt_i18n:
+  en: "Select the exact CAF Mission Task Verb for your SMESC Execution paragraph."
+payload:
+  vignette_i18n:
+    en: "1 Platoon is tasked to move onto an elevated woodline overlooking an enemy bunker and suppress it by direct fire so 2 Platoon can assault from the flank. 1 Platoon must NOT attempt to capture the enemy position or terrain."
+  time_limit_sec: 45
+  options:
+    - id: "opt_sbf"
+      label_i18n:
+        en: "SUPPORT BY FIRE (SBF)"
+    - id: "opt_abf"
+      label_i18n:
+        en: "ATTACK BY FIRE"
+    - id: "opt_seize"
+      label_i18n:
+        en: "SEIZE"
+    - id: "opt_destroy"
+      label_i18n:
+        en: "DESTROY"
+grading_rubric:
+  correct_option_id: "opt_sbf"
+  is_safety_critical: false
+explanation_i18n:
+  en: "SUPPORT BY FIRE (SBF) places a manoeuvre element in position to engage the enemy by direct fire supporting another manoeuvring element, without attempting to capture enemy forces or terrain. ATTACK BY FIRE aims to destroy the enemy from a distance on its own."
+asset_refs: []
+is_active: true

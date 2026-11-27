@@ -1,0 +1,32 @@
+map_asset_id: "map_starter_sector_alpha"
+pack_id: "pack_unit_01"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-alpha-topo-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.5
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:50,000 (Synthetic Training Plate)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_ridge_north"
+      label: "Spur 214 (Unoccupied)"
+      kind: "ridge"
+      center: { x: 0.28, y: 0.26 }
+    - id: "feat_bridge_east"
+      label: "Pine Creek Bridge"
+      kind: "crossing"
+      center: { x: 0.74, y: 0.34 }
+    - id: "feat_obj_maple"
+      label: "Obj MAPLE (Enemy Squad)"
+      kind: "objective"
+      center: { x: 0.56, y: 0.68 }
+    - id: "feat_woodline_west"
+      label: "West Woodline"
+      kind: "woodline"
+      center: { x: 0.22, y: 0.70 }
