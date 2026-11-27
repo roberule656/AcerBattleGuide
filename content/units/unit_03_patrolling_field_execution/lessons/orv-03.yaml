@@ -1,0 +1,18 @@
+lesson_id: "orv-03"
+node_id: "node-occupying-orv"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Section Occupation by Force & ORV Security Routine"
+doctrine_card_i18n:
+  en: "Section/Detachment Occupation by Force (3 steps): 1. Halt 100-200 m short of tentative ORV; 2. Confirm location & inform patrol this is the security halt prior to ORV; 3. Move entire patrol directly into tentative ORV (avoids splitting a small patrol), signal 'long halt/ORV', adopt all-round fire positions, and conduct a 10-minute listening halt (security sweep optional at Ptl Comd discretion). Always challenge returning recce parties."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "orv-03-os-01"
+  - "orv-03-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-392-004/FP-001 Ch 4 Sec 1."

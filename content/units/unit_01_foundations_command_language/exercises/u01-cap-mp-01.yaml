@@ -1,0 +1,48 @@
+exercise_id: "u01-cap-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit01.capstone_interleaved_match"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 3
+skill_tags:
+  - "unit-01-capstone"
+  - "interleaved-recall"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "acp-125-g"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Unit 1 signal, proword, or task verb to its exact CAF doctrinal meaning."
+payload:
+  pairs:
+    - pair_id: "u1-orv"
+      left_i18n:
+        en: "ORV (Hand Signal)"
+      right_i18n:
+        en: "Hand circled shoulder-high without pointing"
+    - pair_id: "u1-wait-out"
+      left_i18n:
+        en: "WAIT OUT (ACP 125(G))"
+      right_i18n:
+        en: "Pause exceeds 5 seconds; other stations may transmit"
+    - pair_id: "u1-guard"
+      left_i18n:
+        en: "GUARD (B-GL-331-003)"
+      right_i18n:
+        en: "Security element that fights to gain time while observing and reporting"
+    - pair_id: "u1-green"
+      left_i18n:
+        en: "GREEN (B-GL-331-003)"
+      right_i18n:
+        en: "Neutral forces AND all obstacles (wire, mines, roadblocks)"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Unit 1 mastery integrates all three foundational tracks: ORV (shoulder-high circle, no point), WAIT OUT (>5 s), GUARD (fights to gain time vs SCREEN self-protection only), and GREEN for neutral & all obstacles."
+asset_refs: []
+is_active: true

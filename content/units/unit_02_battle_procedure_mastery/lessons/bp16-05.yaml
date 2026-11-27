@@ -1,0 +1,18 @@
+lesson_id: "bp16-05"
+node_id: "node-bp-16-steps"
+order_index: 5
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Full 16-Step Chaining Gauntlet"
+doctrine_card_i18n:
+  en: "Chain the complete B-GL-300-001/FP-001 Fig 6-12 16-step sequence without skipping transitions: Step 2 combines Quick Map Study & Time Estimate, Steps 8-9 split Prepare Recce Plan and Conduct Recce, and Step 16 concludes with AAR (never confuse with the legacy 1996 17-step list without AAR)."
+estimated_minutes: 5
+min_accuracy_pct: 95
+exercise_ids:
+  - "bp16-05-os-01"
+  - "bp16-05-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."

@@ -1,0 +1,46 @@
+exercise_id: "orv-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.clock_face_roles_and_timings"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "occupying-an-orv"
+  - "clock-face-roles"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each ORV position or element to its exact B-GL-392-004/FP-001 responsibility."
+payload:
+  pairs:
+    - pair_id: "orv-6"
+      left_i18n:
+        en: "Soldier at 6 o'clock"
+      right_i18n:
+        en: "Directs and counts every patrolman as they enter the ORV"
+    - pair_id: "orv-12"
+      left_i18n:
+        en: "12 o'clock Position"
+      right_i18n:
+        en: "Direction of objective / most likely contact — Support Element sited at or near here"
+    - pair_id: "orv-recce-elm"
+      left_i18n:
+        en: "ORV Recce Party (with Ptl Comd)"
+      right_i18n:
+        en: "Point Security, Navigator, and Signaller"
+    - pair_id: "orv-standoff"
+      left_i18n:
+        en: "Security Halt Standoff & Listening Halt"
+      right_i18n:
+        en: "100-200 m short of tentative ORV; standard 10-minute listening halt upon occupation"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "At the ORV: 6 o'clock directs and counts patrolmen in, Support Element anchors 12 o'clock (establishing a fire base toward the objective), the security halt sits 100-200 m short, and the standard listening halt is 10 minutes."
+asset_refs: []
+is_active: true

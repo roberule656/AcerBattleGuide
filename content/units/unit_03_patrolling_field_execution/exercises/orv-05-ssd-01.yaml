@@ -1,0 +1,42 @@
+exercise_id: "orv-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.contingency_on_point_security_separation"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "occupying-an-orv"
+  - "five-point-contingency"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Point Security has just completed the box search and taken up 12 and 6 o'clock in the ORV. What MUST the Patrol Commander do BEFORE leaving them to fetch the main body?"
+payload:
+  vignette_i18n:
+    en: "You are Ptl Comd in the tentative ORV with your Navigator, Signaller, and Point Security. The box search is clear and Point Security is positioned at 12 and 6 o'clock. You are about to return 150 m south to bring up the main body."
+  time_limit_sec: 40
+  options:
+    - id: "opt_5pt_and_comms"
+      label_i18n:
+        en: "Issue Point Security a complete 5-Point Contingency Plan (closing 'Confirm what I've just said'), ensure they retain comms if possible, then return to be challenged at the security halt."
+    - id: "opt_wave_only"
+      label_i18n:
+        en: "Give a thumbs-up and jog straight back — the 5-Point Contingency Plan already given to the 2IC covers Point Security too."
+    - id: "opt_pull_sentries"
+      label_i18n:
+        en: "Bring Point Security back to the security halt with you so nobody is left in the ORV."
+    - id: "opt_shout_all_clear"
+      label_i18n:
+        en: "Walk directly into the security halt without waiting for a challenge so you save time."
+grading_rubric:
+  correct_option_id: "opt_5pt_and_comms"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001, you issue a complete 5-Point Contingency Plan TWICE during Platoon ORV occupation: first to the 2IC before departing the security halt, AND second to Point Security before leaving them at 12 & 6 o'clock in the ORV (retaining comms if possible)."
+asset_refs: []
+is_active: true

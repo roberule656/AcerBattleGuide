@@ -1,0 +1,39 @@
+exercise_id: "orv-01-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.recce_occupy_vs_occupation_by_force"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "occupying-an-orv"
+  - "patrol-sizing"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "When should a patrol use 'Occupation by Force' instead of the 9-step 'Recce & Occupy' drill to occupy a tentative ORV?"
+payload:
+  options:
+    - id: "opt_small_patrol"
+      label_i18n:
+        en: "For section/detachment-size or 4-man patrols so you avoid splitting a small, vulnerable patrol to recce the ORV."
+    - id: "opt_platoon_only"
+      label_i18n:
+        en: "Only for full platoon-size patrols because small patrols must always leave Point Security in the ORV first."
+    - id: "opt_skip_halt"
+      label_i18n:
+        en: "Whenever you want to skip the 100-200 m security halt and the listening halt completely."
+    - id: "opt_only_daylight"
+      label_i18n:
+        en: "Only in daylight when the objective is already in sight."
+grading_rubric:
+  correct_option_id: "opt_small_patrol"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001, section/detachment-size (and 4-man) patrols use Occupation by Force (halt 100-200 m short -> confirm security halt -> move entire patrol directly into ORV for all-round fire positions & 10-min listening halt) to avoid splitting a small patrol."
+asset_refs: []
+is_active: true

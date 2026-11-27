@@ -1,0 +1,46 @@
+exercise_id: "orv-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.definition_formations_and_5pt_contingency"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "occupying-an-orv"
+  - "five-point-contingency"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review ORV definition, formations, triangle drill advantage, and the official CAF 5-Point Contingency Plan."
+payload:
+  cards:
+    - card_id: "orv-fc-def"
+      front_i18n:
+        en: "ORV Definition (B-GL-392-004, p. 102)"
+      back_i18n:
+        en: "A rendezvous near the objective where the patrol gathers for final preparations prior to, and re-assembly after, actions at the objective. Remains secured by a security team or non-essential HQ personnel."
+    - card_id: "orv-fc-forms"
+      front_i18n:
+        en: "Four Acceptable Platoon ORV Formations (p. 117)"
+      back_i18n:
+        en: "Circle, Box, Triangle, and Long Halt (Cigar) — with the support element placed at or near 12 o'clock (direction of objective / most likely contact)."
+    - card_id: "orv-fc-triangle"
+      front_i18n:
+        en: "Triangle Drill Advantage"
+      back_i18n:
+        en: "Using the triangle drill for both ORVs and patrol bases reduces the number of drills a platoon must master (requires two security teams to mark and secure it)."
+    - card_id: "orv-fc-5pt"
+      front_i18n:
+        en: "CAF Five-Point Contingency Plan (para 82)"
+      back_i18n:
+        en: "1. What are you going to do? 2. Who is going? 3. Where are you going (bearing in mils & distance)? 4. How long & what to do if timings are missed? 5. What to do if any part of patrol comes under contact? End with: 'Confirm what I've just said.'"
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "CAF patrolling doctrine (B-GL-392-004/FP-001 para 82) uses the Five-Point Contingency Plan closing with 'Confirm what I've just said' whenever any element separates from the main body."
+asset_refs: []
+is_active: true

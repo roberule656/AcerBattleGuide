@@ -1,0 +1,18 @@
+lesson_id: "hs-04"
+node_id: "node-hand-signals"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Silent Patrol Signal Chaining"
+doctrine_card_i18n:
+  en: "In Chance Contact - Far, chain HALT/FREEZE -> ENEMY -> DISTANCE -> DIRECTION silently. Always gain visual attention first, execute deliberate rehearsed gestures, acknowledge every signal with a thumbs-up, and look both forward and backward to relay it down the patrol."
+estimated_minutes: 3
+min_accuracy_pct: 85
+exercise_ids:
+  - "hs-04-os-01"
+  - "hs-04-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-392-004/FP-001 paras 72-73 & Workstream A hand-signals application rules."

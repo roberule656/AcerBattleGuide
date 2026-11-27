@@ -1,0 +1,40 @@
+exercise_id: "bt-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.destroy_vs_neutralize_contrast"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "battle-task-words-symbols"
+  - "confusion-pair"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this orders phrasing and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "If a commander only needs an enemy mortar position silenced temporarily while 2 Platoon crosses a bridge, the exact Mission Task Verb is DESTROY."
+  rationale_options:
+    - id: "rat_neutralize_temp"
+      label_i18n:
+        en: "NEUTRALIZE is temporary/mission-scoped (incapable of interfering with a particular operation), whereas DESTROY renders the enemy combat-ineffective unless reconstituted."
+    - id: "rat_destroy_temp"
+      label_i18n:
+        en: "DESTROY is used whenever an enemy element must be silenced temporarily for a crossing."
+    - id: "rat_bypass"
+      label_i18n:
+        en: "BYPASS is the only CAF task verb for temporary fire effects."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_neutralize_temp"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Per B-GL-331-003/FP-001: NEUTRALIZE renders enemy personnel/materiel incapable of interfering with a particular operation (temporary/mission-scoped), while DESTROY physically renders an enemy force combat-ineffective unless reconstituted."
+asset_refs: []
+is_active: true

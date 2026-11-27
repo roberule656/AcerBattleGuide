@@ -1,0 +1,19 @@
+lesson_id: "orv-04"
+node_id: "node-occupying-orv"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Map & Layout Drill: Select and Occupy the ORV"
+doctrine_card_i18n:
+  en: "Never move directly onto an objective or ambush site without first securing an ORV short of it (B-GL-392-008/FP-001 para 73). Select defensible, concealed ground away from trail junctions and exposed hilltops, halt 100-200 m short at the security halt, and orient the Support Element at or near 12 o'clock (objective direction). (MVP v1.0 uses map_identify on synthetic Sector Bravo; Phase 2 adds rotatable clock-ray tokens.)"
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "orv-04-map-01"
+  - "orv-04-map-02"
+  - "orv-04-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-392-004/FP-001 & B-GL-392-008/FP-001 para 73; uses synthetic plate map_orv_sector_bravo."

@@ -1,0 +1,46 @@
+exercise_id: "pbp-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.pl_comd_vs_pl_2ic_parallel_roles"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "platoon-battle-procedure"
+  - "hq-roles"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review the parallel division of labour between Pl Comd and Pl 2IC across Platoon Battle Procedure."
+payload:
+  cards:
+    - card_id: "pbp-fc-comd"
+      front_i18n:
+        en: "Pl Comd Focus"
+      back_i18n:
+        en: "Receives Coy Wng O & OC orders, Mission Analysis, Detailed Map/Time, recce with R Gp, Estimate/Plan (wargaming & DPs), formal SMESC Orders, platoon rehearsals, final brief, execution & AAR."
+    - card_id: "pbp-fc-2ic"
+      front_i18n:
+        en: "Pl 2IC Focus"
+      back_i18n:
+        en: "Passes Wng O & Supplementary Wng O with admin details, runs concurrent prep/SOP rehearsals, moves platoon on prelim move, dispatches R Gp to RV, preps model/ground, brings O Gp to RV on time, coordinates battle admin, assembles platoon for final brief."
+    - card_id: "pbp-fc-2ic-ogp"
+      front_i18n:
+        en: "Pl 2IC at O Gp Rule (B-GL-309-003, 3-2-6 para 8)"
+      back_i18n:
+        en: "Do not pull Pl 2IC away from critical preparation just to sit in O Gp — Pl 2IC can be briefed separately at the earliest opportunity."
+    - card_id: "pbp-fc-ogp-sec"
+      front_i18n:
+        en: "O Gp Site Protection"
+      back_i18n:
+        en: "The Communicator and Runner provide local protection for the Platoon O Gp site."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Pl 2IC absorbs battle administration and concurrent preparations so Pl Comd stays focused on tactical planning and the enemy."
+asset_refs: []
+is_active: true

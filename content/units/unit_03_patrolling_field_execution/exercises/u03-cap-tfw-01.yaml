@@ -1,0 +1,39 @@
+exercise_id: "u03-cap-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit03.capstone_small_patrol_and_countin_check"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "unit-03-capstone"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this ORV occupation statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "A 4-man reconnaissance patrol should always split into a 2-man security halt and a 2-man recce party to clear the ORV, and during platoon ORV entry the 12 o'clock sentry counts patrolmen in."
+  rationale_options:
+    - id: "rat_force_and_6_oclock"
+      label_i18n:
+        en: "Small patrols (4-man/section) use Occupation by Force to avoid splitting up, and in platoon ORV occupation the soldier at 6 o'clock (not 12 o'clock) directs and counts every patrolman in."
+    - id: "rat_split_always"
+      label_i18n:
+        en: "Every patrol regardless of size must split at the security halt, and 12 o'clock always counts troops in."
+    - id: "rat_no_count"
+      label_i18n:
+        en: "Headcounts are skipped during ORV entry to speed up occupation."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_force_and_6_oclock"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Never split a 4-man patrol unnecessarily (use Occupation by Force), and always have the soldier at 6 o'clock direct and count all patrolmen into the ORV while 12 o'clock anchors the objective-facing Support Element."
+asset_refs: []
+is_active: true

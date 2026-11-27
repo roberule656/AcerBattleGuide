@@ -1,0 +1,19 @@
+lesson_id: "u03-cap-02"
+node_id: "node-unit03-capstone"
+order_index: 2
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Unit 3 Capstone (Part 2): Integrated ORV Field Execution"
+doctrine_card_i18n:
+  en: "Integrated field-execution check combining ORV site selection on synthetic Sector Bravo with full B-GL-392-004/FP-001 and B-GL-392-008/FP-001 patrol discipline."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "u03-cap-ssd-01"
+  - "u03-cap-map-01"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Confirmed against B-GL-392-004/FP-001 & B-GL-392-008/FP-001; V-13 post-launch spot-check only."

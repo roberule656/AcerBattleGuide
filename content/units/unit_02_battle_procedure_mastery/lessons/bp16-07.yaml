@@ -1,0 +1,18 @@
+lesson_id: "bp16-07"
+node_id: "node-bp-16-steps"
+order_index: 7
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Mid-Procedure Disruption Triage"
+doctrine_card_i18n:
+  en: "When friction hits mid-procedure (e.g., higher shifts H-Hour or recce uncovers special kit/preliminary move needs), do not stall waiting for formal SMESC orders: immediately issue a Step 11 Supplementary Warning Order so subordinates adjust prep in parallel while you protect their 2/3 preparation window."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "bp16-07-ssd-01"
+  - "bp16-07-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-300-001/FP-001 & Workstream A 16-steps gotchas/application rules."

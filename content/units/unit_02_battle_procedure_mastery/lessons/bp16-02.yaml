@@ -1,0 +1,18 @@
+lesson_id: "bp16-02"
+node_id: "node-bp-16-steps"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Steps 5-8: Initial Wng O, Detailed Estimates & Recce Plan"
+doctrine_card_i18n:
+  en: "Per B-GL-300-001/FP-001 Fig 6-12, Steps 5-8 are: 5. Issue Initial Warning Order (enables subordinate concurrent prep), 6. Make a Detailed Time Estimate (full reverse-planning schedule), 7. Conduct Detailed Map Study and Prepare an Outline Plan using COPPED (Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance), and 8. Prepare a Reconnaissance (Recce) Plan."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "bp16-02-os-01"
+  - "bp16-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Aligned with canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."

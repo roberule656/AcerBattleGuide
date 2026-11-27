@@ -1,0 +1,51 @@
+exercise_id: "u02-cap-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit02.capstone_wngo_and_orders_flow"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "unit-02-capstone"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order this cross-echelon Battle Procedure handoff from Platoon Wng O through Section rehearsals."
+payload:
+  items:
+    - id: "u2_1_wngo"
+      label_i18n:
+        en: "Pl Comd issues Platoon Warning Order (including NMB/NTM and O Gp RV)"
+    - id: "u2_2_2ic"
+      label_i18n:
+        en: "Sect Comd passes Wng O & delegates concurrent prep to Sect 2IC before departing for Pl O Gp"
+    - id: "u2_3_pl_ogp"
+      label_i18n:
+        en: "Pl Comd issues formal Platoon SMESC Orders within the 1/3 cap"
+    - id: "u2_4_sect_est"
+      label_i18n:
+        en: "Sect Comd runs Combat Estimate (Mission Analysis -> COPPED -> Plan) & issues oral SMESC to all section members"
+    - id: "u2_5_rehearse"
+      label_i18n:
+        en: "Battle Drill 1 inspection & rehearsals (Action on Objective / Contingencies first)"
+grading_rubric:
+  correct_order:
+    - "u2_1_wngo"
+    - "u2_2_2ic"
+    - "u2_3_pl_ogp"
+    - "u2_4_sect_est"
+    - "u2_5_rehearse"
+  critical_step_ids:
+    - "u2_1_wngo"
+    - "u2_2_2ic"
+    - "u2_3_pl_ogp"
+explanation_i18n:
+  en: "Clean Battle Procedure synchronizes echelons: early Wng O unlocks Sect 2IC concurrent activity, 1/3-capped Pl O Gp feeds Sect Comd's Combat Estimate & oral SMESC, and Battle Drill 1 + prioritized rehearsals follow."
+asset_refs: []
+is_active: true

@@ -1,0 +1,18 @@
+lesson_id: "hs-02"
+node_id: "node-hand-signals"
+order_index: 2
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Movement & Formation Signals"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 Fig 4-13: SINGLE FILE swings one open hand front-to-back; EXTENDED LINE raises both arms horizontally; ARROWHEAD holds both arms at 45 degrees; SPEARHEAD adds indicating the gun group to move in at rear; DIAMOND bends arms above head. HURRY UP pumps a clenched fist up and down quickly; SLOW DOWN moves an open palm slowly up and down; DEPLOY moves a low flat hand side to side."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "hs-02-fc-01"
+  - "hs-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from B-GL-309-003/FT-001 Annex A & B-GL-392-004 Fig 4-13 plates still pending)."

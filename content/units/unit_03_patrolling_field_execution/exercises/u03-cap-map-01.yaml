@@ -1,0 +1,55 @@
+exercise_id: "u03-cap-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit03.capstone_map_orv_site_check"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "unit-03-capstone"
+  - "map-identify"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "b-gl-392-008"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_orv_sector_bravo."
+prompt_i18n:
+  en: "Tap the terrain feature on Sector Bravo that gives both cover/concealment and proper standoff for your platoon ORV before reconnoitring Obj CEDAR."
+payload:
+  map_asset_id: "map_orv_sector_bravo"
+  mission_directive_i18n:
+    en: "Confirm your final ORV site on Sector Bravo: avoid exposed skylines, avoid trail junctions, and avoid moving straight onto Obj CEDAR. Tap the sound ORV site."
+  candidate_regions:
+    - region_id: "reg_hill_exposed"
+      label_i18n:
+        en: "Bare Knoll 185 (Exposed Skyline)"
+      center: { x: 0.22, y: 0.44 }
+      radius: 0.12
+    - region_id: "reg_trail_jct"
+      label_i18n:
+        en: "Logging Trail Junction"
+      center: { x: 0.78, y: 0.46 }
+      radius: 0.12
+    - region_id: "reg_wooded_bowl"
+      label_i18n:
+        en: "Concealed Wooded Bowl (~300 m South of Obj)"
+      center: { x: 0.50, y: 0.52 }
+      radius: 0.13
+    - region_id: "reg_obj_cedar"
+      label_i18n:
+        en: "Obj CEDAR (Objective Area)"
+      center: { x: 0.50, y: 0.14 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_wooded_bowl"
+  model_callout_i18n:
+    en: "Concealed Wooded Bowl (~300 m south of Obj CEDAR) provides defensible cover away from tracks and skylines while allowing a 150 m security halt at Covered Draw to the south."
+explanation_i18n:
+  en: "A sound ORV sits short of the objective on concealed, defensible ground away from tracks and exposed hilltops, with a 100-200 m security halt standoff prior to occupation."
+asset_refs:
+  - "map_orv_sector_bravo"
+is_active: true

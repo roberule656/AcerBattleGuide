@@ -1,0 +1,39 @@
+exercise_id: "rp-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.disregard_already_receipted_rule"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-discipline"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this net-correction procedure and pick the correct ACP 125(G) rationale."
+payload:
+  statement_i18n:
+    en: "Two minutes after the receiving station has already answered 'ROGER - OUT', the sender discovers an error and cancels the message by transmitting 'DISREGARD THIS TRANSMISSION - OUT'."
+  rationale_options:
+    - id: "rat_cannot_cancel"
+      label_i18n:
+        en: "DISREGARD THIS TRANSMISSION - OUT can only cancel a transmission before it has been receipted; it cannot cancel an already-receipted message."
+    - id: "rat_cancel_anytime"
+      label_i18n:
+        en: "DISREGARD THIS TRANSMISSION - OUT cancels any prior message sent within the last 10 minutes."
+    - id: "rat_use_wrong"
+      label_i18n:
+        en: "The sender should say 'ROGER WILCO - DISREGARD - OVER AND OUT'."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_cannot_cancel"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Per ACP 125(G) Ch 3 Annex A, 'DISREGARD THIS TRANSMISSION - OUT' cancels only a transmission in progress before receipt; once receipted, a new message must be sent to supersede or amend it."
+asset_refs: []
+is_active: true

@@ -1,0 +1,52 @@
+exercise_id: "rp-02-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.clarity_verification_net_control_prowords"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-control"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
+prompt_i18n:
+  en: "Review these ACP 125(G) clarity, verification, and net-control prowords, then confirm recall."
+payload:
+  cards:
+    - card_id: "rp-fc-readback"
+      front_i18n:
+        en: "READ BACK / I READ BACK"
+      back_i18n:
+        en: "Repeat this entire transmission back to me exactly as received / The following is my response to your instruction to read back."
+    - card_id: "rp-fc-correction-wrong"
+      front_i18n:
+        en: "CORRECTION vs. WRONG"
+      back_i18n:
+        en: "CORRECTION: an error was made in my transmission; correct version follows. WRONG: your last transmission was incorrect; correct version is..."
+    - card_id: "rp-fc-disregard"
+      front_i18n:
+        en: "DISREGARD THIS TRANSMISSION - OUT"
+      back_i18n:
+        en: "Cancels a transmission sent in error BEFORE it has been receipted (cannot cancel an already-receipted message)."
+    - card_id: "rp-fc-out-to-you"
+      front_i18n:
+        en: "OUT TO YOU"
+      back_i18n:
+        en: "Finished with your station and immediately calling another station on the net."
+    - card_id: "rp-fc-emergency"
+      front_i18n:
+        en: "NO PLAY vs. BEADWINDOW [number]"
+      back_i18n:
+        en: "NO PLAY: real-world non-exercise emergency. BEADWINDOW [number]: alerts a station to an EEFI security breach."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "ACP 125(G) Ch 3 Annex A separates self-correction (CORRECTION) from correcting another station (WRONG), and limits DISREGARD THIS TRANSMISSION - OUT to unreceipted transmissions."
+asset_refs: []
+is_active: true

@@ -1,0 +1,53 @@
+exercise_id: "bt-04-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.terrain_and_security_verbs"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "battle-task-words-symbols"
+  - "mission-task-verbs"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
+prompt_i18n:
+  en: "Review these confirmed B-GL-331-003/FP-001 terrain, manoeuvre, and security Battle Task Words."
+payload:
+  cards:
+    - card_id: "mtv-terrain-quartet"
+      front_i18n:
+        en: "SEIZE vs. OCCUPY vs. SECURE vs. RETAIN"
+      back_i18n:
+        en: "SEIZE: clear and obtain control (implies force). OCCUPY: move onto WITHOUT opposition and control. SECURE: gain possession (with/without force) and prevent destruction/loss. RETAIN: occupy and hold free of enemy."
+    - card_id: "mtv-clear-breach"
+      front_i18n:
+        en: "CLEAR vs. BREACH vs. PENETRATE"
+      back_i18n:
+        en: "CLEAR: remove all enemy forces and organized resistance from an area/zone. BREACH: break through or secure a passage through an obstacle/minefield/defence. PENETRATE: break through enemy defence and disrupt defensive system."
+    - card_id: "mtv-bypass-canalize"
+      front_i18n:
+        en: "BYPASS vs. CANALIZE"
+      back_i18n:
+        en: "BYPASS: manoeuvre around an obstacle, position, or enemy to maintain momentum. CANALIZE: restrict enemy operations to a narrow zone by obstacles, fires, and/or positioning."
+    - card_id: "mtv-screen-guard-delay"
+      front_i18n:
+        en: "SCREEN vs. GUARD vs. DELAY"
+      back_i18n:
+        en: "SCREEN: observe, identify, report; fights ONLY in self-protection. GUARD: protect main force by fighting to gain time while observing/reporting. DELAY: trade space for time without becoming decisively engaged in principle."
+    - card_id: "mtv-catk-rip-withdraw"
+      front_i18n:
+        en: "COUNTER-ATTACK (CATK) vs. RELIEF IN PLACE (RIP) vs. WITHDRAW"
+      back_i18n:
+        en: "CATK: defending force attacks attacking enemy to regain ground/initiative. RIP: incoming unit replaces unit in an area assuming mission/zone. WITHDRAW: planned disengagement and movement away from enemy."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Always replace vague civilian verbs ('take', 'hold') with exact CAF Mission Task Verbs from B-GL-331-003/FP-001."
+asset_refs: []
+is_active: true

@@ -1,0 +1,18 @@
+lesson_id: "hs-03"
+node_id: "node-hand-signals"
+order_index: 3
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Role, Obstacle & Night Signals"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 Fig 4-13 & paras 72-81: O GROUP opens/closes hand in a talking motion; RECCE holds hand to eye like a monocle; RECCE GROUP is a clenched fist with upright forefinger; ASSAULT GROUP is a clenched fist; SUPPORT/GUN GROUP forms a 'V' with fingers; OBSTACLE crosses arm with weapon in an 'X'; MINES holds hand like an open flower, palm down. Night recognition flashes use ONE flashlight filter colour only."
+estimated_minutes: 3
+min_accuracy_pct: 85
+exercise_ids:
+  - "hs-03-fc-01"
+  - "hs-03-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from Annex A/B plates still pending)."

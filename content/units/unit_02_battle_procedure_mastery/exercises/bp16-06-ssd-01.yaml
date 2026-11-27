@@ -1,0 +1,43 @@
+exercise_id: "bp16-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.severe_time_compression_minimum_steps"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "time-compression"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Under severe time pressure, which 3 minimum streamlined steps remain non-negotiable per B-GL-309-003/FT-001 (3-2-2)?"
+payload:
+  vignette_i18n:
+    en: "The tactical situation shifts abruptly and higher HQ compresses H-Hour so severely that a full deliberate recce and multi-stage rehearsal are impossible."
+  time_limit_sec: 40
+  options:
+    - id: "opt_three_min"
+      label_i18n:
+        en: "Issue Wng O, Move to RV and Receive Orders, and Issue Orders."
+    - id: "opt_skip_wngo"
+      label_i18n:
+        en: "Skip Wng O, conduct a full terrain model brief, and skip formal orders."
+    - id: "opt_recce_only"
+      label_i18n:
+        en: "Conduct physical recce, issue Supplementary Wng O, and skip receiving higher orders."
+    - id: "opt_aar_only"
+      label_i18n:
+        en: "Execute immediately on SOP without orders and fix gaps in the AAR."
+grading_rubric:
+  correct_option_id: "opt_three_min"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-2), even under extreme time compression, Battle Procedure streamlines to three non-negotiable steps: Issue Wng O, Move to RV and Receive Orders, and Issue Orders."
+asset_refs: []
+is_active: true

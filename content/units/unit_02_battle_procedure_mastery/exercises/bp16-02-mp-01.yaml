@@ -1,0 +1,47 @@
+exercise_id: "bp16-02-mp-01"
+content_version: 2
+change_severity: "doctrine_update"
+concept_key: "bp16.copped_terrain_mnemonic"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "copped"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each COPPED element used in Step 7 (Detailed Map Study & Outline Plan) to its CAF tactical meaning."
+payload:
+  pairs:
+    - pair_id: "cop-c"
+      left_i18n:
+        en: "C"
+      right_i18n:
+        en: "Cover and Concealment"
+    - pair_id: "cop-o"
+      left_i18n:
+        en: "O"
+      right_i18n:
+        en: "Obstacles"
+    - pair_id: "cop-pp"
+      left_i18n:
+        en: "P / P"
+      right_i18n:
+        en: "Positions for fire / Positions for observation"
+    - pair_id: "cop-ed"
+      left_i18n:
+        en: "E / D"
+      right_i18n:
+        en: "Enemy / Distance"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "COPPED stands for Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, and Distance — used in Fig 6-12 Step 7 (Detailed Map Study & Outline Plan) to turn raw terrain into deductions and candidate COAs."
+asset_refs: []
+is_active: true

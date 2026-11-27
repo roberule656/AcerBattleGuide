@@ -1,0 +1,51 @@
+exercise_id: "sbp-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.getm_immediate_battle_orders"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "section-battle-procedure"
+  - "getm"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review the CAF Section Immediate / Battle Orders mnemonic G.E.T.M. and its close-contact trigger."
+payload:
+  cards:
+    - card_id: "getm-g"
+      front_i18n:
+        en: "G in G.E.T.M."
+      back_i18n:
+        en: "Group — specify the section, group, or fire team being tasked."
+    - card_id: "getm-e"
+      front_i18n:
+        en: "E in G.E.T.M."
+      back_i18n:
+        en: "Enemy — brief indication of enemy location/disposition."
+    - card_id: "getm-t"
+      front_i18n:
+        en: "T in G.E.T.M."
+      back_i18n:
+        en: "Task — cover (fire support) or assault."
+    - card_id: "getm-m"
+      front_i18n:
+        en: "M in G.E.T.M."
+      back_i18n:
+        en: "Move Order — type of movement and time."
+    - card_id: "getm-charge"
+      front_i18n:
+        en: "Extreme Close Contact (Caught in the Open Within Charging Distance)"
+      back_i18n:
+        en: "Drop straight from SMESC / G.E.T.M. to an immediate directive such as 'ENEMY LEFT - CHARGE!'."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "When sudden contact makes full SMESC impossible, drop immediately to G.E.T.M. (Group, Enemy, Task, Move Order) — or an instant charge order if caught in the open within charging distance."
+asset_refs: []
+is_active: true

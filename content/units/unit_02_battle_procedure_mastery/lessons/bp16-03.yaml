@@ -1,0 +1,18 @@
+lesson_id: "bp16-03"
+node_id: "node-bp-16-steps"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Steps 9-12: Conduct Recce, Complete Plan, Supp Wng O & SMESC"
+doctrine_card_i18n:
+  en: "Per B-GL-300-001/FP-001 Fig 6-12, Steps 9-12 complete the PLAN phase: 9. Conduct Reconnaissance (Recce) (following your Step 8 Recce Plan without compromising security), 10. Complete Estimate and Plan; Deliver Back Brief, 11. Issue Supplementary Warning Order (updated timings, prelim moves, groupings, kit), 12. Prepare and Issue Orders using CAF SMESC (Situation, Mission, Execution, Service and Support, Command and Signals)."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "bp16-03-os-01"
+  - "bp16-03-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."

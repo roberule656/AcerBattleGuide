@@ -1,0 +1,18 @@
+lesson_id: "pbp-03"
+node_id: "node-platoon-bp"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Platoon Warning Order & Supplementary Wng O"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (3-2-13), four mandatory Warning Order items: 1. General outline of situation & probable task/intent, 2. Location & time of O Gp RV, 3. Degree of warning ('NO MOVE BEFORE ...' or 'BE AT ... NOTICE TO MOVE FROM ...'), 4. Acknowledgement (plus helpful admin/kit/preliminary move info). Omitting NMB/NTM keeps troops tense and unable to eat, rest, or clean weapons."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "pbp-03-os-01"
+  - "pbp-03-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 (3-2-13)."

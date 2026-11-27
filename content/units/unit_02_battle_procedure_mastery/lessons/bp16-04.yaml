@@ -1,0 +1,18 @@
+lesson_id: "bp16-04"
+node_id: "node-bp-16-steps"
+order_index: 4
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Steps 13-16: Coordinate, Deploy, Execute & AAR"
+doctrine_card_i18n:
+  en: "Per B-GL-300-001/FP-001 Fig 6-12: PREPARE covers Step 13 (Coordinate Activities and Requirements of Subordinates — concurrent tasks, meals, rest, ammo, kit, rehearsals, timings) and Step 14 (Supervise Deployment — final inspection/brief). EXECUTE covers Step 15 (Execute Mission) and Step 16 (After Action Review — intent/plan, what actually happened, sustains & improves involving all troops)."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "bp16-04-os-01"
+  - "bp16-04-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly against B-GL-300-001/FP-001 Fig 6-12 & 2021 Line of Sight."

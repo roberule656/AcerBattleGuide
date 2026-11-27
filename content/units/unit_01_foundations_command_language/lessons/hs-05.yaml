@@ -1,0 +1,18 @@
+lesson_id: "hs-05"
+node_id: "node-hand-signals"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Low-Visibility & Noise Discipline Decisions"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 paras 72, 76, 81: never use bird or animal calls; use only ONE flashlight filter colour for night light recognition signals; and run 'Send Up the Count' (last man taps ahead and whispers 'one', next 'two', up to Patrol Comd) after danger areas, obstacles, contact, and halts."
+estimated_minutes: 4
+min_accuracy_pct: 80
+exercise_ids:
+  - "hs-05-tfw-01"
+  - "hs-05-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-392-004/FP-001 paras 72, 76, 81."

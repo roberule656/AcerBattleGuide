@@ -1,0 +1,18 @@
+lesson_id: "bt-04"
+node_id: "node-battle-task-symbols"
+order_index: 4
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Terrain & Security Battle Task Words (Part 2)"
+doctrine_card_i18n:
+  en: "Per B-GL-331-003/FP-001 (pp. 35-39): Master the terrain quartet — SEIZE (clear + control with force), OCCUPY (move onto WITHOUT opposition), SECURE (gain possession + prevent destruction/loss), RETAIN (occupy and hold free of enemy) — plus CLEAR, BREACH, BYPASS, CANALIZE, PENETRATE, DELAY, SCREEN (self-protection only), GUARD (fight to gain time), CATK, RIP, and WITHDRAW."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "bt-04-fc-01"
+  - "bt-04-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."

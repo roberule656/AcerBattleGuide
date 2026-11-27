@@ -1,0 +1,39 @@
+exercise_id: "sbp-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.battle_drill_1_test_fire_rule"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "battle-drill-1"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "During Battle Drill 1 (Preparation for Battle), under what authority may a Section Commander conduct test firing, and what is the B-GL-309-003 Fig 5-2-1 minimum standard?"
+payload:
+  options:
+    - id: "opt_plcomd_auth"
+      label_i18n:
+        en: "ONLY when authorized by the Platoon Commander (C7: min 3 rds rep / 2x3 auto; C9: min 2x3 rd bursts)."
+    - id: "opt_sect_discretion"
+      label_i18n:
+        en: "At the Section Commander's discretion before every patrol (5 rds per weapon)."
+    - id: "opt_2ic_auth"
+      label_i18n:
+        en: "Whenever the Section 2IC finishes weapons inspection, without consulting Pl HQ."
+    - id: "opt_never"
+      label_i18n:
+        en: "Test firing is never part of Battle Drill 1."
+grading_rubric:
+  correct_option_id: "opt_plcomd_auth"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 Fig 5-2-1, test firing is conducted ONLY when explicitly authorized by the Platoon Commander (to preserve tactical security), using C7 min 3 rds rep / 2x3 auto and C9 min 2x3 rd bursts."
+asset_refs: []
+is_active: true

@@ -1,3 +1,8 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
 map_asset_id: "map_starter_sector_alpha"
 pack_id: "pack_unit_01"
 render_mode: "interactive_vector"

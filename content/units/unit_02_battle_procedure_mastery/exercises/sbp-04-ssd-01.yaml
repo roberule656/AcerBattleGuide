@@ -1,0 +1,42 @@
+exercise_id: "sbp-04-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.delegate_concurrent_activity_to_2ic"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "concurrent-activity"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "You just received Platoon Wng O with Platoon O Gp in 20 minutes and NMB 0530. What is your immediate action before departing for Platoon O Gp?"
+payload:
+  vignette_i18n:
+    en: "Pl Comd issues a Platoon Wng O indicating a dawn patrol. Pl O Gp RV is 200 m away in 20 minutes, with NMB 0530. Your section has just finished defensive routine and still needs cam, ammo checks, meals, and rest."
+  time_limit_sec: 40
+  options:
+    - id: "opt_pass_wngo_task_2ic"
+      label_i18n:
+        en: "Pass Wng O to the section immediately and task Section 2IC to run concurrent prep (weapons/kit check, ammo/stores top-up, cam, meals, rest) while you attend Pl O Gp."
+    - id: "opt_stand_down_wait"
+      label_i18n:
+        en: "Have the section wait quietly in their trenches until you return from Pl O Gp so no effort is wasted."
+    - id: "opt_bring_2ic"
+      label_i18n:
+        en: "Bring Section 2IC with you to Pl O Gp and leave the riflemen unsupervised."
+    - id: "opt_test_fire_now"
+      label_i18n:
+        en: "Order an immediate section test fire to verify weapons before heading to Pl O Gp."
+grading_rubric:
+  correct_option_id: "opt_pass_wngo_task_2ic"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 Ch 3 Sec 2, immediately pass Wng O and delegate concurrent prep to the Section 2IC before departing for Pl O Gp — never leave the section idle, and never test fire without Pl Comd authorization."
+asset_refs: []
+is_active: true

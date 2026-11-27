@@ -1,0 +1,54 @@
+exercise_id: "orv-04-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.map_identify_security_halt_standoff"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "occupying-an-orv"
+  - "map-identify"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_orv_sector_bravo."
+prompt_i18n:
+  en: "Tap the feature on Sector Bravo where the platoon must establish its Security Halt prior to reconnoitring the Wooded Bowl ORV."
+payload:
+  map_asset_id: "map_orv_sector_bravo"
+  mission_directive_i18n:
+    en: "Your tentative ORV is the Concealed Wooded Bowl. Per B-GL-392-004/FP-001, halt the patrol 100-200 m short of the tentative ORV before sending the recce party forward. Tap the matching feature."
+  candidate_regions:
+    - region_id: "reg_sec_halt"
+      label_i18n:
+        en: "Covered Draw (150 m Short of Wooded Bowl)"
+      center: { x: 0.50, y: 0.78 }
+      radius: 0.13
+    - region_id: "reg_wooded_bowl"
+      label_i18n:
+        en: "Concealed Wooded Bowl (Tentative ORV)"
+      center: { x: 0.50, y: 0.52 }
+      radius: 0.12
+    - region_id: "reg_trail_jct"
+      label_i18n:
+        en: "Logging Trail Junction"
+      center: { x: 0.78, y: 0.46 }
+      radius: 0.12
+    - region_id: "reg_obj_cedar"
+      label_i18n:
+        en: "Obj CEDAR"
+      center: { x: 0.50, y: 0.14 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_sec_halt"
+  model_callout_i18n:
+    en: "Covered Draw (150 m short of the Wooded Bowl) satisfies the mandatory 100-200 m security halt standoff prior to ORV recce."
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001, always halt the patrol 100-200 m short of the tentative ORV, confirm the security halt, issue a 5-Point Contingency Plan to the 2IC, and then recce the ORV."
+asset_refs:
+  - "map_orv_sector_bravo"
+is_active: true

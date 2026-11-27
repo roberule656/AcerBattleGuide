@@ -1,0 +1,19 @@
+lesson_id: "pbp-01"
+node_id: "node-platoon-bp"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Platoon Battle Procedure Groups & HQ Roles"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (5-3-1 & 3-2-5): The Platoon is the smallest tactical entity. Three Standard Battle Procedure Groups: 1. R Gp (Pl Comd, Signaller, attached support weapons reps — tactical recce advice); 2. O Gp (Pl Comd, Pl 2IC if available, Sect Comds, Pl Weapons Det Comd if necessary, attached support weapons det comds, Communicator & Runner for protection); 3. Recce Party (Pl 2IC + at least one section guide under Coy 2IC to clear/prep new location & guide Main Body in)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "pbp-01-mp-01"
+  - "pbp-01-fc-01"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2; V-13 is a post-launch spot-check on unit SOPs for Pl Weapons Det Comd R Gp vs O Gp attendance."

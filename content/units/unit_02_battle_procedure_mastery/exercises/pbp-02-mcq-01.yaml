@@ -1,0 +1,39 @@
+exercise_id: "pbp-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.calculate_latest_ogp_end"
+srs_profile: "numeric_fact"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "time-appreciation"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Company Orders finish at 1800 hrs and H-Hour (crossing LD) is 0600 hrs (12 hours remaining). Applying the 1/3-2/3 rule strictly, what is the LATEST time Platoon Orders should finish?"
+payload:
+  options:
+    - id: "opt_2200"
+      label_i18n:
+        en: "2200 hrs (max 4 hours = 1/3 for Pl Comd; 8 hours = 2/3 for subordinate preparation)"
+    - id: "opt_0000"
+      label_i18n:
+        en: "0000 hrs (6 hours for Pl Comd; 6 hours for sections)"
+    - id: "opt_0200"
+      label_i18n:
+        en: "0200 hrs (8 hours for Pl Comd; 4 hours for sections)"
+    - id: "opt_2000"
+      label_i18n:
+        en: "2000 hrs (max 1/6 for Pl Comd)"
+grading_rubric:
+  correct_option_id: "opt_2200"
+  is_safety_critical: false
+explanation_i18n:
+  en: "1/3 of 12 hours is 4 hours (1800 + 4 hrs = 2200 hrs latest finish for Platoon Orders), leaving 8 hours (2/3) for Section Commanders' orders, rehearsals, inspections, forced rest, and movement to FUP/LD."
+asset_refs: []
+is_active: true

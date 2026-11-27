@@ -1,0 +1,41 @@
+exercise_id: "orv-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "orv.section_occupation_by_force_steps"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 1
+skill_tags:
+  - "occupying-an-orv"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the 3 steps of Section / Detachment-Size Patrol Occupation by Force (B-GL-392-004/FP-001)."
+payload:
+  items:
+    - id: "obf_1_halt"
+      label_i18n:
+        en: "1. Halt the patrol 100-200 m short of the tentative ORV"
+    - id: "obf_2_confirm"
+      label_i18n:
+        en: "2. Confirm location and inform the patrol this is the security halt prior to the ORV"
+    - id: "obf_3_occupy"
+      label_i18n:
+        en: "3. Move entire patrol directly into the tentative ORV, signal 'long halt/ORV', adopt all-round fire positions, and conduct a 10-minute listening halt"
+grading_rubric:
+  correct_order:
+    - "obf_1_halt"
+    - "obf_2_confirm"
+    - "obf_3_occupy"
+  critical_step_ids:
+    - "obf_1_halt"
+    - "obf_3_occupy"
+explanation_i18n:
+  en: "Even when occupying by force to avoid splitting a small patrol, you STILL halt 100-200 m short, confirm the security halt, then move the whole patrol in to adopt all-round fire positions and run the 10-minute listening halt."
+asset_refs: []
+is_active: true

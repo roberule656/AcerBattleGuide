@@ -1,0 +1,43 @@
+exercise_id: "u02-cap-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit02.capstone_time_compression_triage"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "unit-02-capstone"
+  - "time-compression"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Choose the doctrinally sound Platoon Commander action when only 3 hours remain until H-Hour."
+payload:
+  vignette_i18n:
+    en: "Coy O Gp ends at 0300 hrs; H-Hour is 0600 hrs (3 hours total). Your platoon is in a nearby assembly area and Pl 2IC is supervising ammo redistribution."
+  time_limit_sec: 45
+  options:
+    - id: "opt_1hr_cap_2ic_prep"
+      label_i18n:
+        en: "Push a Wng O immediately, cap your planning/recce/Platoon O Gp at 1 hour (finish <= 0400 hrs), let Pl 2IC continue critical prep and brief Pl 2IC separately, leaving 2 hours (2/3) for sections."
+    - id: "opt_2hr_plan"
+      label_i18n:
+        en: "Take 2 hours until 0500 hrs to build an elaborate model and pull Pl 2IC off ammo redistribution to attend O Gp."
+    - id: "opt_skip_orders"
+      label_i18n:
+        en: "Skip Platoon Orders and have Section Commanders read your handwritten Coy O Gp notes."
+    - id: "opt_verbatim"
+      label_i18n:
+        en: "Read Company Orders verbatim at 0430 hrs without writing a Platoon Mission or Execution."
+grading_rubric:
+  correct_option_id: "opt_1hr_cap_2ic_prep"
+  is_safety_critical: false
+explanation_i18n:
+  en: "1/3 of 3 hours = 1 hour max for Pl Comd (finish <= 0400 hrs), protecting 2 hours (2/3) for sections; early Wng O + keeping Pl 2IC on critical prep (briefed separately per B-GL-309-003, 3-2-6 para 8) maximizes combat readiness."
+asset_refs: []
+is_active: true

@@ -1,0 +1,48 @@
+exercise_id: "bp16-01-os-01"
+content_version: 2
+change_severity: "doctrine_update"
+concept_key: "bp16.steps_1_to_4_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 1
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
+prompt_i18n:
+  en: "Order Steps 1 to 4 of CAF Battle Procedure per B-GL-300-001/FP-001 Fig 6-12."
+payload:
+  items:
+    - id: "bp_01"
+      label_i18n:
+        en: "1. Receive Warning Order (Wng O)"
+    - id: "bp_02"
+      label_i18n:
+        en: "2. Conduct Quick Map Study and Time Estimate"
+    - id: "bp_03"
+      label_i18n:
+        en: "3. Receive Orders"
+    - id: "bp_04"
+      label_i18n:
+        en: "4. Conduct Mission Analysis"
+grading_rubric:
+  correct_order:
+    - "bp_01"
+    - "bp_02"
+    - "bp_03"
+    - "bp_04"
+  critical_step_ids:
+    - "bp_01"
+    - "bp_03"
+    - "bp_04"
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001 Fig 6-12, Steps 1-4 are: 1. Receive Warning Order, 2. Conduct Quick Map Study and Time Estimate (combined into Step 2), 3. Receive Orders, and 4. Conduct Mission Analysis."
+asset_refs: []
+is_active: true

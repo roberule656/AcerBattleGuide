@@ -1,0 +1,39 @@
+exercise_id: "u03-cap-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit03.capstone_orv_formations_and_5pt_close"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "unit-03-capstone"
+  - "five-point-contingency"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Which option lists all four acceptable platoon ORV formations (B-GL-392-004, p. 117) AND the exact closing phrase of the CAF 5-Point Contingency Plan (para 82)?"
+payload:
+  options:
+    - id: "opt_four_and_confirm"
+      label_i18n:
+        en: "Circle, Box, Triangle, Long Halt (Cigar) — closing with 'Confirm what I've just said.'"
+    - id: "opt_line_and_over"
+      label_i18n:
+        en: "Extended Line, Arrowhead, Spearhead, Diamond — closing with 'OVER AND OUT.'"
+    - id: "opt_circle_only"
+      label_i18n:
+        en: "Circle only — closing with 'ROGER WILCO.'"
+    - id: "opt_box_and_gotwa"
+      label_i18n:
+        en: "Box and Diamond only — closing with 'Any questions?'"
+grading_rubric:
+  correct_option_id: "opt_four_and_confirm"
+  is_safety_critical: false
+explanation_i18n:
+  en: "B-GL-392-004/FP-001 p. 117 lists Circle, Box, Triangle, and Long Halt (Cigar) as the four acceptable platoon ORV formations, and para 82 closes the CAF 5-Point Contingency Plan with 'Confirm what I've just said.'"
+asset_refs: []
+is_active: true

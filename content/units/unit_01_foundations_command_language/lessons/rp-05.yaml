@@ -1,0 +1,18 @@
+lesson_id: "rp-05"
+node_id: "node-radio-prowords"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Fix the Broken Transmission"
+doctrine_card_i18n:
+  en: "Spot and correct classic ACP 125(G) net-discipline errors: contradictory 'OVER AND OUT', prohibited 'ROGER WILCO', safety-critical 'REPEAT' instead of 'SAY AGAIN', holding PTT > 20 s, using WAIT instead of WAIT OUT for long pauses, and trying to cancel an already-receipted message with DISREGARD THIS TRANSMISSION."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "rp-05-tfw-01"
+  - "rp-05-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from ACP 125(G) Ch 2-6 & Ch 3 Annex A."

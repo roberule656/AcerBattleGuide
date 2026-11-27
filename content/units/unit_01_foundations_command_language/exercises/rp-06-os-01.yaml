@@ -1,0 +1,47 @@
+exercise_id: "rp-06-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.readback_verification_exchange"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-control"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
+prompt_i18n:
+  en: "Order this 4-turn ACP 125(G) critical-order exchange using READ BACK verification."
+payload:
+  items:
+    - id: "turn_1_send_rb"
+      label_i18n:
+        en: "Originator establishes contact, sends critical grid/order, and instructs 'READ BACK — OVER'"
+    - id: "turn_2_i_read_back"
+      label_i18n:
+        en: "Receiver transmits 'I READ BACK' followed by verbatim repetition — 'OVER'"
+    - id: "turn_3_correct"
+      label_i18n:
+        en: "Originator verifies verbatim accuracy and sends 'CORRECT — OVER' (or 'WRONG' + correction if an error occurred)"
+    - id: "turn_4_wilco_out"
+      label_i18n:
+        en: "Receiver confirms compliance and closes cleanly with 'WILCO — OUT'"
+grading_rubric:
+  correct_order:
+    - "turn_1_send_rb"
+    - "turn_2_i_read_back"
+    - "turn_3_correct"
+    - "turn_4_wilco_out"
+  critical_step_ids:
+    - "turn_1_send_rb"
+    - "turn_2_i_read_back"
+    - "turn_3_correct"
+explanation_i18n:
+  en: "Per ACP 125(G) Ch 3 Annex A: originator requests READ BACK; receiver responds with I READ BACK verbatim; originator confirms CORRECT (or issues WRONG + correct version); receiver closes with WILCO - OUT."
+asset_refs: []
+is_active: true

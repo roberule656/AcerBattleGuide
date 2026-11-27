@@ -1,0 +1,41 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
+map_asset_id: "map_orv_sector_bravo"
+pack_id: "pack_unit_03"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-bravo-orv-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.0
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:50,000 (Synthetic ORV Training Plate)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_obj_cedar"
+      label: "Obj CEDAR (12 o'clock / North)"
+      kind: "objective"
+      center: { x: 0.50, y: 0.14 }
+    - id: "feat_hill_exposed"
+      label: "Bare Knoll 185 (Exposed Skyline)"
+      kind: "ridge"
+      center: { x: 0.22, y: 0.44 }
+    - id: "feat_trail_jct"
+      label: "Logging Trail Junction"
+      kind: "road"
+      center: { x: 0.78, y: 0.46 }
+    - id: "feat_wooded_bowl"
+      label: "Concealed Wooded Bowl (~300 m South of Obj)"
+      kind: "woodline"
+      center: { x: 0.50, y: 0.52 }
+    - id: "feat_sec_halt"
+      label: "Covered Draw (150 m Short of Wooded Bowl)"
+      kind: "woodline"
+      center: { x: 0.50, y: 0.78 }

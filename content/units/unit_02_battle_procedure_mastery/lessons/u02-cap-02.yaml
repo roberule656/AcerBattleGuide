@@ -1,0 +1,18 @@
+lesson_id: "u02-cap-02"
+node_id: "node-unit02-capstone"
+order_index: 2
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Unit 2 Capstone (Part 2): Battle Procedure Triage Check"
+doctrine_card_i18n:
+  en: "Apply Unit 2 leadership judgment under time compression and friction across Platoon and Section Battle Procedure."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "u02-cap-ssd-01"
+  - "u02-cap-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron)."

@@ -1,0 +1,18 @@
+lesson_id: "sbp-05"
+node_id: "node-section-bp"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Section BP Friction & G.E.T.M. Transition Drill"
+doctrine_card_i18n:
+  en: "Under severe time compression or sudden contact: protect the #1 rehearsal priority (Action on Objective / Contingencies), maintain Assault Group / Fire Team integrity during any reorganization, and transition smoothly from SMESC to G.E.T.M. (Group, Enemy, Task, Move Order) when immediate battle orders are required."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "sbp-05-ssd-01"
+  - "sbp-05-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2."

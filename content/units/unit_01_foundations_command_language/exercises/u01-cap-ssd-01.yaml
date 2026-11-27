@@ -1,0 +1,44 @@
+exercise_id: "u01-cap-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit01.capstone_integrated_decision"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "unit-01-capstone"
+  - "command-language"
+doctrine_ref_ids:
+  - "acp-125-g"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 and V-03 cleared by MorganCameron)."
+prompt_i18n:
+  en: "Select the combined silent and radio action that respects CAF patrol and ACP 125(G) discipline."
+payload:
+  vignette_i18n:
+    en: "Your point element spots an enemy sentry at 90 m in daylight and freezes the patrol silently. Moments later, higher HQ calls on the platoon net with a critical change of RV grid that you partially miss through static."
+  time_limit_sec: 45
+  options:
+    - id: "opt_say_again_chain"
+      label_i18n:
+        en: "Keep patrol silent via HALT/ENEMY/DISTANCE/DIRECTION (thumbs-up relay) and request the missed grid with 'SAY AGAIN ALL AFTER ... — OVER' (never 'REPEAT')."
+    - id: "opt_repeat_grid"
+      label_i18n:
+        en: "Transmit 'REPEAT LAST GRID — OVER AND OUT' while calling out the sentry verbally."
+    - id: "opt_roger_wilco"
+      label_i18n:
+        en: "Reply 'ROGER WILCO — OUT' to keep off the net even though you missed the grid."
+    - id: "opt_wait_hold"
+      label_i18n:
+        en: "Transmit 'WAIT' and hold the net for 30 seconds while you walk up to the point man."
+grading_rubric:
+  correct_option_id: "opt_say_again_chain"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Chain HALT/FREEZE -> ENEMY -> DISTANCE -> DIRECTION silently with thumbs-up relay, and request voice re-reads with SAY AGAIN (never REPEAT, never ROGER WILCO, never WAIT for > 5 seconds)."
+asset_refs: []
+is_active: true

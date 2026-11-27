@@ -1,0 +1,43 @@
+exercise_id: "pbp-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.backward_timeline_allocation"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "platoon-battle-procedure"
+  - "time-appreciation"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Select the backward-planning timeline that respects the 1/3-2/3 rule and protects rehearsals and rest."
+payload:
+  vignette_i18n:
+    en: "Coy O Gp ends at 1200 hrs. H-Hour is 2100 hrs (9 hours remaining), including a 1-hour movement to the FUP starting at 1930 hrs. How should you cap your Pl Comd planning, recce, and Platoon O Gp?"
+  time_limit_sec: 45
+  options:
+    - id: "opt_finish_1500"
+      label_i18n:
+        en: "Finish Platoon O Gp no later than 1500 hrs (<= 3 hrs = 1/3), leaving 6 hrs (2/3) for sections' orders, talk/walk/full-speed rehearsals, inspections, forced rest, final brief, and movement."
+    - id: "opt_finish_1800"
+      label_i18n:
+        en: "Use 6 hours (until 1800 hrs) to perfect your estimate and model, leaving sections 1.5 hours before stepping off at 1930 hrs."
+    - id: "opt_skip_rehearsal"
+      label_i18n:
+        en: "Skip rehearsals and final briefing entirely so Pl Comd can finish orders at 1900 hrs."
+    - id: "opt_forward_plan"
+      label_i18n:
+        en: "Plan forward from 1200 hrs without locking H-Hour or movement departure times."
+grading_rubric:
+  correct_option_id: "opt_finish_1500"
+  is_safety_critical: false
+explanation_i18n:
+  en: "With 9 hours available (1200 to 2100), 1/3 is 3 hours (Pl O Gp complete <= 1500 hrs), protecting 6 hours (2/3) for sections' orders, progressive rehearsals (talk-through -> walk-through -> full-speed), forced rest, final briefing, and movement."
+asset_refs: []
+is_active: true

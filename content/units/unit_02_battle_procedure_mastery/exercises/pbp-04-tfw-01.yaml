@@ -1,0 +1,39 @@
+exercise_id: "pbp-04-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.pl_2ic_ogp_attendance_rule"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "ogp-conduct"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Platoon O Gp attendance rule and select the doctrinal rationale (B-GL-309-003, 3-2-6 para 8)."
+payload:
+  statement_i18n:
+    en: "Pl Comd must halt all platoon administrative preparations so the Pl 2IC can attend Platoon O Gp in person, even if critical prep would stall."
+  rationale_options:
+    - id: "rat_brief_separately"
+      label_i18n:
+        en: "Pl 2IC attends O Gp if available, but should NOT be pulled away from critical preparation; Pl Comd briefs Pl 2IC separately at the earliest opportunity."
+    - id: "rat_mandatory_halt"
+      label_i18n:
+        en: "Platoon O Gp is doctrinally invalid unless Pl 2IC is physically present."
+    - id: "rat_no_brief_needed"
+      label_i18n:
+        en: "Pl 2IC does not need to know the Platoon tactical plan at all."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_brief_separately"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Per B-GL-309-003/FT-001 (3-2-6 para 8), Pl 2IC attends O Gp if available, otherwise continues critical concurrent preparation and is briefed at the earliest opportunity."
+asset_refs: []
+is_active: true

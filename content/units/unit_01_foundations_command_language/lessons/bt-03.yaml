@@ -1,19 +1,19 @@
 lesson_id: "bt-03"
 node_id: "node-battle-task-symbols"
-order_index: 2
+order_index: 3
 mode: "memorize"
 srs_profile: "visual_symbol"
 title_i18n:
-  en: "Battle Task Words: Terrain & Security Contrast"
+  en: "Effects-Based Battle Task Words (Part 1)"
 doctrine_card_i18n:
-  en: "Per B-GL-331-003/FP-001 (pp. 35-39) & B-GL-331-002/FP-001 Ch 6 Annex C: SEIZE clears and controls with force; OCCUPY moves onto ground without opposition; SECURE gains possession and prevents loss/destruction; RETAIN holds ground free of enemy. SCREEN fights only in self-protection; GUARD fights to gain time."
+  en: "Per B-GL-331-003/FP-001 (pp. 35-39) & B-GL-331-002/FP-001 Ch 6 Annex C: DESTROY renders a force combat-ineffective unless reconstituted; NEUTRALIZE is temporary/mission-scoped; FIX prevents movement from a location/period; BLOCK denies access (may require decisive engagement); DISRUPT breaks tempo; SEIZE clears and controls with force; OCCUPY moves onto ground without opposition."
 estimated_minutes: 4
 min_accuracy_pct: 90
 exercise_ids:
+  - "bt-03-fc-01"
   - "bt-03-mcq-01"
   - "bt-03-tfw-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-04"
-  notes: "Core definitions confirmed from B-GL-331-003/FP-001; V-04 tracks APP-6(C)/(D) delta additions."
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 & B-GL-331-002/FP-001 (V-04 cleared by MorganCameron)."

@@ -1,0 +1,50 @@
+exercise_id: "sbp-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "section_bp.combat_estimate_and_oral_orders"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "section-battle-procedure"
+  - "combat-estimate"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the Section Combat Estimate through oral SMESC orders delivery (B-GL-309-003, 3-2-21)."
+payload:
+  items:
+    - id: "est_ma"
+      label_i18n:
+        en: "1. Mission Analysis"
+    - id: "est_ground"
+      label_i18n:
+        en: "2. Ground Appreciation (Left, Right, Centre using COPPED)"
+    - id: "est_plan"
+      label_i18n:
+        en: "3. Simple, bold, aggressive Plan"
+    - id: "est_christen"
+      label_i18n:
+        en: "4. Christen the ground (left-to-right, front-to-rear) in a secure area"
+    - id: "est_smesc"
+      label_i18n:
+        en: "5. Deliver oral Section Orders (SMESC) to the entire Section O Gp"
+grading_rubric:
+  correct_order:
+    - "est_ma"
+    - "est_ground"
+    - "est_plan"
+    - "est_christen"
+    - "est_smesc"
+  critical_step_ids:
+    - "est_ma"
+    - "est_christen"
+    - "est_smesc"
+explanation_i18n:
+  en: "Section Combat Estimate runs Mission Analysis -> Ground (Left, Right, Centre via COPPED) -> Simple, bold, aggressive Plan, followed by christening the ground left-to-right, front-to-rear before delivering oral SMESC orders."
+asset_refs: []
+is_active: true

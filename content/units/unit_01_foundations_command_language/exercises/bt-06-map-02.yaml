@@ -1,0 +1,55 @@
+exercise_id: "bt-06-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "battle_task_words.map_identify_secure_bridge"
+srs_profile: "tactical_scenario"
+exercise_type: "map_identify"
+difficulty: 3
+skill_tags:
+  - "battle-task-words-symbols"
+  - "map-identify"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
+prompt_i18n:
+  en: "Tap the feature on Sector Alpha that matches a SECURE tasking to preserve a vital crossing intact."
+payload:
+  map_asset_id: "map_starter_sector_alpha"
+  mission_directive_i18n:
+    en: "Company Orders direct your platoon to SECURE the key crossing so friendly follow-on forces can pass without enemy demolition or loss of the structure. Tap the matching feature on Sector Alpha."
+  candidate_regions:
+    - region_id: "reg_spur_north"
+      label_i18n:
+        en: "Spur 214 (Unoccupied)"
+      center: { x: 0.28, y: 0.26 }
+      radius: 0.12
+    - region_id: "reg_bridge_east"
+      label_i18n:
+        en: "Pine Creek Bridge"
+      center: { x: 0.74, y: 0.34 }
+      radius: 0.12
+    - region_id: "reg_obj_maple"
+      label_i18n:
+        en: "Obj MAPLE (Enemy Squad)"
+      center: { x: 0.56, y: 0.68 }
+      radius: 0.14
+    - region_id: "reg_woodline_west"
+      label_i18n:
+        en: "West Woodline"
+      center: { x: 0.22, y: 0.70 }
+      radius: 0.12
+grading_rubric:
+  valid_region_ids:
+    - "reg_bridge_east"
+  model_callout_i18n:
+    en: "Pine Creek Bridge is the structure you must gain possession of and protect from destruction or loss — the exact CAF definition of SECURE."
+explanation_i18n:
+  en: "Per B-GL-331-003/FP-001, SECURE means gaining possession of a position or terrain feature (with or without force) and making dispositions to prevent its destruction or loss by enemy action — classic for bridges and crossings."
+asset_refs:
+  - "map_starter_sector_alpha"
+is_active: true

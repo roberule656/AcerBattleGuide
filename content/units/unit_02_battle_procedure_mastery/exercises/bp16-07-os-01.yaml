@@ -1,0 +1,50 @@
+exercise_id: "bp16-07-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "bp16.mid_recce_change_workflow"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "16-steps-battle-procedure"
+  - "supplementary-wngo"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Mid-recce you discover wire obstacles requiring wire cutters and higher HQ brings H-Hour forward by 1 hour. Order your recovery workflow from Step 10 through Step 14."
+payload:
+  items:
+    - id: "rec_plan"
+      label_i18n:
+        en: "Complete revised Estimate & Plan (adjusting timings) and Back Brief if required (Step 10)"
+    - id: "rec_supp_wngo"
+      label_i18n:
+        en: "Issue Supplementary Warning Order with updated timings and special breaching kit immediately (Step 11)"
+    - id: "rec_smesc"
+      label_i18n:
+        en: "Prepare and issue formal SMESC Orders (Step 12)"
+    - id: "rec_coord"
+      label_i18n:
+        en: "Coordinate subordinate concurrent tasks, admin, and rehearsals (Step 13)"
+    - id: "rec_deploy"
+      label_i18n:
+        en: "Supervise Deployment with final inspection and brief (Step 14)"
+grading_rubric:
+  correct_order:
+    - "rec_plan"
+    - "rec_supp_wngo"
+    - "rec_smesc"
+    - "rec_coord"
+    - "rec_deploy"
+  critical_step_ids:
+    - "rec_supp_wngo"
+    - "rec_smesc"
+explanation_i18n:
+  en: "Step 11 (Supplementary Warning Order) exists specifically to pass updated timings, preliminary moves, groupings, or special kit discovered during recce/planning BEFORE formal Step 12 SMESC orders."
+asset_refs: []
+is_active: true

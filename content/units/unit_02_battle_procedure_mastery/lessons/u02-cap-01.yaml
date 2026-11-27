@@ -1,0 +1,18 @@
+lesson_id: "u02-cap-01"
+node_id: "node-unit02-capstone"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Unit 2 Capstone (Part 1): Battle Procedure Recall Check"
+doctrine_card_i18n:
+  en: "Interleaved recall check across Unit 2: 16 Steps (PLAN/PREPARE/EXECUTE + ASSESS), SMESC, COPPED, 1/3-2/3 rule, G.E.T.M., Section vs Platoon O Gp, and R Gp vs Recce Party."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "u02-cap-mp-01"
+  - "u02-cap-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron)."

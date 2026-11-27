@@ -1,0 +1,39 @@
+exercise_id: "rp-05-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.clean_acp125g_rewrite"
+srs_profile: "tactical_scenario"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-discipline"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "A soldier replies to an order with: 'ROGER WILCO, understood, moving now, OVER AND OUT.' Which rewrite follows ACP 125(G)?"
+payload:
+  options:
+    - id: "opt_wilco_out"
+      label_i18n:
+        en: "'WILCO — OUT.'"
+    - id: "opt_roger_wilco_out"
+      label_i18n:
+        en: "'ROGER WILCO — OUT.'"
+    - id: "opt_wilco_over"
+      label_i18n:
+        en: "'WILCO — OVER AND OUT.'"
+    - id: "opt_ack_over"
+      label_i18n:
+        en: "'ACKNOWLEDGE — OUT.'"
+grading_rubric:
+  correct_option_id: "opt_wilco_out"
+  is_safety_critical: false
+explanation_i18n:
+  en: "WILCO already means 'received, understood, and will comply' — ACP 125(G) explicitly prohibits pairing ROGER with WILCO, and OUT (never contradictory OVER AND OUT) closes when no reply is expected."
+asset_refs: []
+is_active: true

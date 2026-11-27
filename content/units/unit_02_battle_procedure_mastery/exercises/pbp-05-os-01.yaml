@@ -1,0 +1,49 @@
+exercise_id: "pbp-05-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "platoon_bp.rehearsal_progression_and_deploy"
+srs_profile: "tactical_scenario"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "platoon-battle-procedure"
+  - "rehearsals"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the Platoon post-orders preparation and execution sequence through AAR (B-GL-309-003 Ch 3 Sec 2)."
+payload:
+  items:
+    - id: "post_1_talk"
+      label_i18n:
+        en: "Platoon rehearsal — talk-through"
+    - id: "post_2_walk"
+      label_i18n:
+        en: "Platoon rehearsal — walk-through"
+    - id: "post_3_full"
+      label_i18n:
+        en: "Platoon rehearsal — full-speed (followed by forced rest if time permits)"
+    - id: "post_4_final"
+      label_i18n:
+        en: "Pl 2IC assembles platoon; Pl Comd delivers final briefing to entire platoon & supervises deployment"
+    - id: "post_5_exec_aar"
+      label_i18n:
+        en: "Execute mission and lead After Action Review (AAR)"
+grading_rubric:
+  correct_order:
+    - "post_1_talk"
+    - "post_2_walk"
+    - "post_3_full"
+    - "post_4_final"
+    - "post_5_exec_aar"
+  critical_step_ids:
+    - "post_1_talk"
+    - "post_4_final"
+explanation_i18n:
+  en: "Platoon rehearsals progress logically from talk-through -> walk-through -> full-speed, followed by forced rest if time permits, Pl 2IC assembling the platoon for Pl Comd's all-ranks final briefing, deployment, execution, and AAR."
+asset_refs: []
+is_active: true

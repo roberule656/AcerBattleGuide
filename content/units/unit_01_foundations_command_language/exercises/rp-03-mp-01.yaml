@@ -1,0 +1,46 @@
+exercise_id: "rp-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.nato_numerals_and_phonetics"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "radio-procedure-prowords"
+  - "phonetics-numerals"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each digit or letter to its exact ACP 125(G) Table 3-1 / 3-2 pronunciation."
+payload:
+  pairs:
+    - pair_id: "num-3"
+      left_i18n:
+        en: "Numeral 3"
+      right_i18n:
+        en: "TREE"
+    - pair_id: "num-4"
+      left_i18n:
+        en: "Numeral 4"
+      right_i18n:
+        en: "FOW-ER"
+    - pair_id: "num-5"
+      left_i18n:
+        en: "Numeral 5"
+      right_i18n:
+        en: "FIFE"
+    - pair_id: "num-9"
+      left_i18n:
+        en: "Numeral 9"
+      right_i18n:
+        en: "NINE-ER"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "ACP 125(G) Table 3-2 standardizes 1 WUN, 2 TOO, 3 TREE, 4 FOW-ER, 5 FIFE, 6 SIX, 7 SEV-EN, 8 AIT, 9 NINE-ER, 0 ZE-RO. Speak grid references and callsigns digit-by-digit without saying 'FIGURES' or 'I SPELL'."
+asset_refs: []
+is_active: true

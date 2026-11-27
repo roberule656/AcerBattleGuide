@@ -1,0 +1,18 @@
+lesson_id: "u01-cap-02"
+node_id: "node-unit01-capstone"
+order_index: 2
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Unit 1 Capstone (Part 2): Integrated Command Language Drill"
+doctrine_card_i18n:
+  en: "Apply Unit 1 command language under realistic tactical friction: silent patrol signalling, clean ACP 125(G) voice discipline, and terrain-matched CAF Mission Task Verbs on Sector Alpha."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "u01-cap-ssd-01"
+  - "u01-cap-map-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02, V-03, V-04 cleared by MorganCameron)."

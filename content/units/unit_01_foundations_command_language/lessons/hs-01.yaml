@@ -14,6 +14,5 @@ exercise_ids:
   - "hs-01-mp-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-02"
-  notes: "Text descriptions verified from B-GL-392-004/FP-001 Fig 4-13; SVG illustrations gated on V-02."
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from Annex A/B plates still pending)."
