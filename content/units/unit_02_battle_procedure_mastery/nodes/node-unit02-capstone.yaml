@@ -1,0 +1,25 @@
+node_id: "node-unit02-capstone"
+topic_id: "unit-02-capstone"
+unit_id: "unit_02_battle_procedure_mastery"
+order_index: 4
+dag_tier: 3
+node_type: "boss_check"
+title_i18n:
+  en: "Unit 2 Capstone: Battle Procedure Check"
+description_i18n:
+  en: "Unit 2 mastery gate across 16 Steps, Section BP, and Platoon BP (stub awaiting Unit 2 lessons)."
+prerequisite_node_ids:
+  - "node-section-bp"
+  - "node-platoon-bp"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+xp_reward: 40
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-01"
+    - "V-05"
+  notes: "Stub node awaiting Unit 2 lesson authoring."

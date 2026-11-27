@@ -1,0 +1,28 @@
+node_id: "node-unit01-capstone"
+topic_id: "unit-01-capstone"
+unit_id: "unit_01_foundations_command_language"
+order_index: 4
+dag_tier: 1
+node_type: "boss_check"
+title_i18n:
+  en: "Unit 1 Capstone: Command Language Check"
+description_i18n:
+  en: "No-hint interleaved check across Hand Signals, ACP 125(G) Prowords, and CAF Battle Task Words (stub pending full Unit 1 lesson pool)."
+prerequisite_node_ids:
+  - "node-hand-signals"
+  - "node-radio-prowords"
+  - "node-battle-task-symbols"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "acp-125-g"
+  - "b-gl-331-003"
+xp_reward: 40
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "likely"
+  gate_ids:
+    - "V-02"
+    - "V-03"
+    - "V-04"
+  notes: "Capstone exercises pending completion of Unit 1 SME gates V-02, V-03, V-04."

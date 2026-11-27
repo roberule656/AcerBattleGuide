@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "AcerBattleGuide",
+    "slug": "acer-battle-guide",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ca.acerbattleguide.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "ca.acerbattleguide.app",
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "classificationScope": "unclassified_public_study_aid_only",
+      "unofficialNotice": "Unofficial CAF study aid only. Official CAF publications and instructors always supersede this app."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+node_id: "node-platoon-bp"
+topic_id: "platoon-battle-procedure"
+unit_id: "unit_02_battle_procedure_mastery"
+order_index: 3
+dag_tier: 3
+node_type: "core"
+title_i18n:
+  en: "Platoon Battle Procedure"
+description_i18n:
+  en: "R Gp, O Gp, and Recce Party roles, Warning Order mandatory items, and 1/3-2/3 backward timeline drills."
+prerequisite_node_ids:
+  - "node-bp-16-steps"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Confirmed with zero ship-blocking flags; V-13 post-launch spot-check on Pl Weapons Det Comd attendance."

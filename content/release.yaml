@@ -1,0 +1,10 @@
+release_id: "2026.11.0-mvp-seed"
+doctrine_baseline: "CAF Unclassified Study Seed (Workstream A/B/F v1.0.0 — pending SME gates V-01..V-05)"
+published_at: "2026-11-27T17:00:00Z"
+min_app_version: "0.1.0"
+classification_attestation: "unclassified_public"
+changelog_md: |
+  Initial MVP scaffold seed pack:
+  - Unit 1 (Foundations & Command Language): starter lessons for Hand Signals, Radio Voice Procedure & Prowords, and Battle Task Words & Tactical Symbols (including synthetic starter map_identify drill).
+  - Units 2 & 3 (Battle Procedure Mastery, Patrolling & Field Execution): canonical MVP v1.0 DAG node stubs ready for SME-verified lesson authoring.
+  - All open verification gates (V-01 through V-05, V-13) are explicitly flagged in content metadata.

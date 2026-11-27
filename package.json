@@ -1,0 +1,22 @@
+{
+  "name": "acer-battle-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AcerBattleGuide — Unofficial offline-first CAF dismounted infantry section & platoon tactics study app",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "validate:content": "npm run validate --workspace=@acer/content-pipeline",
+    "build:content": "npm run build --workspace=@acer/content-pipeline",
+    "test:content": "npm run test --workspace=@acer/content-pipeline",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "app:start": "npm run start --workspace=@acer/mobile"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

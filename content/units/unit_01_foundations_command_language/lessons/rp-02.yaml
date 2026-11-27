@@ -1,0 +1,19 @@
+lesson_id: "rp-02"
+node_id: "node-radio-prowords"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Clarity, Verification & Net Control Prowords"
+doctrine_card_i18n:
+  en: "Per ACP 125(G) Ch 3 Annex A: WAIT holds the net for <= 5 seconds; WAIT OUT releases the net for pauses > 5 seconds. Use SAY AGAIN (never REPEAT) for re-transmission, and keep individual transmissions <= 20 seconds."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "rp-02-tfw-01"
+  - "rp-02-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-03"
+  notes: "Core ACP 125(G) prowords confirmed; V-03 checks local CAF radio-check phrasing before expanding rp-02."

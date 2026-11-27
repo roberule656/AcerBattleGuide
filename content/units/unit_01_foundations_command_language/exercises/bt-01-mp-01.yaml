@@ -1,0 +1,46 @@
+exercise_id: "bt-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "symbols.five_colour_scheme"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 1
+skill_tags:
+  - "battle-task-words-symbols"
+  - "symbology-colours"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each official CAF/NATO B-GL-331-003/FP-001 colour to what it represents on a tactical map."
+payload:
+  pairs:
+    - pair_id: "c-blue"
+      left_i18n:
+        en: "BLUE"
+      right_i18n:
+        en: "Friendly forces and FLOT"
+    - pair_id: "c-red"
+      left_i18n:
+        en: "RED"
+      right_i18n:
+        en: "Hostile / Enemy forces and enemy FEBA"
+    - pair_id: "c-green"
+      left_i18n:
+        en: "GREEN"
+      right_i18n:
+        en: "Neutral forces AND all obstacles (wire, mines, craters)"
+    - pair_id: "c-yellow"
+      left_i18n:
+        en: "YELLOW"
+      right_i18n:
+        en: "Unknown affiliation AND all CBRN contaminated areas"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Remember the classic trap: ALL obstacles (minefields, wire, roadblocks) are drawn in GREEN, never red or black. Control measures, boundaries, text, and tactical task graphics are drawn in BLACK."
+asset_refs: []
+is_active: true

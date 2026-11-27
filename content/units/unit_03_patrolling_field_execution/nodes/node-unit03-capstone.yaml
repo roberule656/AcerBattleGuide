@@ -1,0 +1,22 @@
+node_id: "node-unit03-capstone"
+topic_id: "unit-03-capstone"
+unit_id: "unit_03_patrolling_field_execution"
+order_index: 2
+dag_tier: 4
+node_type: "boss_check"
+title_i18n:
+  en: "Unit 3 Capstone: ORV & Patrolling Check"
+description_i18n:
+  en: "Unit 3 mastery gate (stub awaiting Unit 3 lessons)."
+prerequisite_node_ids:
+  - "node-occupying-orv"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+xp_reward: 40
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-13"
+  notes: "Stub node awaiting Unit 3 lesson authoring."

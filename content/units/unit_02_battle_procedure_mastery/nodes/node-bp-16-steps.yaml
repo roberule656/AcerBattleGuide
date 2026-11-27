@@ -1,0 +1,24 @@
+node_id: "node-bp-16-steps"
+topic_id: "16-steps-battle-procedure"
+unit_id: "unit_02_battle_procedure_mastery"
+order_index: 1
+dag_tier: 2
+node_type: "core"
+title_i18n:
+  en: "16 Steps of Battle Procedure"
+description_i18n:
+  en: "Plan (1-12), Prepare (13-14), Execute (15-16), SMESC orders format, and 1/3-2/3 time allocation. Stub awaiting V-01 phrasing confirmation."
+prerequisite_node_ids:
+  - "node-radio-prowords"
+  - "node-battle-task-symbols"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-01"
+  notes: "V-01 ship-blocking check: confirm CTC/PLQ phrasing between B-GL-300-001/FP-001 Fig 6-12 and 2021 Line of Sight list."

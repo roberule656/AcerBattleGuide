@@ -1,0 +1,24 @@
+node_id: "node-section-bp"
+topic_id: "section-battle-procedure"
+unit_id: "unit_02_battle_procedure_mastery"
+order_index: 2
+dag_tier: 3
+node_type: "core"
+title_i18n:
+  en: "Section Battle Procedure"
+description_i18n:
+  en: "Section Comd vs 2IC concurrent duties, G.E.T.M. battle orders, Battle Drill 1, and rehearsal priorities. Stub awaiting V-05 check."
+prerequisite_node_ids:
+  - "node-bp-16-steps"
+  - "node-hand-signals"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-05"
+  notes: "V-05 ship-blocking check: confirm current Light vs Mechanized rifle section establishment and numbering-off table."

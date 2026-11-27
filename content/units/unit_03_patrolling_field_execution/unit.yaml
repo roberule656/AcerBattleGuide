@@ -1,0 +1,12 @@
+unit_id: "unit_03_patrolling_field_execution"
+order_index: 3
+title_i18n:
+  en: "Unit 3: Patrolling & Field Execution"
+description_i18n:
+  en: "Occupying an Objective Rendezvous (ORV): 100-200 m security halt, 5-Point Contingency Plan, box search, clock-face occupation, and 10-min listening halt."
+release_phase: "phase_1_mvp_v1"
+bundled_in_binary: false
+prerequisite_unit_ids:
+  - "unit_02_battle_procedure_mastery"
+pack_id: "pack_unit_03"
+capstone_node_id: "node-unit03-capstone"

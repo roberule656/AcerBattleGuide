@@ -1,0 +1,50 @@
+exercise_id: "hs-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hand_signals.control_alert_core"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "hand-signals"
+  - "control-alert"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-02"
+  notes: "Gesture text from B-GL-392-004/FP-001 Fig 4-13; SVG silhouettes pending V-02."
+prompt_i18n:
+  en: "Review these core patrol control & alert hand signals, then confirm recall."
+payload:
+  cards:
+    - card_id: "hs-fc-ack"
+      front_i18n:
+        en: "ACKNOWLEDGE"
+      back_i18n:
+        en: "Thumbs up (mandatory reply to every hand signal, then relay rearward)."
+      cue_i18n:
+        en: "B-GL-392-004/FP-001 para 73"
+    - card_id: "hs-fc-halt"
+      front_i18n:
+        en: "HALT / FREEZE"
+      back_i18n:
+        en: "Hand held up, fingers together, open palm."
+    - card_id: "hs-fc-enemy"
+      front_i18n:
+        en: "ENEMY"
+      back_i18n:
+        en: "Thumb down."
+    - card_id: "hs-fc-rv-orv"
+      front_i18n:
+        en: "RV vs. ORV"
+      back_i18n:
+        en: "RV: hand circled waist-high, then point to RV. ORV: same circling signal shoulder-high without the point."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Every dismounted hand signal is acknowledged with a thumbs-up and relayed down the patrol. Distinguish RV (waist + point) from ORV (shoulder, no point)."
+asset_refs: []
+is_active: true

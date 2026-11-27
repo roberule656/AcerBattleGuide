@@ -1,0 +1,21 @@
+node_id: "node-radio-prowords"
+topic_id: "radio-procedure-prowords"
+unit_id: "unit_01_foundations_command_language"
+order_index: 2
+dag_tier: 1
+node_type: "core"
+title_i18n:
+  en: "Radio Voice Procedure & Prowords"
+description_i18n:
+  en: "ACP 125(G) prowords, R.S.V.P. speech rules, 20-second transmission discipline, and safety-critical distinctions."
+prerequisite_node_ids: []
+doctrine_ref_ids:
+  - "acp-125-g"
+xp_reward: 20
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-03"
+  notes: "Core ACP 125(G) prowords confirmed; V-03 tracks CAF-local callsign numbering, radio-check shorthand, and Contact/SITREP/LOCSTAT templates."

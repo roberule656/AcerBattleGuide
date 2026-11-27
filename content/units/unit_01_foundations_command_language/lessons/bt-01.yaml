@@ -1,0 +1,17 @@
+lesson_id: "bt-01"
+node_id: "node-battle-task-symbols"
+order_index: 1
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Unit Frames, Affiliation & 5-Colour Scheme"
+doctrine_card_i18n:
+  en: "Per B-GL-331-003/FP-001: BLUE = Friendly/FLOT, RED = Hostile/Enemy, YELLOW = Unknown & CBRN, GREEN = Neutral & ALL Obstacles, BLACK = text, control measures, and tactical task graphics (enemy task graphics annotated 'ENY'). Colour draws the affiliation frame; internal icons and text are black."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "bt-01-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 5-colour scheme."

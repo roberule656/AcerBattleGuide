@@ -1,0 +1,41 @@
+exercise_id: "rp-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.wait_vs_wait_out"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "net-control"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids:
+    - "V-03"
+  notes: "WAIT / WAIT OUT confirmed in ACP 125(G) Ch 3 Annex A; lesson rp-02 also tracks V-03 for local radio-check phrasing."
+prompt_i18n:
+  en: "You need 20 seconds to check your map before answering a call on the platoon net. Which proword should you transmit?"
+payload:
+  options:
+    - id: "opt_wait_out"
+      label_i18n:
+        en: "WAIT OUT (pause exceeds 5 seconds; releases the net for other stations)"
+    - id: "opt_wait"
+      label_i18n:
+        en: "WAIT (holds the net exclusively until you return)"
+    - id: "opt_standby"
+      label_i18n:
+        en: "OVER AND OUT"
+    - id: "opt_silence"
+      label_i18n:
+        en: "SILENCE SILENCE SILENCE"
+grading_rubric:
+  correct_option_id: "opt_wait_out"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per ACP 125(G) Ch 3 Annex A, WAIT is strictly for pauses of <= 5 seconds. For any pause longer than 5 seconds, send WAIT OUT so other stations are not locked off the net."
+asset_refs: []
+is_active: true

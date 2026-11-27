@@ -1,0 +1,46 @@
+exercise_id: "rp-01-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "radio.acknowledgement_prowords"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "radio-procedure-prowords"
+  - "acp-125-g"
+doctrine_ref_ids:
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each ACP 125(G) proword to its exact doctrinal meaning."
+payload:
+  pairs:
+    - pair_id: "p-wilco"
+      left_i18n:
+        en: "WILCO"
+      right_i18n:
+        en: "Received, understood, and will comply"
+    - pair_id: "p-readback"
+      left_i18n:
+        en: "READ BACK"
+      right_i18n:
+        en: "Repeat entire transmission verbatim"
+    - pair_id: "p-correction"
+      left_i18n:
+        en: "CORRECTION"
+      right_i18n:
+        en: "An error was made in my transmission"
+    - pair_id: "p-noplay"
+      left_i18n:
+        en: "NO PLAY"
+      right_i18n:
+        en: "Real-world non-exercise emergency"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Exact proword meaning prevents ambiguity on degraded tactical nets (ACP 125(G) Ch 3 Annex A)."
+asset_refs: []
+is_active: true
