@@ -1,0 +1,59 @@
+exercise_id: "mt-05-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.map_place_opposite_registration_mark"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "map-traces"
+  - "map-place-symbol"
+  - "registration"
+doctrine_ref_ids:
+  - "b-gl-331-002"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: two opposite-corner grid registration marks rule stands unless DIN PAM later contradicts)."
+prompt_i18n:
+  en: "Your first Grid Registration Mark is already plotted at the Northwest corner (top-left). Place the second Grid Registration Mark at the optimal location on Sector Charlie."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "A single witness cross lets an acetate overlay pivot slightly and misplace objectives by hundreds of metres. Given Mark #1 at the Northwest corner (x=0.14, y=0.14), place Mark #2 at the opposite corner grid intersection to lock alignment."
+  symbol_id: "trace_grid_witness_cross"
+  symbol_label_i18n:
+    en: "Grid Registration Mark #2 (+)"
+  colour_code: "black"
+  requires_orientation_deg: false
+  candidate_anchors:
+    - anchor_id: "anc_se_opposite"
+      label_i18n:
+        en: "Southeast Corner Grid Intersection (Opposite Corner)"
+      center: { x: 0.84, y: 0.84 }
+    - anchor_id: "anc_nw_adjacent"
+      label_i18n:
+        en: "Adjacent Grid Beside Mark #1 (Too Close — Pivot Drift)"
+      center: { x: 0.24, y: 0.20 }
+    - anchor_id: "anc_center_feature"
+      label_i18n:
+        en: "Centre of Birch Valley Road (Not a Corner Intersection)"
+      center: { x: 0.52, y: 0.54 }
+    - anchor_id: "anc_west_mid"
+      label_i18n:
+        en: "Mid-West Margin Only (Same Edge as Mark #1)"
+      center: { x: 0.16, y: 0.52 }
+grading_rubric:
+  target_center: { x: 0.84, y: 0.84 }
+  tolerance_radius: 0.12
+  valid_anchor_ids:
+    - "anc_se_opposite"
+  model_callout_i18n:
+    en: "Placing the second Grid Registration Mark at the opposite (Southeast) corner maximizes baseline leverage across the overlay, eliminating rotational drift when subordinates align the trace on their own map sheets."
+explanation_i18n:
+  en: "Always draw at least TWO Grid Registration (Witness) Marks at grid-line intersections near OPPOSITE corners and label each with its exact 4-digit Easting and Northing."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

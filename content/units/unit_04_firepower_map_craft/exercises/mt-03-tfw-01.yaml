@@ -1,0 +1,39 @@
+exercise_id: "mt-03-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.green_obstacles_and_pl_no_halt"
+srs_profile: "visual_symbol"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "map-traces"
+  - "colour-coding"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this claim about obstacle colours and Phase Lines on CAF map traces, then pick the correct rationale."
+payload:
+  statement_i18n:
+    en: "Enemy minefields and wire obstacles should be drawn in RED to distinguish them from friendly obstacles, and sections must automatically halt at every Phase Line (PL)."
+  rationale_options:
+    - id: "rat_green_obs_pl_report"
+      label_i18n:
+        en: "ALL obstacles (friendly or enemy) are drawn in GREEN under B-GL-331-003/FP-001, and a Phase Line is a reporting control line where units do NOT halt unless ordered."
+    - id: "rat_red_enemy_obs"
+      label_i18n:
+        en: "Enemy obstacles are always drawn in RED, while friendly obstacles are drawn in BLUE."
+    - id: "rat_pl_always_halt"
+      label_i18n:
+        en: "Obstacles are GREEN, but every Phase Line requires an automatic 10-minute security halt."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_green_obs_pl_report"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Two classic trace gotchas: ALL obstacles (minefields, wire, roadblocks, craters) are drawn in GREEN, and a Phase/Report Line (PL) only directs units to report crossing — never halt unless explicitly ordered."
+asset_refs: []
+is_active: true

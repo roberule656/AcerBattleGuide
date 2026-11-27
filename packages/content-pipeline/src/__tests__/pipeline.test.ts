@@ -54,8 +54,37 @@ test('Content repository validates cleanly and builds a queryable SQLite content
   const errors = issues.filter((i) => i.severity === 'error');
   assert.equal(errors.length, 0, `Unexpected validation errors: ${JSON.stringify(errors)}`);
   assert.ok(bundle, 'Expected valid bundle');
-  assert.ok(bundle.units.length >= 3, 'Expected MVP Units 1-3');
-  assert.ok(bundle.exercises.length >= 10, 'Expected seeded Unit 1 exercises');
+  assert.ok(bundle.units.length >= 4, 'Expected Units 1-4');
+  assert.ok(bundle.exercises.length >= 150, 'Expected Units 1-4 exercises');
+
+  const exerciseTypes = new Set(bundle.exercises.map((e) => e.exercise_type));
+  assert.ok(exerciseTypes.has('map_place_symbol'), 'Expected Phase 2 map_place_symbol exercise');
+  assert.ok(exerciseTypes.has('map_trace_draw'), 'Expected Phase 2 map_trace_draw exercise');
+  assert.ok(exerciseTypes.has('map_draw_arc_zone'), 'Expected Phase 2 map_draw_arc_zone exercise');
+
+  const gateIds = new Set([
+    ...bundle.skill_nodes.flatMap((n) => n.verification.gate_ids),
+    ...bundle.lessons.flatMap((l) => l.verification.gate_ids),
+    ...bundle.exercises.flatMap((e) => e.verification.gate_ids),
+  ]);
+  assert.equal(
+    gateIds.size,
+    0,
+    `Expected all Units 1-4 verification gates cleared, found: ${[...gateIds].join(', ')}`,
+  );
+
+  const nonConfirmed = [
+    ...bundle.skill_nodes.filter((n) => n.verification.status !== 'confirmed').map((n) => n.node_id),
+    ...bundle.lessons.filter((l) => l.verification.status !== 'confirmed').map((l) => l.lesson_id),
+    ...bundle.exercises
+      .filter((e) => e.verification.status !== 'confirmed')
+      .map((e) => e.exercise_id),
+  ];
+  assert.equal(
+    nonConfirmed.length,
+    0,
+    `Expected all Units 1-4 items confirmed, found: ${nonConfirmed.join(', ')}`,
+  );
 
   const tmpOut = mkdtempSync(join(tmpdir(), 'acer-pack-'));
   try {

@@ -1,0 +1,18 @@
+lesson_id: "ws-02"
+node_id: "node-weapon-stats"
+order_index: 2
+mode: "memorize"
+srs_profile: "numeric_fact"
+title_i18n:
+  en: "C9A2 LMG Core Stats & Section Role"
+doctrine_card_i18n:
+  en: "C9A2 Light Machine Gun (canada.ca & B-GL-309-003/FT-001): 5.56x45 mm NATO, dual-feed (200-rd belt + emergency 30-rd magazine), open bolt, quick-change barrel (QCB), 11.35 kg loaded w/ sight & sling, 600 m effective range, 3,000 m max range, 50 rpm sustained / 100 rpm rapid (short bursts). In the 2x C9 Light rifle section, one C9A2 anchors each Assault Group (Group 1 & Group 2)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "ws-02-fc-01"
+  - "ws-02-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: published C9A2 specs stand unless DIN B-GL-385-002/PT-001 later contradicts)."

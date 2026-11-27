@@ -1,0 +1,42 @@
+exercise_id: "ws-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c9a2_rates_and_range"
+srs_profile: "numeric_fact"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "section-support"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-309-003"
+  - "b-gl-385-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca & B-GL-309-003/FT-001 (V-07 cleared by MorganCameron on 2026-11-27)."
+prompt_i18n:
+  en: "Which option states the official CAF C9A2 LMG effective range, feed capability, and tactical sustained/rapid rates of fire?"
+payload:
+  options:
+    - id: "opt_c9_correct"
+      label_i18n:
+        en: "600 m effective; 200-rd belt + emergency 30-rd magazine; 50 rpm sustained / 100 rpm rapid"
+    - id: "opt_c9_wrong_range"
+      label_i18n:
+        en: "900 m effective; 7.62 mm left-hand belt feed only; 100 rpm sustained / 200 rpm rapid"
+    - id: "opt_c9_wrong_rates"
+      label_i18n:
+        en: "550 m effective; 30-rd magazine only; 15 rpm sustained / 65 rpm max semi-auto"
+    - id: "opt_c9_wrong_bolt"
+      label_i18n:
+        en: "400 m effective; closed bolt 100-rd drum; 25 rpm sustained / 50 rpm rapid"
+grading_rubric:
+  correct_option_id: "opt_c9_correct"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per canada.ca and B-GL-309-003/FT-001, the 5.56 mm C9A2 LMG has a 600 m effective range, dual-feed (200-rd belt + emergency 30-rd mag), open bolt, and 50 rpm sustained / 100 rpm rapid short-burst rates."
+asset_refs: []
+is_active: true

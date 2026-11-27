@@ -1,0 +1,52 @@
+exercise_id: "ws-04-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.anti_armour_grenades_mortars_specs"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "anti-armour"
+  - "indirect-support"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-385-007"
+  - "b-gl-385-009"
+  - "b-gl-385-016"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published M72, Carl Gustaf, C13, and mortar reference facts stand unless DIN B-GL-385 PAMs later contradict)."
+prompt_i18n:
+  en: "Review CAF section/platoon anti-armour weapons, C13 frag grenade, and mortar reference facts."
+payload:
+  cards:
+    - card_id: "m72-specs"
+      front_i18n:
+        en: "M72A5-C1 (NM72E5) SRAAW(L)"
+      back_i18n:
+        en: "66 mm HEAT single-shot disposable (reject the canada.ca '105-mm' web typo), 3.45 kg, penetrates up to 350 mm armour, 220 m effective (canada.ca; 300 m in 2003 Shoot to Live), max 350 m."
+    - card_id: "carl-g-specs"
+      front_i18n:
+        en: "84 mm Carl Gustaf M2 / M3 SRAAW(M)"
+      back_i18n:
+        en: "84 mm recoilless breech-loaded, 2-person crew (~14.2 kg M2 / ~10 kg M3), fires HEAT, HE, Smoke & Illum. Consult B-GL-385-009/PT-001 for ranges by ammo type & exact backblast danger zone."
+    - card_id: "c13-specs"
+      front_i18n:
+        en: "C13 Fragmentation Hand Grenade"
+      back_i18n:
+        en: "High-explosive steel fragmentation hand grenade; ~15 m lethal radius (5 CDSG EOD), ~4-5 s fuse delay (consult B-GL-385-007/PT-001 for full casualty/safety distances)."
+    - card_id: "mortars-specs"
+      front_i18n:
+        en: "60 mm Mortar M19 Cdn & 81 mm Mortar (Ref)"
+      back_i18n:
+        en: "60 mm Mortar M19 Cdn (smooth-bore hand-held or M5 mount — consult B-GL-385-016/PT-001 for exact range/rate tables). Coy/Bn ref: 81 mm Mortar min 84 m, max 5,650 m, 5 rpm sustained / 15 rpm max (canada.ca)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Always verify safety-critical backblast clearances on recoilless weapons (84 mm Carl Gustaf and 66 mm M72), reject the erroneous '105-mm' web typo for M72, and consult official B-GL-385 PAM tables for live/course use."
+asset_refs: []
+is_active: true

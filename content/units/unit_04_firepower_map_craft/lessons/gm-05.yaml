@@ -1,0 +1,19 @@
+lesson_id: "gm-05"
+node_id: "node-gpmg-theory"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Siting the C6: Slope, Enfilade & Dead Ground"
+doctrine_card_i18n:
+  en: "Site defensive GPMGs low on uniform slopes to achieve enfilade grazing fire along fixed lines across trenches or Killing Zone exits — NEVER on the highest skyline hilltop overlooking a valley (which yields plunging fire, short beaten zones, and massive dead ground). Remember enfilade depends on target formation: frontal fire on a column IS enfilade, and flanking fire on an extended line IS enfilade."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "gm-05-map-01"
+  - "gm-05-map-02"
+  - "gm-05-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol enfilade siting on neutral Sector Charlie accepted)."

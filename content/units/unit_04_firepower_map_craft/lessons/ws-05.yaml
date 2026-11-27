@@ -1,0 +1,18 @@
+lesson_id: "ws-05"
+node_id: "node-weapon-stats"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Weapon-to-Target Selection Under Pressure"
+doctrine_card_i18n:
+  en: "Layer platoon firepower in depth across a Killing Zone: C6 GPMG (900 m) and 84 mm Carl Gustaf (medium anti-armour/HE) -> C9A2 LMG (600 m) -> C7A2 (550 m / 300 m defensive siting) -> M72A5-C1 (220 m) -> M203A1 & C13 close-in and dead ground. Pair high-angle weapons (M203A1, 60 mm mortar) to cover dead ground along flat-trajectory C6/C9 arcs, and always verify backblast clearance on Carl Gustaf and M72."
+estimated_minutes: 4
+min_accuracy_pct: 85
+exercise_ids:
+  - "ws-05-ssd-01"
+  - "ws-05-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published weapon-layering figures stand unless DIN PAMs later contradict)."

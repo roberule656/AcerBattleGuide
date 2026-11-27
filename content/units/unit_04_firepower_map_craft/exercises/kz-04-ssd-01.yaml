@@ -1,0 +1,42 @@
+exercise_id: "kz-04-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.relativity_rule_higher_vg"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "vital-ground"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Apply the B-GL-300-001/FP-001 Vital Ground Relativity Rule when Company Orders already designate Vital Ground inside your platoon sector."
+payload:
+  vignette_i18n:
+    en: "In Company Orders, the OC designates Granite Gorge Bridge (inside 2 Platoon's sector) as Company Vital Ground. During your detailed map study, you believe a crossroads 400 m south would be easier to defend and consider changing your platoon's Vital Ground to the crossroads instead."
+  time_limit_sec: 40
+  options:
+    - id: "opt_keep_higher_vg"
+      label_i18n:
+        en: "Keep Granite Gorge Bridge as your Vital Ground: once higher designates VG inside your sector, it remains constant and vital for you (treat the crossroads as Key Terrain if useful)."
+    - id: "opt_replace_vg"
+      label_i18n:
+        en: "Replace Granite Gorge Bridge with the southern crossroads because VG is always chosen independently at platoon level."
+    - id: "opt_two_vgs"
+      label_i18n:
+        en: "Designate both Granite Gorge Bridge and the crossroads as equal Vital Grounds and split the platoon evenly between them."
+    - id: "opt_drop_vg"
+      label_i18n:
+        en: "Drop Vital Ground completely and rely only on a Killing Zone."
+grading_rubric:
+  correct_option_id: "opt_keep_higher_vg"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001, Vital Ground is relative to command echelon, EXCEPT that when higher (Coy/Bn/Bde) designates VG inside a subordinate's AO, it remains constant and vital for that subordinate."
+asset_refs: []
+is_active: true

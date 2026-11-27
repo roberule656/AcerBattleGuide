@@ -14,6 +14,5 @@ exercise_ids:
   - "pbp-01-fc-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-13"
-  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2; V-13 is a post-launch spot-check on unit SOPs for Pl Weapons Det Comd R Gp vs O Gp attendance."
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2 (V-13 cleared by MorganCameron on 2026-11-27)."

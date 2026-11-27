@@ -1,0 +1,18 @@
+lesson_id: "ws-04"
+node_id: "node-weapon-stats"
+order_index: 4
+mode: "memorize"
+srs_profile: "numeric_fact"
+title_i18n:
+  en: "Anti-Armour, Grenades & Mortars (Carl Gustaf, M72, C13, 60mm)"
+doctrine_card_i18n:
+  en: "M72A5-C1 SRAAW(L): 66 mm HEAT single-shot disposable (reject the canada.ca 105-mm web typo), 3.45 kg, up to 350 mm armour, 220 m effective (canada.ca; 300 m in 2003 Shoot to Live). 84 mm Carl Gustaf M2/M3 SRAAW(M): 2-person recoilless crew (~14.2 kg M2 / ~10 kg M3), HEAT/HE/Smoke/Illum (consult B-GL-385-009/PT-001 for ranges by round & backblast danger zone). C13 Frag: ~15 m lethal radius (consult B-GL-385-007/PT-001 for exact fuse/casualty specs). 60 mm Mortar M19 Cdn: consult B-GL-385-016/PT-001 (ref: 81 mm min 84 m / max 5,650 m, 5-15 rpm)."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "ws-04-fc-01"
+  - "ws-04-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published figures stand unless DIN B-GL-385-009 / B-GL-385-007 / B-GL-385-016 later contradicts)."

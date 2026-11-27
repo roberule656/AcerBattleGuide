@@ -1,0 +1,68 @@
+exercise_id: "kz-04-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.map_draw_vital_ground_choke_point"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "map-draw-arc-zone"
+  - "vital-ground"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG graphic conventions on neutral Sector Delta stand unless DIN SOP later contradicts)."
+prompt_i18n:
+  en: "Designate Vital Ground (VG) on Sector Delta for a platoon tasked to BLOCK a mechanized/dismounted advance from the north."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "Your platoon's mission is to BLOCK an enemy advance south across Granite Gorge. Granite Gorge Bridge is the sole crossing carrying the main north-south approach; Bare Peak 310 is taller but sits far off-axis behind unfordable cliffs. Select the zone that represents your platoon's ONE Vital Ground (VG)."
+  zone_kind: "vital_ground"
+  colour_code: "black"
+  candidate_zones:
+    - zone_id: "vg_granite_bridge"
+      label_i18n:
+        en: "VG: Granite Gorge Bridge (Sole Main Approach Choke Point — loss makes defence untenable)"
+      polygon:
+        - { x: 0.42, y: 0.22 }
+        - { x: 0.58, y: 0.22 }
+        - { x: 0.58, y: 0.34 }
+        - { x: 0.42, y: 0.34 }
+    - zone_id: "vg_bare_peak_310"
+      label_i18n:
+        en: "Bare Peak 310 (Highest Elevation — but off-axis behind cliffs and does not block the gorge road)"
+      polygon:
+        - { x: 0.08, y: 0.12 }
+        - { x: 0.24, y: 0.12 }
+        - { x: 0.24, y: 0.28 }
+        - { x: 0.08, y: 0.28 }
+    - zone_id: "vg_north_ravine"
+      label_i18n:
+        en: "North Ravine (Shallow dead-ground drainage gully inside the approach)"
+      polygon:
+        - { x: 0.38, y: 0.40 }
+        - { x: 0.50, y: 0.40 }
+        - { x: 0.50, y: 0.48 }
+        - { x: 0.38, y: 0.48 }
+grading_rubric:
+  target_polygon:
+    - { x: 0.42, y: 0.22 }
+    - { x: 0.58, y: 0.22 }
+    - { x: 0.58, y: 0.34 }
+    - { x: 0.42, y: 0.34 }
+  min_iou: 0.6
+  valid_zone_ids:
+    - "vg_granite_bridge"
+  model_callout_i18n:
+    en: "Granite Gorge Bridge passes the decisive VG test: losing control of the sole main crossing renders the platoon's BLOCK mission untenable, whereas off-axis Bare Peak 310 is merely high ground."
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001 para 752.1b(3), Vital Ground is strictly mission-dependent — never automatically the highest hill. Granite Gorge Bridge is the single decisive feature that must be controlled by fire and observation."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

@@ -1,0 +1,18 @@
+lesson_id: "mt-02"
+node_id: "node-map-traces"
+order_index: 2
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Tactical Control Measures & Graphic Lines"
+doctrine_card_i18n:
+  en: "Linear control measures (B-GL-331-003/FP-001): FLOT in BLUE; FEBA in BLACK (RED for enemy); Phase/Report Line (PL) in BLACK with code word at both ends — units report crossing and do NOT halt unless ordered; Line of Departure (LD) is a PL marked 'LD'; Lateral Boundaries use solid lines for present and dashed lines for planned/on-order with echelon size indicators. A Defensive Position oval is drawn in affiliation colour with a gap on the side AWAY from the enemy holding the unit size indicator in BLACK."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "mt-02-fc-01"
+  - "mt-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published linear control-measure conventions stand unless DIN PAM later contradicts)."

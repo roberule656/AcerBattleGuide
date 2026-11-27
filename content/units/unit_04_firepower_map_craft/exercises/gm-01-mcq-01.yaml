@@ -1,0 +1,41 @@
+exercise_id: "gm-01-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.beaten_zone_range_slope_effect"
+srs_profile: "numeric_fact"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "ballistics"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published beaten-zone physics stand unless DIN B-GL-385-004/PT-001 later contradicts)."
+prompt_i18n:
+  en: "How does increasing range and firing down a uniform slope each affect a GPMG's Beaten Zone?"
+payload:
+  options:
+    - id: "opt_bz_correct"
+      label_i18n:
+        en: "Longer range makes the beaten zone SHORTER and WIDER; firing down a uniform slope matching trajectory ELONGATES it."
+    - id: "opt_bz_inverted"
+      label_i18n:
+        en: "Longer range makes the beaten zone LONGER and NARROWER; firing down a uniform slope SHORTENS it."
+    - id: "opt_bz_rising"
+      label_i18n:
+        en: "Firing into rising ground elongates the beaten zone to maximum grazing range."
+    - id: "opt_bz_constant"
+      label_i18n:
+        en: "The beaten zone keeps identical length and width regardless of range or terrain slope."
+grading_rubric:
+  correct_option_id: "opt_bz_correct"
+  is_safety_critical: false
+explanation_i18n:
+  en: "At short range the flat trajectory stretches a long, narrow beaten zone; at long range the steeper angle of descent makes it shorter and wider. Firing down a uniform slope matching the trajectory elongates the beaten zone, while rising ground or high-to-low valley fire shortens it."
+asset_refs: []
+is_active: true

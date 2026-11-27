@@ -1,0 +1,41 @@
+exercise_id: "gm-02-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.high_hilltop_plunging_fire_trap"
+srs_profile: "visual_symbol"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "siting"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: hilltop plunging-fire principle stands unless DIN B-GL-385-004/PT-001 later contradicts)."
+prompt_i18n:
+  en: "Evaluate this C6 siting claim and select the matching doctrinal reason."
+payload:
+  statement_i18n:
+    en: "Siting a C6 GPMG on the highest hilltop overlooking a deep valley always gives the longest grazing beaten zone and minimizes dead ground."
+  rationale_options:
+    - id: "rat_hilltop_plunging"
+      label_i18n:
+        en: "High-to-low fire into a valley produces plunging fire, a shortened beaten zone, large dead ground pockets, and skyline exposure."
+    - id: "rat_hilltop_best"
+      label_i18n:
+        en: "Higher elevation always flattens the trajectory relative to the valley floor and eliminates dead ground."
+    - id: "rat_hilltop_only_sf"
+      label_i18n:
+        en: "High hilltops yield grazing fire as long as the C6 is mounted on a tripod."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_hilltop_plunging"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Classic GPMG siting trap: placing a C6 on the highest hilltop overlooking a valley creates steep plunging fire, a shortened beaten zone, large dead-ground folds, and skyline silhouette exposure. Site low along uniform slopes for maximum grazing danger space."
+asset_refs: []
+is_active: true

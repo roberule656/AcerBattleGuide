@@ -1,0 +1,48 @@
+exercise_id: "mt-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.control_measure_matching"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "map-traces"
+  - "control-measures"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27)."
+prompt_i18n:
+  en: "Match each linear control measure or position graphic to its B-GL-331-003/FP-001 rule."
+payload:
+  pairs:
+    - pair_id: "cm-pl"
+      left_i18n:
+        en: "Phase / Report Line (PL)"
+      right_i18n:
+        en: "BLACK line labelled at both ends; report crossing and do NOT halt unless ordered"
+    - pair_id: "cm-ld"
+      left_i18n:
+        en: "Line of Departure (LD)"
+      right_i18n:
+        en: "Phase Line marked 'LD' synchronizing H-Hour assault start"
+    - pair_id: "cm-bnd-dash"
+      left_i18n:
+        en: "Dashed Lateral Boundary"
+      right_i18n:
+        en: "Planned or on-order boundary in BLACK with echelon size indicator"
+    - pair_id: "cm-oval"
+      left_i18n:
+        en: "Defensive Position Oval"
+      right_i18n:
+        en: "Affiliation-coloured oval with black unit-size gap on the side AWAY from the enemy"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Clean control measures prevent blue-on-blue and synchronization errors across platoon operations, fire plans, and intelligence overlays."
+asset_refs: []
+is_active: true

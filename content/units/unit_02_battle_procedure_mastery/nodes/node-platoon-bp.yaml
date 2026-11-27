@@ -18,6 +18,5 @@ max_mastery_level: 3
 is_deprecated: false
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-13"
-  notes: "Confirmed with zero ship-blocking flags; V-13 post-launch spot-check on Pl Weapons Det Comd attendance."
+  gate_ids: []
+  notes: "Confirmed against B-GL-309-003/FT-001 (V-13 cleared by MorganCameron on 2026-11-27)."

@@ -1,0 +1,18 @@
+lesson_id: "kz-01"
+node_id: "node-killing-zones-vital-ground"
+order_index: 1
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Vital Ground (VG) vs. Key Terrain (KT)"
+doctrine_card_i18n:
+  en: "B-GL-300-001/FP-001 (para 752.1b(3)): Vital Ground (VG) is ground of such importance that it MUST be retained or controlled for mission success — if lost, the defence becomes untenable (pick ONE decisive VG for a platoon defence; never confuse with US 'Decisive Terrain'). Key Terrain (KT) affords a marked advantage to either combatant. Relativity Rule: if higher designates VG inside your sector, it remains VG for you. Control VG by observation and fire — never sit exposed on top of it."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "kz-01-fc-01"
+  - "kz-01-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 (V-09 cleared by MorganCameron on 2026-11-27)."

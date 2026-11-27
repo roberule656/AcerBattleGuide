@@ -1,0 +1,61 @@
+exercise_id: "gm-05-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.map_place_c6_sf_siting"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "map-place-symbol"
+  - "siting"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: low-slope grazing vs. hilltop plunging siting on neutral Sector Charlie accepted)."
+prompt_i18n:
+  en: "Place the C6 GPMG(SF) tripod symbol at the optimal grazing-fire firing position on Sector Charlie."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "Choose where to dig in your C6 GPMG(SF) tripod position to sweep Birch Valley Road with low grazing enfilade fire rather than steep plunging fire or dead-ground blockage."
+  symbol_id: "app6_c6_gpmg_sf"
+  symbol_label_i18n:
+    en: "C6 GPMG (SF Tripod)"
+  colour_code: "blue"
+  requires_orientation_deg: true
+  candidate_anchors:
+    - anchor_id: "anc_west_spur"
+      label_i18n:
+        en: "West Spur 210 (Low Uniform Slope)"
+      center: { x: 0.18, y: 0.56 }
+    - anchor_id: "anc_hilltop_295"
+      label_i18n:
+        en: "Hilltop 295 (High Skyline Crest)"
+      center: { x: 0.24, y: 0.18 }
+    - anchor_id: "anc_sunken_creek"
+      label_i18n:
+        en: "Sunken Creek Draw (Bottom of Fold)"
+      center: { x: 0.56, y: 0.36 }
+    - anchor_id: "anc_open_road"
+      label_i18n:
+        en: "Middle of Birch Valley Road (Exposed)"
+      center: { x: 0.52, y: 0.54 }
+grading_rubric:
+  target_center: { x: 0.18, y: 0.56 }
+  tolerance_radius: 0.10
+  target_orientation_deg: 90
+  orientation_tolerance_deg: 25
+  valid_anchor_ids:
+    - "anc_west_spur"
+  model_callout_i18n:
+    en: "West Spur 210 sits low along the axis of Birch Valley Road, delivering grazing enfilade fire without Hilltop 295's plunging skyline penalty or Sunken Creek Draw's blocked line of sight."
+explanation_i18n:
+  en: "Avoid skylined hilltops (Hilltop 295 creates plunging fire and huge dead ground) and sunken ditches (blocked fields of fire). Low flanking/axial slopes like West Spur 210 maximize grazing danger space."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

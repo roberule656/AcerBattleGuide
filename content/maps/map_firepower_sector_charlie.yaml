@@ -1,0 +1,46 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
+map_asset_id: "map_firepower_sector_charlie"
+pack_id: "pack_unit_04"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-charlie-firepower-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.2
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:50,000 (Neutral Training Plate — T.REX Map Server Target)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+  source_attribution: "Baseline interactive vector plate; production raster plates exported via T.REX Map Server (https://maps.trex-arms.com/) from neutral non-sensitive public terrain with margin attribution preserved."
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_spur_west"
+      label: "West Spur 210 (Low Flanking Slope)"
+      kind: "ridge"
+      center: { x: 0.18, y: 0.56 }
+    - id: "feat_hill_north"
+      label: "Hilltop 295 (High Skyline — Plunging)"
+      kind: "ridge"
+      center: { x: 0.24, y: 0.18 }
+    - id: "feat_valley_corridor"
+      label: "Birch Valley Road (Enemy Column Corridor)"
+      kind: "road"
+      center: { x: 0.52, y: 0.54 }
+    - id: "feat_dead_fold"
+      label: "Sunken Creek Draw (Dead Ground Fold)"
+      kind: "water"
+      center: { x: 0.56, y: 0.36 }
+    - id: "feat_obj_spruce"
+      label: "Obj SPRUCE (Eastern Woodline)"
+      kind: "objective"
+      center: { x: 0.82, y: 0.50 }
+    - id: "feat_bridge_south"
+      label: "Alder Creek Crossing"
+      kind: "crossing"
+      center: { x: 0.68, y: 0.78 }

@@ -14,6 +14,5 @@ exercise_ids:
   - "orv-02-mp-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-13"
-  notes: "Confirmed directly from B-GL-392-004/FP-001; V-13 is a post-launch spot-check on local CTC listening-halt timing norms (10 min standard)."
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-392-004/FP-001; 10-min listening-halt norm accepted (V-13 cleared by MorganCameron on 2026-11-27)."

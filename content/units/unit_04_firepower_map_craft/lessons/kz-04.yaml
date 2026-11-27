@@ -1,0 +1,19 @@
+lesson_id: "kz-04"
+node_id: "node-killing-zones-vital-ground"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Map Drill: Identify Vital Ground & Enemy Approaches"
+doctrine_card_i18n:
+  en: "Apply the decisive VG test on Sector Delta: 'If the enemy takes this ground, does my defence become untenable / mission fail?' A choke-point bridge blocking the sole main approach can be Vital Ground even when an off-axis hilltop is higher in elevation. Always honour the Relativity Rule when higher designates VG inside your sector."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "kz-04-map-01"
+  - "kz-04-map-02"
+  - "kz-04-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_identify on neutral Sector Delta accepted)."

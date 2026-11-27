@@ -1,0 +1,19 @@
+lesson_id: "u04-cap-02"
+node_id: "node-unit04-capstone"
+order_index: 2
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Unit 4 Capstone (Part 2): Integrated Fire Plan & Map Overlay Drill"
+doctrine_card_i18n:
+  en: "Synthesize Unit 4 under tactical friction on Sector Delta: layer platoon direct/high-angle firepower, site an interlocking C6 GPMG fire arc across KZ 1 (Cedar Flats Defile), plot a BLACK Trigger / Open-Fire control line, and maintain strict CAF terminology (SMESC, VG, KT, KZ, GREEN obstacles, 2 opposite-corner registration marks)."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "u04-cap-ssd-01"
+  - "u04-cap-map-01"
+  - "u04-cap-map-02"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: Unit 4 capstone apply check on neutral Sector Delta accepted)."

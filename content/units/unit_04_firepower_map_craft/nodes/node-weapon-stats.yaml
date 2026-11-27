@@ -1,0 +1,27 @@
+node_id: "node-weapon-stats"
+topic_id: "caf-weapon-stats"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 1
+dag_tier: 1
+node_type: "core"
+title_i18n:
+  en: "CAF Infantry Weapon Stats & Capabilities"
+description_i18n:
+  en: "Personal, section, and platoon weapon ranges, rates of fire, feed systems, and overmatch layering (C7A2, C8A3, C9A2, C6/C6A1, M203A1, M72A5-C1, Carl Gustaf, C13, 60 mm Mortar)."
+prerequisite_node_ids: []
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-309-003"
+  - "b-gl-385-002"
+  - "b-gl-385-004"
+  - "b-gl-385-007"
+  - "b-gl-385-009"
+  - "b-gl-385-016"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001/B-GL-385 figures stand unless DIN PAMs later contradict; V-14 equipment modernization tracked as future CalVer watch only)."

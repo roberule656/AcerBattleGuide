@@ -1,0 +1,19 @@
+lesson_id: "kz-05"
+node_id: "node-killing-zones-vital-ground"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Map Drill: Site & Label a Platoon Killing Zone"
+doctrine_card_i18n:
+  en: "Site Killing Zone 1 (KZ 1) on Sector Delta where canalizing terrain reinforced by GREEN obstacles forces the enemy to concentrate within overlapping weapon ranges (C6 900 m, C9A2 600 m, C7A2 550 m, M72 220 m), cover North Ravine dead ground with high-angle indirect/M203A1 fire, and confirm intervisibility at eye level on the ground before finalizing the 6-element KZ Division Matrix."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "kz-05-map-01"
+  - "kz-05-map-02"
+  - "kz-05-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Delta accepted)."

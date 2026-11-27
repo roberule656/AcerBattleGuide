@@ -221,6 +221,53 @@ export function LessonPlayerScreen() {
             selectedRegionId !== null &&
             currentExercise.grading_rubric.valid_region_ids.includes(selectedRegionId),
         };
+      case 'map_place_symbol': {
+        if (selectedRegionId === null) return { correct: false };
+        if (currentExercise.grading_rubric.valid_anchor_ids) {
+          return {
+            correct: currentExercise.grading_rubric.valid_anchor_ids.includes(selectedRegionId),
+          };
+        }
+        const anchor = (currentExercise.payload.candidate_anchors ?? []).find(
+          (a) => a.anchor_id === selectedRegionId,
+        );
+        if (!anchor) return { correct: false };
+        const dx = anchor.center.x - currentExercise.grading_rubric.target_center.x;
+        const dy = anchor.center.y - currentExercise.grading_rubric.target_center.y;
+        return {
+          correct: Math.hypot(dx, dy) <= currentExercise.grading_rubric.tolerance_radius,
+        };
+      }
+      case 'map_trace_draw': {
+        if (selectedRegionId === null) return { correct: false };
+        if (currentExercise.grading_rubric.valid_trace_ids) {
+          return {
+            correct: currentExercise.grading_rubric.valid_trace_ids.includes(selectedRegionId),
+          };
+        }
+        const trace = (currentExercise.payload.candidate_traces ?? []).find(
+          (t) => t.trace_id === selectedRegionId,
+        );
+        if (!trace) return { correct: false };
+        const target = currentExercise.grading_rubric.corridor_waypoints;
+        if (target.length === 0) return { correct: false };
+        const avgDist =
+          trace.waypoints.reduce((acc, pt, idx) => {
+            const ref = target[Math.min(idx, target.length - 1)] ?? target[0];
+            if (!ref) return acc;
+            return acc + Math.hypot(pt.x - ref.x, pt.y - ref.y);
+          }, 0) / trace.waypoints.length;
+        return { correct: avgDist <= currentExercise.grading_rubric.buffer_radius };
+      }
+      case 'map_draw_arc_zone': {
+        if (selectedRegionId === null) return { correct: false };
+        if (currentExercise.grading_rubric.valid_zone_ids) {
+          return {
+            correct: currentExercise.grading_rubric.valid_zone_ids.includes(selectedRegionId),
+          };
+        }
+        return { correct: false };
+      }
       default:
         return { correct: false };
     }
@@ -240,6 +287,9 @@ export function LessonPlayerScreen() {
       case 'order_sequence':
         return orderedStepIds.length === currentExercise.payload.items.length;
       case 'map_identify':
+      case 'map_place_symbol':
+      case 'map_trace_draw':
+      case 'map_draw_arc_zone':
         return selectedRegionId !== null;
       default:
         return false;
@@ -637,6 +687,188 @@ export function LessonPlayerScreen() {
                 );
               })}
             </View>
+          </View>
+        ) : null}
+
+        {currentExercise.exercise_type === 'map_place_symbol' ? (
+          <View style={styles.sectionGap}>
+            <View
+              style={[
+                styles.card,
+                { backgroundColor: palette.surfaceMuted, borderColor: palette.border },
+              ]}
+            >
+              <Text style={[styles.eyebrow, { color: palette.primary }]}>
+                PHASE 2 MAP PLACE SYMBOL · {currentExercise.payload.map_asset_id} ·{' '}
+                {currentExercise.payload.symbol_id} ({currentExercise.payload.colour_code.toUpperCase()})
+              </Text>
+              {currentExercise.payload.mission_directive_i18n ? (
+                <Text style={[styles.bodyText, { color: palette.textPrimary }]}>
+                  {currentExercise.payload.mission_directive_i18n.en}
+                </Text>
+              ) : null}
+            </View>
+
+            <View
+              style={[
+                styles.mapCanvasStub,
+                { backgroundColor: palette.surface, borderColor: palette.primary },
+              ]}
+            >
+              <Text style={[styles.mapCornerLabel, { color: palette.textSecondary }]}>
+                N ↑ · 1:50,000 NEUTRAL PLATE (NO GPS · SKIA DRAG STUB)
+              </Text>
+              {(currentExercise.payload.candidate_anchors ?? []).map((anchor) => {
+                const selected = selectedRegionId === anchor.anchor_id;
+                const isModel =
+                  Boolean(submittedFeedback) &&
+                  (currentExercise.grading_rubric.valid_anchor_ids?.includes(anchor.anchor_id) ??
+                    Math.hypot(
+                      anchor.center.x - currentExercise.grading_rubric.target_center.x,
+                      anchor.center.y - currentExercise.grading_rubric.target_center.y,
+                    ) <= currentExercise.grading_rubric.tolerance_radius);
+                return (
+                  <Pressable
+                    key={anchor.anchor_id}
+                    disabled={Boolean(submittedFeedback)}
+                    style={[
+                      styles.mapPin,
+                      {
+                        left: `${Math.max(4, Math.min(60, anchor.center.x * 100 - 16))}%`,
+                        top: `${Math.max(12, Math.min(78, anchor.center.y * 100 - 8))}%`,
+                        backgroundColor: isModel
+                          ? palette.success
+                          : selected
+                            ? palette.primary
+                            : palette.surfaceMuted,
+                        borderColor: selected || isModel ? palette.textPrimary : palette.border,
+                      },
+                    ]}
+                    onPress={() => setSelectedRegionId(anchor.anchor_id)}
+                  >
+                    <Text
+                      style={[
+                        styles.mapPinLabel,
+                        { color: selected || isModel ? palette.primaryText : palette.textPrimary },
+                      ]}
+                    >
+                      {anchor.label_i18n.en}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          </View>
+        ) : null}
+
+        {currentExercise.exercise_type === 'map_trace_draw' ? (
+          <View style={styles.sectionGap}>
+            <View
+              style={[
+                styles.card,
+                { backgroundColor: palette.surfaceMuted, borderColor: palette.border },
+              ]}
+            >
+              <Text style={[styles.eyebrow, { color: palette.primary }]}>
+                PHASE 2 MAP TRACE DRAW · {currentExercise.payload.line_type.toUpperCase()} ·{' '}
+                {currentExercise.payload.colour_code.toUpperCase()} ({currentExercise.payload.line_style})
+              </Text>
+              {currentExercise.payload.mission_directive_i18n ? (
+                <Text style={[styles.bodyText, { color: palette.textPrimary }]}>
+                  {currentExercise.payload.mission_directive_i18n.en}
+                </Text>
+              ) : null}
+            </View>
+
+            {(currentExercise.payload.candidate_traces ?? []).map((trace) => {
+              const selected = selectedRegionId === trace.trace_id;
+              const isModel =
+                Boolean(submittedFeedback) &&
+                (currentExercise.grading_rubric.valid_trace_ids?.includes(trace.trace_id) ?? false);
+              return (
+                <Pressable
+                  key={trace.trace_id}
+                  disabled={Boolean(submittedFeedback)}
+                  style={[
+                    styles.choiceButton,
+                    {
+                      backgroundColor: isModel
+                        ? palette.success
+                        : selected
+                          ? palette.primary
+                          : palette.surface,
+                      borderColor: selected || isModel ? palette.textPrimary : palette.border,
+                    },
+                  ]}
+                  onPress={() => setSelectedRegionId(trace.trace_id)}
+                >
+                  <Text
+                    style={[
+                      styles.choiceText,
+                      { color: selected || isModel ? palette.primaryText : palette.textPrimary },
+                    ]}
+                  >
+                    {trace.label_i18n.en} ({trace.waypoints.length} pts)
+                  </Text>
+                </Pressable>
+              );
+            })}
+          </View>
+        ) : null}
+
+        {currentExercise.exercise_type === 'map_draw_arc_zone' ? (
+          <View style={styles.sectionGap}>
+            <View
+              style={[
+                styles.card,
+                { backgroundColor: palette.surfaceMuted, borderColor: palette.border },
+              ]}
+            >
+              <Text style={[styles.eyebrow, { color: palette.primary }]}>
+                PHASE 2 MAP ARC / ZONE · {currentExercise.payload.zone_kind.toUpperCase()} ·{' '}
+                {currentExercise.payload.map_asset_id}
+                {currentExercise.payload.range_m ? ` · ${currentExercise.payload.range_m} m` : ''}
+              </Text>
+              {currentExercise.payload.mission_directive_i18n ? (
+                <Text style={[styles.bodyText, { color: palette.textPrimary }]}>
+                  {currentExercise.payload.mission_directive_i18n.en}
+                </Text>
+              ) : null}
+            </View>
+
+            {(currentExercise.payload.candidate_zones ?? []).map((zone) => {
+              const selected = selectedRegionId === zone.zone_id;
+              const isModel =
+                Boolean(submittedFeedback) &&
+                (currentExercise.grading_rubric.valid_zone_ids?.includes(zone.zone_id) ?? false);
+              return (
+                <Pressable
+                  key={zone.zone_id}
+                  disabled={Boolean(submittedFeedback)}
+                  style={[
+                    styles.choiceButton,
+                    {
+                      backgroundColor: isModel
+                        ? palette.success
+                        : selected
+                          ? palette.primary
+                          : palette.surface,
+                      borderColor: selected || isModel ? palette.textPrimary : palette.border,
+                    },
+                  ]}
+                  onPress={() => setSelectedRegionId(zone.zone_id)}
+                >
+                  <Text
+                    style={[
+                      styles.choiceText,
+                      { color: selected || isModel ? palette.primaryText : palette.textPrimary },
+                    ]}
+                  >
+                    {zone.label_i18n.en}
+                  </Text>
+                </Pressable>
+              );
+            })}
           </View>
         ) : null}
 

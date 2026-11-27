@@ -1,0 +1,46 @@
+exercise_id: "u04-cap-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit04_capstone.integrated_fire_plan_decision"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "unit-04-capstone"
+  - "fire-plan"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "b-gl-385-004"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: integrated Unit 4 tactical scenario check accepted)."
+prompt_i18n:
+  en: "Select the integrated Platoon Commander action that fixes all fire-plan and trace flaws before issuing SMESC Orders."
+payload:
+  vignette_i18n:
+    en: "During your eye-level defensive recce on Sector Delta (where Company designated Granite Gorge Bridge as Vital Ground), you notice: (1) a 50 m dead-ground gully just north of KZ 1, (2) a single isolated C6 sited on Bare Peak 310 firing steeply down into the gorge, and (3) your draft Fire Plan Trace has only one registration cross and enemy wire drawn in red."
+  time_limit_sec: 60
+  options:
+    - id: "opt_integrated_fix"
+      label_i18n:
+        en: "Keep Granite Gorge Bridge as VG, re-site paired C6s low on the flanking timbered spurs for interlocking enfilade grazing fire, cover the 50 m gully with M203A1/60 mm/DF indirect fire, redraw obstacles in GREEN, and add a second opposite-corner 4-digit grid registration mark."
+    - id: "opt_keep_hilltop_fix_trace"
+      label_i18n:
+        en: "Keep the C6 on Bare Peak 310 for elevation advantage, change the wire to GREEN, and shift VG to Bare Peak 310."
+    - id: "opt_drop_kz_only"
+      label_i18n:
+        en: "Abandon KZ 1 because of the 50 m gully and dig the entire platoon directly on Granite Gorge Bridge."
+    - id: "opt_use_cyclic_gully"
+      label_i18n:
+        en: "Leave the trace with one witness cross to save time and tell the C6 gunner to fire cyclic bursts over the gully."
+grading_rubric:
+  correct_option_id: "opt_integrated_fix"
+  is_safety_critical: false
+explanation_i18n:
+  en: "This single integrated decision applies every core Unit 4 principle: honour higher's VG (Relativity Rule), pair C6s on low flanking slopes for interlocking grazing fire, cover dead ground with high-angle fire, plot obstacles in GREEN, and anchor traces with >=2 opposite-corner registration marks."
+asset_refs: []
+is_active: true

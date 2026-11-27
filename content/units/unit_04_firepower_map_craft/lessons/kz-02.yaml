@@ -1,0 +1,18 @@
+lesson_id: "kz-02"
+node_id: "node-killing-zones-vital-ground"
+order_index: 2
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Anatomy & Siting Requirements of a Killing Zone (KZ)"
+doctrine_card_i18n:
+  en: "Killing Zone (KZ) (B-GL-300-001/FP-001 para 765.6 — CAF term, NOT US 'Engagement Area / EA'): an area where terrain, reinforced with artificial obstacles (GREEN), forces an adversary to concentrate so the defender can fix and destroy them with interlocking direct & indirect fires. Build the defence around the KZ and key direct-fire weapons (anti-armour & GPMGs) first, then site rifle sections to protect them. Divide every KZ using B-GL-321-006's 6-element KZ Division Matrix."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "kz-02-mp-01"
+  - "kz-02-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 & B-GL-321-006 (V-09 cleared by MorganCameron on 2026-11-27: published CAF KZ conventions stand unless DIN SOP later contradicts)."

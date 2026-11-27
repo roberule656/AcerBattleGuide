@@ -1,0 +1,79 @@
+exercise_id: "gm-05-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.map_draw_enfilade_fixed_line"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 3
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "map-draw-arc-zone"
+  - "enfilade"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone enfilade fixed-line siting on neutral Sector Charlie accepted)."
+prompt_i18n:
+  en: "Draw/select the C6 GPMG(SF) enfilade fixed-line arc on Sector Charlie that aligns the beaten zone along Birch Valley Road."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "An enemy column approaches westbound along Birch Valley Road from Obj SPRUCE toward your platoon defensive line. Select the C6 GPMG(SF) enfilade fixed-line beaten-zone corridor sited from low West Spur 210 rather than plunging Hilltop 295."
+  zone_kind: "enfilade_fixed_line"
+  colour_code: "blue"
+  origin: { x: 0.18, y: 0.56 }
+  left_arc_deg: 82
+  right_arc_deg: 98
+  range_m: 600
+  dead_ground_polygons:
+    - - { x: 0.50, y: 0.32 }
+      - { x: 0.62, y: 0.32 }
+      - { x: 0.62, y: 0.42 }
+      - { x: 0.50, y: 0.42 }
+  candidate_zones:
+    - zone_id: "fl_enfilade_west_spur"
+      label_i18n:
+        en: "Fixed Line from West Spur 210 straight down Birch Valley Road (low-slope grazing enfilade on column)"
+      origin: { x: 0.18, y: 0.56 }
+      polygon:
+        - { x: 0.18, y: 0.56 }
+        - { x: 0.78, y: 0.49 }
+        - { x: 0.78, y: 0.57 }
+    - zone_id: "fl_plunging_hilltop"
+      label_i18n:
+        en: "Fixed Line from Hilltop 295 high-to-low across Birch Valley Road (steep plunging, shortened beaten zone)"
+      origin: { x: 0.24, y: 0.18 }
+      polygon:
+        - { x: 0.24, y: 0.18 }
+        - { x: 0.58, y: 0.50 }
+        - { x: 0.48, y: 0.58 }
+    - zone_id: "fl_south_oblique_bridge"
+      label_i18n:
+        en: "Fixed Line from West Spur 210 southeast toward Alder Creek Crossing (misses primary road column)"
+      origin: { x: 0.18, y: 0.56 }
+      polygon:
+        - { x: 0.18, y: 0.56 }
+        - { x: 0.72, y: 0.74 }
+        - { x: 0.64, y: 0.84 }
+grading_rubric:
+  target_polygon:
+    - { x: 0.18, y: 0.56 }
+    - { x: 0.78, y: 0.49 }
+    - { x: 0.78, y: 0.57 }
+  min_iou: 0.6
+  target_origin: { x: 0.18, y: 0.56 }
+  target_bearing_deg: 90
+  bearing_tolerance_deg: 12
+  valid_zone_ids:
+    - "fl_enfilade_west_spur"
+  model_callout_i18n:
+    en: "Siting the C6 fixed line low on West Spur 210 straight down Birch Valley Road delivers grazing enfilade fire along the approaching column's long axis, avoiding Hilltop 295's plunging angle."
+explanation_i18n:
+  en: "Firing from low West Spur 210 directly along Birch Valley Road matches the long axis of the grazing beaten zone to the long axis of the enemy column (frontal enfilade) while maximizing danger space."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

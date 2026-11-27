@@ -1,0 +1,19 @@
+lesson_id: "mt-04"
+node_id: "node-map-traces"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Build a Platoon Attack Trace Overlay"
+doctrine_card_i18n:
+  en: "Keep platoon traces clean and uncluttered — split dense obstacle or fire-plan graphics onto separate annexes if needed. Plot LD and Phase Lines in BLACK with code words at both ends, plot all wire/minefield/roadblock obstacles in GREEN regardless of who laid them, and verify both opposite-corner registration marks before handing the trace to Section Commanders."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "mt-04-map-01"
+  - "mt-04-map-02"
+  - "mt-04-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_trace_draw on neutral Sector Charlie accepted)."

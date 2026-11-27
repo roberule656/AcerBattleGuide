@@ -1,0 +1,41 @@
+exercise_id: "kz-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.defence_built_around_kz_and_caf_terms"
+srs_profile: "visual_symbol"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "killing-zone"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001 & B-GL-321-006 (V-09 cleared by MorganCameron on 2026-11-27)."
+prompt_i18n:
+  en: "According to CAF doctrine, how should a Platoon Commander prioritize siting a defensive position around a Killing Zone (KZ)?"
+payload:
+  options:
+    - id: "opt_kz_weapons_first"
+      label_i18n:
+        en: "Build the defence around the KZ and key direct-fire weapons (anti-armour & C6 GPMGs) first, verify range arcs & dead ground, then site rifle sections to protect them."
+    - id: "opt_sections_first"
+      label_i18n:
+        en: "Dig rifle section trenches first along the nearest woodline, then fit the KZ and GPMGs into whatever gaps remain."
+    - id: "opt_multi_vg"
+      label_i18n:
+        en: "Designate three separate Vital Grounds (one per rifle section) and avoid tying obstacles into the KZ."
+    - id: "opt_ea_us_only"
+      label_i18n:
+        en: "Label the zone 'Engagement Area (EA)' and omit indirect DF/FPF targets when direct fire covers most of the ground."
+grading_rubric:
+  correct_option_id: "opt_kz_weapons_first"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Build the defence around the Killing Zone (CAF 'KZ', not US 'EA') and key direct-fire weapons (anti-armour & GPMGs) first, tie in GREEN obstacles and high-angle indirect fire for dead ground, and site rifle sections to protect the crew-served weapons and close the flanks."
+asset_refs: []
+is_active: true

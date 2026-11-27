@@ -1,0 +1,64 @@
+exercise_id: "mt-04-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.map_trace_draw_green_obstacle"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 3
+skill_tags:
+  - "map-traces"
+  - "map-trace-draw"
+  - "obstacles"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "GREEN obstacle belt convention confirmed against B-GL-331-003/FP-001."
+prompt_i18n:
+  en: "Draw/select the GREEN protective obstacle belt trace on Sector Charlie tying Alder Creek Crossing to Birch Valley Road."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "To prevent an enemy flank bypass via Alder Creek Crossing and canalize traffic onto Birch Valley Road, plot the protective wire/mine obstacle belt in GREEN tying the crossing north toward the road corridor."
+  line_type: "obstacle_belt"
+  colour_code: "green"
+  line_style: "solid"
+  label_tag: "OBS BELT 1"
+  candidate_traces:
+    - trace_id: "tr_obs_green_tie_in"
+      label_i18n:
+        en: "GREEN obstacle belt tying Alder Creek Crossing northwest to the south shoulder of Birch Valley Road"
+      waypoints:
+        - { x: 0.68, y: 0.78 }
+        - { x: 0.60, y: 0.68 }
+        - { x: 0.52, y: 0.58 }
+    - trace_id: "tr_obs_friendly_spur"
+      label_i18n:
+        en: "Obstacle belt cutting across your own West Spur 210 withdrawal route"
+      waypoints:
+        - { x: 0.14, y: 0.44 }
+        - { x: 0.18, y: 0.68 }
+    - trace_id: "tr_obs_north_hill"
+      label_i18n:
+        en: "Obstacle belt along empty northern edge above Hilltop 295 (untied to Alder Creek Crossing)"
+      waypoints:
+        - { x: 0.14, y: 0.10 }
+        - { x: 0.44, y: 0.10 }
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.68, y: 0.78 }
+    - { x: 0.60, y: 0.68 }
+    - { x: 0.52, y: 0.58 }
+  buffer_radius: 0.08
+  require_direction_order: false
+  valid_trace_ids:
+    - "tr_obs_green_tie_in"
+  model_callout_i18n:
+    en: "Tying the GREEN obstacle belt from Alder Creek Crossing into Birch Valley Road blocks the southern bypass and channels enemy forces into direct fire coverage."
+explanation_i18n:
+  en: "All obstacles (wire, minefields, roadblocks) are plotted in GREEN per B-GL-331-003/FP-001 and must tie into natural terrain features so they cannot be easily bypassed."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

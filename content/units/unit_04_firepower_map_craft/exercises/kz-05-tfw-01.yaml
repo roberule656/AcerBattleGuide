@@ -1,0 +1,41 @@
+exercise_id: "kz-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.eye_level_recce_and_kz_division_matrix"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "killing-zone"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this statement about finalizing a Platoon Killing Zone purely from a 1:50,000 map, then select the correct reason."
+payload:
+  statement_i18n:
+    en: "Once a Platoon Commander plots KZ 1 using 1:50,000 contour lines, eye-level ground recce and a written KZ Division Matrix are unnecessary because contour maps reveal all dead ground and fire responsibilities."
+  rationale_options:
+    - id: "rat_eye_level_and_matrix"
+      label_i18n:
+        en: "1:50,000 contours miss micro-terrain folds and vegetation; eye-level ground recce from enemy and friendly viewpoints plus the 6-element KZ Division Matrix (B-GL-321-006) are mandatory."
+    - id: "rat_map_only_sufficient"
+      label_i18n:
+        en: "1:50,000 contour intervals capture every 1-metre gully and brush line accurately."
+    - id: "rat_matrix_bn_only"
+      label_i18n:
+        en: "Eye-level recce is needed, but KZ engagement responsibilities are only coordinated at Battalion level."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_eye_level_and_matrix"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Always confirm contour intervisibility on the ground at eye level (micro-terrain gullies and brush invisible on a 1:50,000 sheet create lethal dead ground) and divide KZ responsibilities using B-GL-321-006's 6-element KZ Division Matrix."
+asset_refs: []
+is_active: true

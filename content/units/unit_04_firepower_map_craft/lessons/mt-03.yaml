@@ -1,0 +1,18 @@
+lesson_id: "mt-03"
+node_id: "node-map-traces"
+order_index: 3
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Colour Coding & Line Conventions"
+doctrine_card_i18n:
+  en: "CAF/NATO 5-Colour Scheme (B-GL-331-003/FP-001): BLUE = Friendly forces / FLOT; RED = Hostile / Enemy FEBA; YELLOW = Unknown affiliation AND all CBRN contaminated areas; GREEN = Neutral forces AND ALL OBSTACLES (minefields, wire, roadblocks, craters); BLACK = all text, role/mobility indicators, boundaries, PL/LD, control measures, and tactical task graphics (annotate enemy task graphics 'ENY'). Frame vs. Icon rule: affiliation colour draws the frame, internal icons & text stay BLACK. Solid = present/confirmed; Dashed = planned/on-order or suspected/templated."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "mt-03-fc-01"
+  - "mt-03-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "5-colour scheme, frame-vs-icon rule, and solid/dashed conventions confirmed against B-GL-331-003/FP-001."

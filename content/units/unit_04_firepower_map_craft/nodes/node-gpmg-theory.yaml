@@ -1,0 +1,24 @@
+node_id: "node-gpmg-theory"
+topic_id: "gp-machine-gun-theory"
+unit_id: "unit_04_firepower_map_craft"
+order_index: 2
+dag_tier: 2
+node_type: "map_exercise"
+title_i18n:
+  en: "GPMG (C6) Theory & Fire Support"
+description_i18n:
+  en: "Cone of fire, beaten zone, grazing vs. plunging fire, classes of fire, SF tripod + C2A1 indirect dial sight fixed lines, and dead-ground coverage."
+prerequisite_node_ids:
+  - "node-weapon-stats"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+  - "b-gl-300-001"
+  - "ca-army-equip"
+xp_reward: 25
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published GPMG theory, SF kit, and safety-discipline rules stand unless DIN B-GL-385-004/PT-001 later contradicts; never invent mil safety figures)."

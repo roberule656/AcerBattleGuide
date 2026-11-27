@@ -1,0 +1,49 @@
+exercise_id: "ws-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c7a2_c8a3_core_specs"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "caf-weapon-stats"
+  - "personal-weapons"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: C7A2 550 m and C8A3 300 m stand unless DIN PAM later contradicts)."
+prompt_i18n:
+  en: "Review official CAF C7A2 Automatic Rifle and C8A3 Carbine core specifications."
+payload:
+  cards:
+    - card_id: "c7a2-range"
+      front_i18n:
+        en: "C7A2 Effective Range & Max Range"
+      back_i18n:
+        en: "Effective: 550 m (canada.ca) [legacy 400 m in 2003 Shoot to Live; 300 m defensive siting in 1996 B-GL-309-003]. Max range: 3,000 m."
+    - card_id: "c7a2-weight-feed"
+      front_i18n:
+        en: "C7A2 Calibre, Feed, Sight & Loaded Weight"
+      back_i18n:
+        en: "5.56x45 mm NATO, 30-round magazine, C79 optical sight, 4.58 kg loaded (with sight & sling)."
+    - card_id: "c7a2-rates"
+      front_i18n:
+        en: "C7A2 / C8A3 Rates of Fire"
+      back_i18n:
+        en: "Sustained: 15 rpm; Max semi-auto: 65 rpm (canada.ca). Fire Control Order (B-GL-309-003): Slow 5 rpm / Rapid 20 rpm."
+    - card_id: "c8a3-specs"
+      front_i18n:
+        en: "C8A3 Carbine Effective Range, Max Range & Weight"
+      back_i18n:
+        en: "Effective: 300 m; Max: 2,350 m; Weight: 4.1 kg loaded with holographic sight & sling (5.56x45 mm, 30-rd mag)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Per official canada.ca Canadian Army Equipment pages (reconciled in MVP spec), C7A2 effective range is 550 m (vs. 300 m for C8A3), with 15 rpm sustained and 65 rpm max semi-auto. Legacy 400 m (2003 Shoot to Live) and 300 m siting figures are noted for historical context."
+asset_refs: []
+is_active: true

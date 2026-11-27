@@ -1,0 +1,18 @@
+lesson_id: "mt-05"
+node_id: "node-map-traces"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Trace Audit: Spot the Doctrinal Errors"
+doctrine_card_i18n:
+  en: "Audit every trace before O Gp: (1) Two opposite-corner grid registration crosses with Easting then Northing (never a single mark, which allows rotation drift); (2) Obstacles in GREEN, never red/black; (3) Enemy task arrows in BLACK marked 'ENY'; (4) Defensive position oval gap placed AWAY from the enemy; (5) Phase Lines mean report crossing, never automatic halt."
+estimated_minutes: 4
+min_accuracy_pct: 80
+exercise_ids:
+  - "mt-05-map-01"
+  - "mt-05-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_place_symbol witness mark on neutral Sector Charlie accepted)."

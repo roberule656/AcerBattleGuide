@@ -1,0 +1,18 @@
+lesson_id: "mt-01"
+node_id: "node-map-traces"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Anatomy of a Tactical Map Trace"
+doctrine_card_i18n:
+  en: "Three core trace principles (CFSMI PIP): Accuracy, Speed, Neatness. Sequence: (1) Select acetate/tracing paper matching subordinates' exact map sheet & scale; (2) Orient & secure without shifting; (3) Draw at least TWO opposite-corner Grid Registration (Witness) Marks at grid intersections with exact 4-digit Easting/Northing labels; (4) Plot B-GL-331-003 graphics & verify alignment; (5) Add marginal info block (Title/Purpose, DTG, Map Reference [Sheet Name/No/Series/Scale], Prepared By [Rank/Name/Unit-Callsign], Legend only if non-standard) and security marking top & bottom."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "mt-01-os-01"
+  - "mt-01-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against CFSMI PIP & B-GL-331-002/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia layout stands unless DIN PAM later contradicts)."

@@ -1,0 +1,47 @@
+exercise_id: "mt-01-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.creation_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "map-traces"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published trace sequence & marginalia layout stand unless DIN PAM later contradicts)."
+prompt_i18n:
+  en: "Order the tactical map trace preparation sequence from selecting overlay material to final completion."
+payload:
+  items:
+    - id: "mt_s1_select"
+      label_i18n:
+        en: "Select transparent acetate/tracing paper matching subordinates' exact map sheet & scale, and tape/secure without shifting"
+    - id: "mt_s2_register"
+      label_i18n:
+        en: "Draw at least TWO opposite-corner Grid Registration (Witness) Marks at grid intersections with exact 4-digit Easting/Northing"
+    - id: "mt_s3_plot"
+      label_i18n:
+        en: "Plot APP-6 / B-GL-331-003 control measures and symbols in authorized colours while checking alignment"
+    - id: "mt_s4_marginalia"
+      label_i18n:
+        en: "Complete marginal information block (Title, DTG, Map Ref, Prepared By, Legend if needed) and security marking top & bottom"
+grading_rubric:
+  correct_order:
+    - "mt_s1_select"
+    - "mt_s2_register"
+    - "mt_s3_plot"
+    - "mt_s4_marginalia"
+  critical_step_ids:
+    - "mt_s2_register"
+    - "mt_s4_marginalia"
+explanation_i18n:
+  en: "Never hand over an unregistered trace: draw at least two opposite-corner labelled grid intersections BEFORE plotting symbols so any shift is caught immediately, then finish with complete marginal information and top/bottom security markings."
+asset_refs: []
+is_active: true

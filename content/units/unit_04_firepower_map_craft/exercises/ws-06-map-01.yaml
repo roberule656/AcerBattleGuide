@@ -1,0 +1,78 @@
+exercise_id: "ws-06-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.map_range_fan_c6_overmatch"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 3
+skill_tags:
+  - "caf-weapon-stats"
+  - "map-draw-arc-zone"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: 900 m canada.ca C6 effective range on neutral Sector Charlie accepted)."
+prompt_i18n:
+  en: "Select the C6 GPMG range fan on Sector Charlie that maximizes overmatch along the Birch Valley Road approach out to 900 m."
+payload:
+  map_asset_id: "map_firepower_sector_charlie"
+  mission_directive_i18n:
+    en: "Your C6 GPMG is sited on West Spur 210 overlooking Birch Valley Road toward Obj SPRUCE (~750 m east). Select the fire range-fan wedge that covers the main road corridor within C6 effective range (900 m) while noting Sunken Creek Draw as dead ground."
+  zone_kind: "range_fan"
+  colour_code: "blue"
+  origin: { x: 0.18, y: 0.56 }
+  left_arc_deg: 72
+  right_arc_deg: 112
+  range_m: 900
+  dead_ground_polygons:
+    - - { x: 0.50, y: 0.32 }
+      - { x: 0.62, y: 0.32 }
+      - { x: 0.62, y: 0.42 }
+      - { x: 0.50, y: 0.42 }
+  candidate_zones:
+    - zone_id: "fan_valley_corridor"
+      label_i18n:
+        en: "West Spur 210 -> East Fan along Birch Valley Road (0-900 m, covering approach to Obj SPRUCE)"
+      origin: { x: 0.18, y: 0.56 }
+      polygon:
+        - { x: 0.18, y: 0.56 }
+        - { x: 0.84, y: 0.40 }
+        - { x: 0.84, y: 0.66 }
+    - zone_id: "fan_north_skyline"
+      label_i18n:
+        en: "West Spur 210 -> North Fan into Hilltop 295 (short rising slope, off main approach)"
+      origin: { x: 0.18, y: 0.56 }
+      polygon:
+        - { x: 0.18, y: 0.56 }
+        - { x: 0.12, y: 0.14 }
+        - { x: 0.38, y: 0.14 }
+    - zone_id: "fan_short_m72"
+      label_i18n:
+        en: "West Spur 210 -> 220 m Close-In Fan only (leaves central Birch Valley Road uncovered)"
+      origin: { x: 0.18, y: 0.56 }
+      polygon:
+        - { x: 0.18, y: 0.56 }
+        - { x: 0.36, y: 0.48 }
+        - { x: 0.36, y: 0.64 }
+grading_rubric:
+  target_polygon:
+    - { x: 0.18, y: 0.56 }
+    - { x: 0.84, y: 0.40 }
+    - { x: 0.84, y: 0.66 }
+  min_iou: 0.6
+  target_origin: { x: 0.18, y: 0.56 }
+  target_bearing_deg: 90
+  bearing_tolerance_deg: 20
+  valid_zone_ids:
+    - "fan_valley_corridor"
+  model_callout_i18n:
+    en: "Siting the C6 range fan from West Spur 210 eastward down Birch Valley Road exploits its 900 m effective range across the primary approach; Sunken Creek Draw remains dead ground for high-angle weapons."
+explanation_i18n:
+  en: "Platoon fire plans orient the C6's 900 m overmatch along the main approach corridor (Birch Valley Road) rather than wasting its reach on a 220 m close-in fan or firing uphill into an off-axis slope."
+asset_refs:
+  - "map_firepower_sector_charlie"
+is_active: true

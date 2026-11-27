@@ -1,0 +1,40 @@
+exercise_id: "mt-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "map_traces.audit_colour_oval_eny_errors"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "map-traces"
+  - "quality-audit"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-331-002"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Audit a candidate's platoon defensive trace and select the doctrinal verdict and reason."
+payload:
+  statement_i18n:
+    en: "A platoon trace passes B-GL-331-003/FP-001 standards if enemy wire is drawn in RED, the friendly defensive oval places its unit-size gap on the enemy-facing side, and an enemy BLOCK arrow is drawn in black without an 'ENY' label."
+  rationale_options:
+    - id: "rat_three_trace_errors"
+      label_i18n:
+        en: "All three violate B-GL-331-003/FP-001: obstacles must be GREEN, a defensive oval's unit-size gap sits AWAY from the enemy, and black enemy tactical task graphics must be annotated 'ENY'."
+    - id: "rat_only_red_wrong"
+      label_i18n:
+        en: "Only the red wire is wrong; placing the unit-size gap toward the enemy shows direction of fire."
+    - id: "rat_all_valid"
+      label_i18n:
+        en: "All three conventions are valid because colour alone separates friendly from hostile symbols."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_three_trace_errors"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. This trace has three classic exam defects: (1) ALL obstacles are GREEN, never red; (2) the defensive position oval puts its unit-size gap AWAY from the enemy; and (3) black enemy tactical task graphics MUST carry the 'ENY' annotation."
+asset_refs: []
+is_active: true

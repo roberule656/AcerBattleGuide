@@ -1,0 +1,18 @@
+lesson_id: "gm-03"
+node_id: "node-gpmg-theory"
+order_index: 3
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Classes of Fire (Ground, Target, Weapon)"
+doctrine_card_i18n:
+  en: "Machine gun fire is classified along three axes: (1) With respect to GROUND — Grazing, Plunging; (2) With respect to TARGET — Enfilade (MOST DESIRABLE: long axis of beaten zone coincides with long axis of target), Frontal (90 deg to front), Flanking (against flank), Oblique (angle other than 90 deg); (3) With respect to WEAPON — Fixed (point), Traversing (wide, constant elevation), Searching (deep, constant direction), Traversing & Searching (wide & deep/oblique), Swinging Traverse / Free Gun (moving targets)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "gm-03-fc-01"
+  - "gm-03-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: standard NATO/ABCA & CAF three-axis MG fire classifications stand unless DIN B-GL-385-004/PT-001 later contradicts)."

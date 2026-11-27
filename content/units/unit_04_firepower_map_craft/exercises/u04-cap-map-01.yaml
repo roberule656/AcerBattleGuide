@@ -1,0 +1,81 @@
+exercise_id: "u04-cap-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit04_capstone.map_draw_interlocking_c6_kz_arc"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 4
+skill_tags:
+  - "unit-04-capstone"
+  - "map-draw-arc-zone"
+  - "gp-machine-gun-theory"
+  - "killing-zones-vital-ground"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-385-004"
+  - "b-gl-321-006"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06/V-07/V-09 cleared by MorganCameron on 2026-11-27: capstone interlocking C6 fire arc on neutral Sector Delta accepted)."
+prompt_i18n:
+  en: "Select the interlocking C6 GPMG fire arc from West Timbered Spur across KZ 1 (Cedar Flats Defile) on Sector Delta."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "With East Timbered Spur already engaging southwesterly across KZ 1, select the paired C6 GPMG fire arc from West Timbered Spur that interlocks obliquely/flankingly across Cedar Flats Defile (KZ 1) within 900 m effective range while keeping North Ravine flagged for indirect fire."
+  zone_kind: "fire_arc"
+  colour_code: "blue"
+  origin: { x: 0.24, y: 0.62 }
+  left_arc_deg: 60
+  right_arc_deg: 108
+  range_m: 900
+  dead_ground_polygons:
+    - - { x: 0.39, y: 0.40 }
+      - { x: 0.49, y: 0.40 }
+      - { x: 0.49, y: 0.48 }
+      - { x: 0.39, y: 0.48 }
+  candidate_zones:
+    - zone_id: "arc_west_spur_into_kz1"
+      label_i18n:
+        en: "West Timbered Spur -> East-Northeast Fire Arc interlocking across Cedar Flats Defile (KZ 1)"
+      origin: { x: 0.24, y: 0.62 }
+      polygon:
+        - { x: 0.24, y: 0.62 }
+        - { x: 0.68, y: 0.48 }
+        - { x: 0.68, y: 0.70 }
+    - zone_id: "arc_west_spur_north_peak"
+      label_i18n:
+        en: "West Timbered Spur -> North-Northwest Fire Arc into Bare Peak 310 (off-axis, misses KZ 1)"
+      origin: { x: 0.24, y: 0.62 }
+      polygon:
+        - { x: 0.24, y: 0.62 }
+        - { x: 0.08, y: 0.16 }
+        - { x: 0.26, y: 0.16 }
+    - zone_id: "arc_west_spur_rear"
+      label_i18n:
+        en: "West Timbered Spur -> South Rearward Arc (leaves KZ 1 completely uncovered)"
+      origin: { x: 0.24, y: 0.62 }
+      polygon:
+        - { x: 0.24, y: 0.62 }
+        - { x: 0.12, y: 0.90 }
+        - { x: 0.40, y: 0.90 }
+grading_rubric:
+  target_polygon:
+    - { x: 0.24, y: 0.62 }
+    - { x: 0.68, y: 0.48 }
+    - { x: 0.68, y: 0.70 }
+  min_iou: 0.6
+  target_origin: { x: 0.24, y: 0.62 }
+  target_bearing_deg: 84
+  bearing_tolerance_deg: 24
+  valid_zone_ids:
+    - "arc_west_spur_into_kz1"
+  model_callout_i18n:
+    en: "Aiming the West Timbered Spur C6 fire arc eastward across Cedar Flats Defile interlocks with East Timbered Spur fires across KZ 1, delivering flanking fire on southbound enemy formations."
+explanation_i18n:
+  en: "Interlocking paired C6 fire arcs from concealed flanking spurs dominate the Killing Zone with crossfire and preserve mutual support through barrel changes and stoppages (B-GL-300-001 para 765.7b)."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

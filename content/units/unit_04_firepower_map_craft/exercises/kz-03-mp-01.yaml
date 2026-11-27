@@ -1,0 +1,47 @@
+exercise_id: "kz-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.flocark_component_matching"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "flocark"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each FLOCARK component to the tactical deduction it produces during map terrain analysis."
+payload:
+  pairs:
+    - pair_id: "fl-canal"
+      left_i18n:
+        en: "C — Canalizing Ground"
+      right_i18n:
+        en: "Defiles, gorges, or obstacle-pinched flats that restrict enemy manoeuvre and concentrate targets for a KZ"
+    - pair_id: "fl-rating"
+      left_i18n:
+        en: "R — Rating of Approaches"
+      right_i18n:
+        en: "Ranking avenues by enemy force size supported and tactical likelihood (most likely vs. most dangerous)"
+    - pair_id: "fl-lanes"
+      left_i18n:
+        en: "L — Lanes"
+      right_i18n:
+        en: "Sub-corridors/mobility routes within an approach supporting platoon or vehicle movement"
+    - pair_id: "fl-kvg"
+      left_i18n:
+        en: "K — Key Terrain & Vital Ground"
+      right_i18n:
+        en: "Distinguishing ground giving marked advantage (KT) from the ONE decisive feature that must be retained/controlled (VG)"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "FLOCARK walks you from raw terrain Features and Lanes through Canalizing ground and Rated Approaches straight to Key Terrain and Vital Ground."
+asset_refs: []
+is_active: true

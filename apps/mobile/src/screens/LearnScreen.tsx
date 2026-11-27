@@ -119,7 +119,9 @@ export function LearnScreen() {
               <Text style={[styles.metaSmall, { color: palette.primary }]}>
                 {unit.bundled_in_binary
                   ? 'Bundled offline in binary (Unit 1 seed)'
-                  : 'MVP v1.0 module slot · Pack download stub'}
+                  : unit.release_phase === 'phase_2_v1_1'
+                    ? 'Phase 2 (v1.1) module pack · Interactive map stubs active'
+                    : 'MVP v1.0 module slot · Pack download stub'}
               </Text>
             </View>
 

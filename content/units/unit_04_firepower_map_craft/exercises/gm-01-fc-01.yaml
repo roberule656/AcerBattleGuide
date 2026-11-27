@@ -1,0 +1,48 @@
+exercise_id: "gm-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "gpmg.cone_beaten_zone_and_slope"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "gp-machine-gun-theory"
+  - "ballistics"
+doctrine_ref_ids:
+  - "b-gl-385-004"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published ballistic geometry stands unless DIN B-GL-385-004/PT-001 later contradicts)."
+prompt_i18n:
+  en: "Review Cone of Fire, Beaten Zone, First/Last Graze & Catch, and slope effects in GPMG theory."
+payload:
+  cards:
+    - card_id: "gm-cone"
+      front_i18n:
+        en: "Cone of Fire"
+      back_i18n:
+        en: "Group of slightly differing trajectories formed by rounds fired in a burst (due to vibration, ammo variation & atmosphere); vertical dispersion exceeds horizontal dispersion."
+    - card_id: "gm-beaten"
+      front_i18n:
+        en: "Beaten Zone & Range Effect"
+      back_i18n:
+        en: "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). Consult B-GL-385-004/PT-001 for range tables."
+    - card_id: "gm-slope"
+      front_i18n:
+        en: "Effect of Terrain Slope on the Beaten Zone"
+      back_i18n:
+        en: "Firing down a uniform slope matching trajectory ELONGATES the beaten zone (ideal); firing into rising ground or high-to-low across a valley SHORTENS the beaten zone."
+    - card_id: "gm-graze-catch"
+      front_i18n:
+        en: "First/Last Graze vs. First/Last Catch"
+      back_i18n:
+        en: "First/Last Graze = nearest and farthest ground impacts; First/Last Catch = nearest and farthest impacts against a standing target."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Always consult official B-GL-385-004/PT-001 tables for exact range-by-range beaten-zone dimensions."
+asset_refs: []
+is_active: true

@@ -1,0 +1,67 @@
+exercise_id: "u04-cap-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit04_capstone.map_trace_draw_kz_trigger_line"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 4
+skill_tags:
+  - "unit-04-capstone"
+  - "map-trace-draw"
+  - "map-traces"
+  - "killing-zones-vital-ground"
+doctrine_ref_ids:
+  - "b-gl-331-003"
+  - "b-gl-321-006"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08/V-09 cleared by MorganCameron on 2026-11-27: capstone BLACK Trigger / Open-Fire control line on neutral Sector Delta accepted)."
+prompt_i18n:
+  en: "Draw/select the BLACK Trigger / Open-Fire control line on Sector Delta to synchronize platoon engagement as enemy forces enter KZ 1."
+payload:
+  map_asset_id: "map_kz_sector_delta"
+  mission_directive_i18n:
+    en: "Enemy forces move south from Granite Gorge Bridge into Cedar Flats Defile (KZ 1). Plot the BLACK Trigger / Open-Fire Line across the northern entry lip of KZ 1 so the entire platoon opens surprise interlocking fire once the enemy lead element crosses inside effective ranges."
+  line_type: "phase_line"
+  colour_code: "black"
+  line_style: "solid"
+  label_tag: "TRIGGER LINE OAK"
+  candidate_traces:
+    - trace_id: "tr_trigger_kz1_lip"
+      label_i18n:
+        en: "BLACK solid East-West Trigger Line across the northern lip of Cedar Flats Defile (KZ 1 entry)"
+      waypoints:
+        - { x: 0.36, y: 0.50 }
+        - { x: 0.52, y: 0.50 }
+        - { x: 0.68, y: 0.50 }
+    - trace_id: "tr_trigger_north_border"
+      label_i18n:
+        en: "Trigger Line far north of Granite Gorge Bridge (fires prematurely before enemy commits to KZ 1)"
+      waypoints:
+        - { x: 0.30, y: 0.14 }
+        - { x: 0.70, y: 0.14 }
+    - trace_id: "tr_trigger_vertical_split"
+      label_i18n:
+        en: "North-South line bisecting KZ 1 parallel to the enemy axis of advance"
+      waypoints:
+        - { x: 0.52, y: 0.30 }
+        - { x: 0.52, y: 0.72 }
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.36, y: 0.50 }
+    - { x: 0.52, y: 0.50 }
+    - { x: 0.68, y: 0.50 }
+  buffer_radius: 0.08
+  require_direction_order: false
+  valid_trace_ids:
+    - "tr_trigger_kz1_lip"
+  model_callout_i18n:
+    en: "An East-West BLACK Trigger / Open-Fire Line across the entry lip of Cedar Flats Defile synchronizes surprise platoon fire once the enemy commits inside KZ 1."
+explanation_i18n:
+  en: "Trigger / Open-Fire Lines are BLACK linear control measures oriented perpendicular to the enemy's approach inside effective weapon range so all weapons open synchronized, surprise interlocking fire inside the Killing Zone."
+asset_refs:
+  - "map_kz_sector_delta"
+is_active: true

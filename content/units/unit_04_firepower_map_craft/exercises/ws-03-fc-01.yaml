@@ -1,0 +1,49 @@
+exercise_id: "ws-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.c6_gpmg_and_m203a1_specs"
+srs_profile: "numeric_fact"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "platoon-support"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-385-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001 figures stand unless DIN B-GL-385-004/PT-001 or M203A1 PAM later contradicts)."
+prompt_i18n:
+  en: "Review C6/C6A1 GPMG and M203A1 40 mm Grenade Launcher specifications and official PAM references."
+payload:
+  cards:
+    - card_id: "c6-cal-feed"
+      front_i18n:
+        en: "C6 / C6A1 Calibre, Feed Side & Weights"
+      back_i18n:
+        en: "7.62x51 mm NATO linked, LEFT-hand feed (dictates battle trench design), open bolt. Weight: 11.6 kg (C6) / 12.1 kg (C6A1)."
+    - card_id: "c6-ranges"
+      front_i18n:
+        en: "C6 / C6A1 Ranges & Cyclic vs. Tactical Rates"
+      back_i18n:
+        en: "900 m effective (canada.ca), 3,275 m max. Cyclic: 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1). Consult B-GL-385-004/PT-001 for light bipod vs. SF tripod range tables and slow/normal/rapid tactical burst rates."
+    - card_id: "m203-specs"
+      front_i18n:
+        en: "M203A1 40 mm Grenade Launcher Core Specs"
+      back_i18n:
+        en: "40x46 mm single-shot (HE/Smoke/Illum), ~1.36 kg unloaded launcher, 400 m max range (B-GL-382-001); ~150 m point / ~350 m area reference ranges (follow official M203A1 PAM for min arming distance)."
+    - card_id: "m203-tactical-role"
+      front_i18n:
+        en: "Why Pair M203A1 with Flat-Trajectory MGs?"
+      back_i18n:
+        en: "High-angle 40 mm grenades reach into dead ground (gullies, reverse slopes, ditches) that flat-trajectory C6/C9 bursts cannot engage."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Two classic exam/field pitfalls: the C6 feeds from the LEFT (affecting fire-trench bays and #2 gunner positioning), and mechanical cyclic rate (750-1,100 rpm) is NEVER a tactical rate of fire. Always defer to official B-GL-385-004/PT-001 and M203A1 PAM tables where specified."
+asset_refs: []
+is_active: true

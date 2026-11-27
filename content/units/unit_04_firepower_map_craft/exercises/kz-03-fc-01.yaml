@@ -1,0 +1,49 @@
+exercise_id: "kz-03-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "kz_vg.flocark_copped_and_four_steps"
+srs_profile: "visual_symbol"
+exercise_type: "flashcards"
+difficulty: 2
+skill_tags:
+  - "killing-zones-vital-ground"
+  - "flocark"
+  - "copped"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-321-006"
+  - "ca-army-equip"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review FLOCARK, COPPED, the 4 official B-GL-300-001 selection steps, and the 6 factors per enemy approach."
+payload:
+  cards:
+    - card_id: "flocark-def"
+      front_i18n:
+        en: "FLOCARK (canada.ca IPB Terrain Analysis)"
+      back_i18n:
+        en: "Features, Lanes, Objectives, Canalizing ground, Approaches, Rating of approaches (enemy size & likelihood), Key terrain–Vital ground."
+    - card_id: "copped-def"
+      front_i18n:
+        en: "COPPED (Detailed Map / Ground Analysis)"
+      back_i18n:
+        en: "Cover & Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance."
+    - card_id: "four-steps"
+      front_i18n:
+        en: "Four Official Selection Steps (B-GL-300-001 para 752.1b(3))"
+      back_i18n:
+        en: "(a) Identify obstacles (FEBA & approaches), (b) Determine, assess & rank approaches by likelihood, (c) Anticipate adversary objectives, (d) Identify obstacles in the Main Defence Area (MDA)."
+    - card_id: "six-factors"
+      front_i18n:
+        en: "Six Factors per Approach (B-GL-321-006 p. 60)"
+      back_i18n:
+        en: "1. Enemy force size per frontage, 2. Possible KZs, 3. Dominating positions, 4. Obstacles, 5. Observation positions, 6. Artillery targets (DF/FPF)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "Combining FLOCARK (approaches, canalizing ground, VG/KT) with COPPED and the 6 factors per approach turns raw contour lines into defensible Vital Ground and Killing Zone siting deductions."
+asset_refs: []
+is_active: true

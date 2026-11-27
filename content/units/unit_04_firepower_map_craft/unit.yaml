@@ -1,0 +1,12 @@
+unit_id: "unit_04_firepower_map_craft"
+order_index: 4
+title_i18n:
+  en: "Unit 4: Firepower & Tactical Map Craft"
+description_i18n:
+  en: "CAF infantry section & platoon weapon specs, C6 GPMG ballistics & fixed-line theory, tactical map traces, and Vital Ground / Key Terrain / Killing Zone siting."
+release_phase: "phase_2_v1_1"
+bundled_in_binary: false
+prerequisite_unit_ids:
+  - "unit_01_foundations_command_language"
+pack_id: "pack_unit_04"
+capstone_node_id: "node-unit04-capstone"

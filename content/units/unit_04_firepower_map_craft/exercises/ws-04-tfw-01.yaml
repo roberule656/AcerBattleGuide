@@ -1,0 +1,43 @@
+exercise_id: "ws-04-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.m72_calibre_and_backblast_safety"
+srs_profile: "numeric_fact"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "caf-weapon-stats"
+  - "anti-armour"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+  - "b-gl-385-009"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: M72 66 mm calibre confirmed and backblast discipline stands; consult official B-GL-385-009/PT-001 for exact danger zones)."
+prompt_i18n:
+  en: "Evaluate this safety-critical statement about CAF anti-armour weapons and select the correct doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "The M72A5-C1 is a 105 mm reloadable launcher that can be safely fired from an enclosed room without checking backblast clearance."
+  rationale_options:
+    - id: "rat_m72_66_backblast"
+      label_i18n:
+        en: "The M72A5-C1 is a 66 mm single-shot disposable HEAT weapon (105 mm is a known web typo), and both M72 and 84 mm Carl Gustaf require strict backblast clearance."
+    - id: "rat_m72_105_safe"
+      label_i18n:
+        en: "The M72A5-C1 is 105 mm and has no backblast danger zone because it is single-shot."
+    - id: "rat_only_cg_backblast"
+      label_i18n:
+        en: "Only the 84 mm Carl Gustaf has backblast; the M72 can be fired from any trench or enclosed room."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_m72_66_backblast"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE (safety-critical). The M72A5-C1 is a 66 mm single-shot disposable HEAT launcher (reject the canada.ca '105-mm' copy-paste error). Both the 66 mm M72 and 84 mm Carl Gustaf produce lethal backblast requiring strict clearance verification in trenches, woods, and FIBUA per official B-GL-385 PAMs."
+asset_refs: []
+is_active: true

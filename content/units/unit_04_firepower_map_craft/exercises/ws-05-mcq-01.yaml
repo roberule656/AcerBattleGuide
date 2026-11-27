@@ -1,0 +1,41 @@
+exercise_id: "ws-05-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "weapons.layered_range_depth_order"
+srs_profile: "tactical_scenario"
+exercise_type: "mcq"
+difficulty: 3
+skill_tags:
+  - "caf-weapon-stats"
+  - "fire-layering"
+doctrine_ref_ids:
+  - "ca-army-equip"
+  - "b-gl-382-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca effective ranges (V-07 cleared by MorganCameron on 2026-11-27)."
+prompt_i18n:
+  en: "Which sequence correctly layers CAF infantry direct-fire weapons from FARTHEST to CLOSEST official canada.ca effective range across a platoon Killing Zone?"
+payload:
+  options:
+    - id: "opt_layer_correct"
+      label_i18n:
+        en: "C6 GPMG (900 m) -> C9A2 LMG (600 m) -> C7A2 Rifle (550 m) -> C8A3 Carbine (300 m) -> M72A5-C1 (220 m)"
+    - id: "opt_layer_swap_c7_c9"
+      label_i18n:
+        en: "C9A2 LMG (900 m) -> C6 GPMG (600 m) -> C7A2 Rifle (400 m) -> M72A5-C1 (350 m) -> C8A3 Carbine (220 m)"
+    - id: "opt_layer_swap_c8_m72"
+      label_i18n:
+        en: "C6 GPMG (900 m) -> C7A2 Rifle (600 m) -> C9A2 LMG (550 m) -> M72A5-C1 (300 m) -> C8A3 Carbine (220 m)"
+    - id: "opt_layer_all_300"
+      label_i18n:
+        en: "C7A2 (300 m) -> C8A3 (300 m) -> C9A2 (300 m) -> M72A5-C1 (220 m) -> C6 GPMG (200 m)"
+grading_rubric:
+  correct_option_id: "opt_layer_correct"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Official canada.ca effective ranges layer cleanly in depth: C6/C6A1 (900 m) -> C9A2 (600 m) -> C7A2 (550 m) -> C8A3 (300 m) -> M72A5-C1 (220 m), backed by 84 mm Carl Gustaf, M203A1, 60 mm mortar, and C13 close-in."
+asset_refs: []
+is_active: true
