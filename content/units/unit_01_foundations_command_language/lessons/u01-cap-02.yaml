@@ -13,9 +13,6 @@ exercise_ids:
   - "u01-cap-ssd-01"
   - "u01-cap-map-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-    - "V-03"
-    - "V-04"
-  notes: "Tests confirmed Unit 1 apply rules; inherits Unit 1 SME gates V-02, V-03, V-04."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02, V-03, V-04 cleared by MorganCameron)."

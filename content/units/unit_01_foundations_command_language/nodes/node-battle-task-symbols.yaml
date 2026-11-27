@@ -17,6 +17,5 @@ max_mastery_level: 3
 is_deprecated: false
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-04"
-  notes: "Core B-GL-331-003/FP-001 definitions confirmed; V-04 tracks post-2008 APP-6(C)/(D) weapon modifier ticks and task verb additions."
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron on 2026-11-27 against B-GL-331-003/FP-001 & B-GL-331-002/FP-001)."

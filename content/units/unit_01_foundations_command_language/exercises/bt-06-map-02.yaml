@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-002"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Rotated map_identify exercise on synthetic plate map_starter_sector_alpha; V-04 tracks APP-6(C)/(D) graphic symbols."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
 prompt_i18n:
   en: "Tap the feature on Sector Alpha that matches a SECURE tasking to preserve a vital crossing intact."
 payload:

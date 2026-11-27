@@ -14,7 +14,6 @@ exercise_ids:
   - "rp-02-tfw-01"
   - "rp-02-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-03"
-  notes: "Core ACP 125(G) prowords confirmed; V-03 checks CAF-local radio-check phrasing (GOOD AND READABLE vs LOUD AND CLEAR)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) (V-03 cleared by MorganCameron)."

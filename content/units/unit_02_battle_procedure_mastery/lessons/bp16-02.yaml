@@ -4,9 +4,9 @@ order_index: 2
 mode: "memorize"
 srs_profile: "procedural_sequence"
 title_i18n:
-  en: "Steps 5-8: Mission Analysis, Wng O & Detailed Estimates"
+  en: "Steps 5-8: Initial Wng O, Detailed Estimates & Recce Plan"
 doctrine_card_i18n:
-  en: "Steps 5-8: 5. Mission Analysis (2-up intent, 1-up CONOPS, assigned/implied/essential tasks, constraints/freedoms, restated mission), 6. Issue Warning Order (Initial Wng O for concurrent prep), 7. Detailed Time (full reverse-planning schedule), 8. Detailed Map & Outline Plan using COPPED (Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance)."
+  en: "Per B-GL-300-001/FP-001 Fig 6-12, Steps 5-8 are: 5. Issue Initial Warning Order (enables subordinate concurrent prep), 6. Make a Detailed Time Estimate (full reverse-planning schedule), 7. Conduct Detailed Map Study and Prepare an Outline Plan using COPPED (Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance), and 8. Prepare a Reconnaissance (Recce) Plan."
 estimated_minutes: 3
 min_accuracy_pct: 95
 exercise_ids:
@@ -15,4 +15,4 @@ exercise_ids:
 verification:
   status: "confirmed"
   gate_ids: []
-  notes: "Confirmed across B-GL-300-001/FP-001, B-GL-309-003/FT-001, and 2021 Line of Sight."
+  notes: "Aligned with canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."

@@ -20,9 +20,6 @@ xp_reward: 40
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-    - "V-03"
-    - "V-04"
-  notes: "Capstone exercises authored from confirmed Unit 1 doctrine; inherits Unit 1 SME gates V-02, V-03, V-04."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02, V-03, V-04 cleared by MorganCameron on 2026-11-27; hand-signal SVG art still pending production from annex plates)."

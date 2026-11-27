@@ -14,9 +14,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-04"
-  notes: "Uses synthetic training terrain plate map_starter_sector_alpha (zero real base imagery)."
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
 prompt_i18n:
   en: "Tap the feature on Sector Alpha that matches the commander's SEIZE tasking."
 payload:

@@ -1,6 +1,6 @@
 exercise_id: "bp16-06-tfw-01"
-content_version: 1
-change_severity: "typo"
+content_version: 2
+change_severity: "doctrine_update"
 concept_key: "bp16.implied_tasks_vs_routine_sops"
 srs_profile: "tactical_scenario"
 exercise_type: "true_false_why"
@@ -18,7 +18,7 @@ prompt_i18n:
   en: "Evaluate this Mission Analysis habit and choose the correct doctrinal rationale."
 payload:
   statement_i18n:
-    en: "During Step 5 (Mission Analysis), a commander should record routine SOP actions such as sending scheduled SITREPs and routine refuelling as 'implied tasks'."
+    en: "During Fig 6-12 Step 4 (Conduct Mission Analysis), a commander should record routine SOP actions such as sending scheduled SITREPs and routine refuelling as 'implied tasks'."
   rationale_options:
     - id: "rat_not_implied"
       label_i18n:

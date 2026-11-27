@@ -13,8 +13,6 @@ exercise_ids:
   - "u02-cap-mp-01"
   - "u02-cap-os-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-01"
-    - "V-05"
-  notes: "Tests confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron)."

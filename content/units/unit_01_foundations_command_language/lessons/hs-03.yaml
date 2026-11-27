@@ -13,7 +13,6 @@ exercise_ids:
   - "hs-03-fc-01"
   - "hs-03-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-  notes: "Dismounted role/obstacle/night text confirmed from B-GL-392-004/FP-001; B-GL-309-003 Annex B mounted plates and current night/IR/tactile SOPs pending V-02."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from Annex A/B plates still pending)."

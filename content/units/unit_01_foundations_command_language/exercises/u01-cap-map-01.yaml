@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-002"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Synthetic training plate map_starter_sector_alpha; inherits Unit 1 V-04 graphic check."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
 prompt_i18n:
   en: "Tap the feature on Sector Alpha that matches an OCCUPY tasking."
 payload:

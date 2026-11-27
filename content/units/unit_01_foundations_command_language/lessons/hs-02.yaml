@@ -13,7 +13,6 @@ exercise_ids:
   - "hs-02-fc-01"
   - "hs-02-mp-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-  notes: "Fig 4-13 formation/movement gestures confirmed in text; V-02 requires verifying B-GL-309-003/FT-001 Annex A posture plates (Loose File, Spread Out, Close Up, Advance, Turn About) before final SVG artwork."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from B-GL-309-003/FT-001 Annex A & B-GL-392-004 Fig 4-13 plates still pending)."

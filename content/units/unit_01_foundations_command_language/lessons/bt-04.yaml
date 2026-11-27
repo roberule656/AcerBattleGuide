@@ -13,7 +13,6 @@ exercise_ids:
   - "bt-04-fc-01"
   - "bt-04-mp-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Definitions confirmed from B-GL-331-003/FP-001 pp. 35-39; V-04 checks post-2008 APP-6(C)/(D) graphic arrow/verb deltas."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."

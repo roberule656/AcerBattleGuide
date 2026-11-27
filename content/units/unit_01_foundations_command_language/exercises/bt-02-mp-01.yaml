@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Core B-GL-331-003/FP-001 rules confirmed; APP-6(C)/(D) graphic delta check pending V-04."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
 prompt_i18n:
   en: "Match each tactical map graphic rule to its B-GL-331-003/FP-001 convention."
 payload:

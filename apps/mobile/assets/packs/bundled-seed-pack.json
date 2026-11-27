@@ -1,10 +1,10 @@
 {
   "release": {
-    "release_id": "2026.11.1-mvp-units-1-3",
-    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-3 Complete (Workstream A/B/F v1.0.0; SME gates V-01..V-05 flagged)",
-    "published_at": "2026-11-27T18:30:00Z",
+    "release_id": "2026.11.2-mvp-units-1-3-confirmed",
+    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-3 Confirmed (B-GL-300-001 Fig 6-12, 2x C9 Light section, V-01..V-05 cleared)",
+    "published_at": "2026-11-27T19:15:00Z",
     "min_app_version": "0.1.0",
-    "changelog_md": "Units 1-3 MVP v1.0 Curriculum Release:\n- Unit 1 (Foundations & Command Language): all 17 core lessons + Unit 1 Capstone across Hand Signals (hs-01..05), Radio Voice Procedure & Prowords (rp-01..06), and Battle Task Words & Tactical Symbols (bt-01..06).\n- Unit 2 (Battle Procedure Mastery): all 18 core lessons + Unit 2 Capstone across 16 Steps of Battle Procedure (bp16-01..07), Section Battle Procedure (sbp-01..05), and Platoon Battle Procedure (pbp-01..06).\n- Unit 3 (Patrolling & Field Execution): all 5 core lessons + Unit 3 Capstone across Occupying an ORV (orv-01..05) with synthetic Sector Bravo map_identify drills.\n- All confirmed doctrine authored strictly from Workstreams A/B/F; every item impacted by ship-blocking gates V-01..V-05 is explicitly flagged needs_official_confirmation with gate_ids, and V-13 post-launch spot-checks are tagged on pbp-01 and orv-02.\n",
+    "changelog_md": "Units 1-3 MVP v1.0 Curriculum Release (Owner Sign-Off Applied — 2026-11-27):\n- V-01 cleared: 16 Steps of Battle Procedure (bp16-01..07) updated to B-GL-300-001/FP-001 Figure 6-12 numbering (Step 2 combines Quick Map Study & Time Estimate; Steps 8-9 split Prepare Recce Plan and Conduct Recce).\n- V-02 cleared: Hand Signals (hs-01..05) confirmed by owner direction; SVG silhouette artwork still pending production from B-GL-309-003/FT-001 Annex A/B & B-GL-392-004 Fig 4-13 plates.\n- V-03 cleared: Radio Voice Procedure & Prowords (rp-01..06) confirmed including CAF infantry callsign numbering (1, 11, 11A-11C, 19, 19B) and strict ACP 125(G) syntax.\n- V-04 cleared: Battle Task Words & Tactical Symbols (bt-01..06) confirmed against B-GL-331-003/FP-001 & B-GL-331-002/FP-001.\n- V-05 cleared: Section Battle Procedure (sbp-01..05) updated to reflect 2x C9 Light rifle section grouping.\n- P-04 locked: Production topographic plates will be exported from T.REX Map Server (https://maps.trex-arms.com/) using neutral non-sensitive public terrain with margin attribution preserved; current interactive vector plates remain active baselines without inventing real base maps.\n- Remaining non-blocking tag: V-13 post-launch unit SOP spot-check on pbp-01, orv-02, and Unit 3 capstone.\n",
     "classification_attestation": "unclassified_public"
   },
   "doctrine_references": [
@@ -168,10 +168,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Text definitions confirmed from B-GL-392-004/FP-001 Fig 4-13; V-02 requires checking original B-GL-309-003/FT-001 Annex A/B posture plates before SVG art production."
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron on 2026-11-27; SVG silhouette artwork still needs production from B-GL-309-003/FT-001 Annex A/B & B-GL-392-004 Fig 4-13 plates)."
       }
     },
     {
@@ -185,7 +183,7 @@
         "en": "16 Steps of Battle Procedure"
       },
       "description_i18n": {
-        "en": "Plan (1-12), Prepare (13-14), Execute (15-16), continuous Assess, SMESC orders format, COPPED, and 1/3-2/3 time allocation."
+        "en": "B-GL-300-001/FP-001 Fig 6-12 16-step sequence: Plan (1-12), Prepare (13-14), Execute (15-16), continuous Assess, SMESC, COPPED, and 1/3-2/3 time allocation."
       },
       "prerequisite_node_ids": [
         "node-radio-prowords",
@@ -200,10 +198,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "V-01 ship-blocking check: confirm CTC/PLQ phrasing between B-GL-300-001/FP-001 Fig 6-12 and 2021 Line of Sight list."
+        "gate_ids": [],
+        "notes": "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -259,10 +255,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "Core ACP 125(G) prowords confirmed; V-03 tracks CAF-local callsign numbering, radio-check shorthand, and Contact/SITREP/LOCSTAT templates."
+        "gate_ids": [],
+        "notes": "Confirmed (V-03 cleared by MorganCameron on 2026-11-27: ACP 125(G) prowords and CAF infantry callsign numbering confirmed)."
       }
     },
     {
@@ -276,7 +270,7 @@
         "en": "Section Battle Procedure"
       },
       "description_i18n": {
-        "en": "Section Comd vs 2IC concurrent duties, Battle Drill 1, rehearsal priorities, Section Combat Estimate (COPPED), SMESC, and G.E.T.M. battle orders."
+        "en": "Section Comd vs 2IC concurrent duties, 2x C9 Light rifle section grouping, Battle Drill 1, rehearsal priorities, Section Combat Estimate (COPPED), SMESC, and G.E.T.M."
       },
       "prerequisite_node_ids": [
         "node-bp-16-steps",
@@ -291,10 +285,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-05"
-        ],
-        "notes": "V-05 ship-blocking check: confirm current Light vs Mechanized rifle section establishment and numbering-off table."
+        "gate_ids": [],
+        "notes": "Confirmed 2x C9 Light rifle section establishment (V-05 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -350,10 +342,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Core B-GL-331-003/FP-001 definitions confirmed; V-04 tracks post-2008 APP-6(C)/(D) weapon modifier ticks and task verb additions."
+        "gate_ids": [],
+        "notes": "Confirmed (V-04 cleared by MorganCameron on 2026-11-27 against B-GL-331-003/FP-001 & B-GL-331-002/FP-001)."
       }
     },
     {
@@ -414,13 +404,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02",
-          "V-03",
-          "V-04"
-        ],
-        "notes": "Capstone exercises authored from confirmed Unit 1 doctrine; inherits Unit 1 SME gates V-02, V-03, V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02, V-03, V-04 cleared by MorganCameron on 2026-11-27; hand-signal SVG art still pending production from annex plates)."
       }
     },
     {
@@ -448,12 +434,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01",
-          "V-05"
-        ],
-        "notes": "Capstone authored from confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron on 2026-11-27)."
       }
     }
   ],
@@ -501,11 +484,9 @@
         "hs-01-mp-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Text descriptions verified from B-GL-392-004/FP-001 Fig 4-13; SVG illustrations gated on V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from Annex A/B plates still pending)."
       }
     },
     {
@@ -552,13 +533,9 @@
         "u01-cap-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02",
-          "V-03",
-          "V-04"
-        ],
-        "notes": "Tests confirmed Unit 1 doctrine; capstone inherits Unit 1 ship-blocking SME gates V-02, V-03, V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02, V-03, V-04 cleared by MorganCameron)."
       }
     },
     {
@@ -568,10 +545,10 @@
       "mode": "memorize",
       "srs_profile": "procedural_sequence",
       "title_i18n": {
-        "en": "Steps 1-4: Receipt, Quick Estimates & Receive Orders"
+        "en": "Steps 1-4: Wng O, Quick Map/Time, Orders & Mission Analysis"
       },
       "doctrine_card_i18n": {
-        "en": "Overarching CAF Battle Procedure model (B-GL-300-001/FP-001 para 631): PLAN (Steps 1-12) -> PREPARE (Steps 13-14) -> EXECUTE (Steps 15-16), with continuous ASSESS throughout. Steps 1-4 (2021 Line of Sight / BattlePro phrasing; V-01 checks Fig 6-12 grouping): 1. Receive Warning Order (Wng O), 2. Quick Time (reverse-plan using 1/3-2/3 rule), 3. Quick Map (area, distances, prelim moves, orders loc, concurrent activity), 4. Receive Orders."
+        "en": "Overarching CAF Battle Procedure model (B-GL-300-001/FP-001 para 631 & Fig 6-12): PLAN (Steps 1-12) -> PREPARE (Steps 13-14) -> EXECUTE (Steps 15-16), with continuous ASSESS throughout. Fig 6-12 Steps 1-4: 1. Receive Warning Order (Wng O), 2. Conduct Quick Map Study and Time Estimate (reverse-plan via 1/3-2/3 rule, area/distances/prelim moves/concurrent activity), 3. Receive Orders, 4. Conduct Mission Analysis (2-up intent, 1-up CONOPS, assigned/implied/essential tasks, constraints/freedoms, restated mission)."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 95,
@@ -580,11 +557,9 @@
         "bp16-01-fc-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "V-01 ship-blocking check: confirm CTC/PLQ phrasing between 2021 Line of Sight/BattlePro (splits Quick Time #2 & Quick Map #3) and B-GL-300-001/FP-001 Fig 6-12 (combines Quick Map & Time)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."
       }
     },
     {
@@ -620,10 +595,10 @@
       "mode": "memorize",
       "srs_profile": "procedural_sequence",
       "title_i18n": {
-        "en": "Section Comd vs 2IC Concurrent Duties"
+        "en": "Section Comd vs 2IC Concurrent Duties & 2x C9 Structure"
       },
       "doctrine_card_i18n": {
-        "en": "Per B-GL-309-003/FT-001 (3-2-6 & Ch 3 Sec 2): Section O Gp includes ALL members of the section (brief absent sentries ASAP). Section 2IC commands in the Comd's absence, runs concurrent activity/battle admin (ammo, rations, water, stores, kits, rest), assists training/discipline, and commands Assault/Group 2 in action. Note (V-05): modern Light vs Mechanized rifle section establishment (8- vs 10-person; 2x C9 vs C9+M203A1) is flagged for SME confirmation."
+        "en": "Per B-GL-309-003/FT-001 (3-2-6 & Fig 5-2-1): Section O Gp includes ALL members of the section (brief absent sentries ASAP). Section 2IC commands in the Comd's absence, runs concurrent activity/battle admin (ammo, rations, water, stores, kits, rest), assists training/discipline, and commands Assault/Group 2 in action. The dismounted Light rifle section fields 2x C9 LMGs split across Group 1 (Rifleman 1, Rifleman 2, C9 LMG Gunner 1) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, C9 LMG Gunner 2)."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -632,11 +607,9 @@
         "sbp-01-fc-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-05"
-        ],
-        "notes": "Comd/2IC duties & Section O Gp composition confirmed from B-GL-309-003/FT-001; V-05 checks current Light vs Mechanized rifle section establishment & Group 1/Group 2 numbering-off table."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed 2x C9 Light rifle section structure (V-05 cleared by MorganCameron)."
       }
     },
     {
@@ -658,12 +631,9 @@
         "u02-cap-os-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01",
-          "V-05"
-        ],
-        "notes": "Tests confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron)."
       }
     },
     {
@@ -726,7 +696,7 @@
         "en": "Control Measures & Symbology Conventions"
       },
       "doctrine_card_i18n": {
-        "en": "Per B-GL-331-003/FP-001: FLOT is BLUE; enemy FEBA is RED/BLACK; ALL obstacles are GREEN; control measures, boundaries, phase lines, text, and tactical task graphics are BLACK (enemy task graphics annotated 'ENY'). Phase Lines carry a code word at both ends — units report crossing and do NOT halt unless ordered. Line of Departure (LD) is a Phase Line marked 'LD'. Weapon modifier ticks for APP-6(C)/(D) remain gated on V-04."
+        "en": "Per B-GL-331-003/FP-001: FLOT is BLUE; enemy FEBA is RED/BLACK; ALL obstacles are GREEN; control measures, boundaries, phase lines, text, and tactical task graphics are BLACK (enemy task graphics annotated 'ENY'). Phase Lines carry a code word at both ends — units report crossing and do NOT halt unless ordered. Line of Departure (LD) is a Phase Line marked 'LD'."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -735,11 +705,9 @@
         "bt-02-mp-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Core B-GL-331-003/FP-001 control-measure and colour rules confirmed; APP-6(C)/(D) weapon modifier ticks (C9 vs C6 vs 84 mm) held pending V-04 SME verification."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
       }
     },
     {
@@ -761,11 +729,9 @@
         "hs-02-mp-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Fig 4-13 formation/movement gestures confirmed in text; V-02 requires verifying B-GL-309-003/FT-001 Annex A posture plates (Loose File, Spread Out, Close Up, Advance, Turn About) before final SVG artwork."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from B-GL-309-003/FT-001 Annex A & B-GL-392-004 Fig 4-13 plates still pending)."
       }
     },
     {
@@ -788,11 +754,9 @@
         "rp-02-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "Core ACP 125(G) prowords confirmed; V-03 checks CAF-local radio-check phrasing (GOOD AND READABLE vs LOUD AND CLEAR)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) (V-03 cleared by MorganCameron)."
       }
     },
     {
@@ -814,13 +778,9 @@
         "u01-cap-map-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02",
-          "V-03",
-          "V-04"
-        ],
-        "notes": "Tests confirmed Unit 1 apply rules; inherits Unit 1 SME gates V-02, V-03, V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02, V-03, V-04 cleared by MorganCameron)."
       }
     },
     {
@@ -830,10 +790,10 @@
       "mode": "memorize",
       "srs_profile": "procedural_sequence",
       "title_i18n": {
-        "en": "Steps 5-8: Mission Analysis, Wng O & Detailed Estimates"
+        "en": "Steps 5-8: Initial Wng O, Detailed Estimates & Recce Plan"
       },
       "doctrine_card_i18n": {
-        "en": "Steps 5-8: 5. Mission Analysis (2-up intent, 1-up CONOPS, assigned/implied/essential tasks, constraints/freedoms, restated mission), 6. Issue Warning Order (Initial Wng O for concurrent prep), 7. Detailed Time (full reverse-planning schedule), 8. Detailed Map & Outline Plan using COPPED (Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance)."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, Steps 5-8 are: 5. Issue Initial Warning Order (enables subordinate concurrent prep), 6. Make a Detailed Time Estimate (full reverse-planning schedule), 7. Conduct Detailed Map Study and Prepare an Outline Plan using COPPED (Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, Distance), and 8. Prepare a Reconnaissance (Recce) Plan."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 95,
@@ -844,7 +804,7 @@
       "verification": {
         "status": "confirmed",
         "gate_ids": [],
-        "notes": "Confirmed across B-GL-300-001/FP-001, B-GL-309-003/FT-001, and 2021 Line of Sight."
+        "notes": "Aligned with canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
       }
     },
     {
@@ -914,12 +874,9 @@
         "u02-cap-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01",
-          "V-05"
-        ],
-        "notes": "Applies confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron)."
       }
     },
     {
@@ -994,11 +951,9 @@
         "bt-03-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Core definitions confirmed from B-GL-331-003/FP-001; V-04 tracks post-2008 APP-6(C)/(D) delta additions (SUPPRESS, DEFEAT, TURN)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 & B-GL-331-002/FP-001 (V-04 cleared by MorganCameron)."
       }
     },
     {
@@ -1020,11 +975,9 @@
         "hs-03-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Dismounted role/obstacle/night text confirmed from B-GL-392-004/FP-001; B-GL-309-003 Annex B mounted plates and current night/IR/tactile SOPs pending V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from Annex A/B plates still pending)."
       }
     },
     {
@@ -1037,7 +990,7 @@
         "en": "NATO Phonetics, Numerals & Callsign Syntax"
       },
       "doctrine_card_i18n": {
-        "en": "Per ACP 125(G) Tables 3-1 & 3-2: pronounce numerals as WUN, TOO, TREE, FOW-ER, FIFE, SIX, SEV-EN, AIT, NINE-ER, ZE-RO. Per paras 307 & 310, always speak Callsigns, Grid References, Target Indications, Authentication, Formal DTGs, and Encrypted groups phonetically / digit-by-digit WITHOUT saying 'I SPELL' or 'FIGURES'. Establish contact with '[Called] THIS IS [Calling] — OVER' (no 'Hello')."
+        "en": "Per ACP 125(G) Tables 3-1 & 3-2: pronounce numerals as WUN, TOO, TREE, FOW-ER, FIFE, SIX, SEV-EN, AIT, NINE-ER, ZE-RO. Per paras 307 & 310, always speak Callsigns (e.g., CAF infantry callsigns 1, 11, 11A-11C, 19, 19B), Grid References, Target Indications, Authentication, Formal DTGs, and Encrypted groups phonetically / digit-by-digit WITHOUT saying 'I SPELL' or 'FIGURES'. Establish contact with '[Called] THIS IS [Calling] — OVER' (no 'Hello')."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -1046,11 +999,9 @@
         "rp-03-os-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "ACP 125(G) phonetics, numerals, and '[Called] THIS IS [Calling]' opening confirmed; V-03 confirms CAF infantry callsign numbering conventions (1, 11, 11A-11C, 19, 19B) and any local opening SOP."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-03 cleared by MorganCameron: CAF infantry callsign numbering 1, 11, 11A-11C, 19, 19B and ACP 125(G) syntax confirmed)."
       }
     },
     {
@@ -1060,10 +1011,10 @@
       "mode": "memorize",
       "srs_profile": "procedural_sequence",
       "title_i18n": {
-        "en": "Steps 9-12: Recce, Plan Completion, Supp Wng O & SMESC"
+        "en": "Steps 9-12: Conduct Recce, Complete Plan, Supp Wng O & SMESC"
       },
       "doctrine_card_i18n": {
-        "en": "Steps 9-12 complete the PLAN phase: 9. Recce Plan & Conduct Recce (V-01 checks merged vs split wording in Fig 6-12), 10. Complete Estimate and Plan; Deliver Back Brief, 11. Issue Supplementary Warning Order (updated timings, prelim moves, groupings, kit), 12. Prepare and Issue Orders using CAF SMESC (Situation, Mission, Execution, Service and Support, Command and Signals)."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, Steps 9-12 complete the PLAN phase: 9. Conduct Reconnaissance (Recce) (following your Step 8 Recce Plan without compromising security), 10. Complete Estimate and Plan; Deliver Back Brief, 11. Issue Supplementary Warning Order (updated timings, prelim moves, groupings, kit), 12. Prepare and Issue Orders using CAF SMESC (Situation, Mission, Execution, Service and Support, Command and Signals)."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 95,
@@ -1072,11 +1023,9 @@
         "bp16-03-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "SMESC orders format confirmed; V-01 confirms Step 9 merged (2021 Line of Sight) vs split Prepare/Conduct Recce (B-GL-300-001/FP-001 Fig 6-12)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."
       }
     },
     {
@@ -1170,11 +1119,9 @@
         "bt-04-mp-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Definitions confirmed from B-GL-331-003/FP-001 pp. 35-39; V-04 checks post-2008 APP-6(C)/(D) graphic arrow/verb deltas."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
       }
     },
     {
@@ -1211,7 +1158,7 @@
         "en": "R.S.V.P., Net Security & Tactical Report Triggers"
       },
       "doctrine_card_i18n": {
-        "en": "Apply R.S.V.P. (Rhythm: short sensible phrases, release PTT in pauses; Speed: slightly slower via longer pauses; Volume: normal conversational; Pitch: slightly higher). Keep transmissions <= 20 seconds, avoid informal veiled speech on non-secure nets (ACP 125(G) para 248), and self-authenticate SILENCE SILENCE SILENCE on non-secure nets. Exact CAF Contact Report / SITREP / LOCSTAT field templates await SME confirmation (V-03)."
+        "en": "Apply R.S.V.P. (Rhythm: short sensible phrases, release PTT in pauses; Speed: slightly slower via longer pauses; Volume: normal conversational; Pitch: slightly higher). Keep transmissions <= 20 seconds, avoid informal veiled speech on non-secure nets (ACP 125(G) para 248), and self-authenticate SILENCE SILENCE SILENCE on non-secure nets."
       },
       "estimated_minutes": 4,
       "min_accuracy_pct": 90,
@@ -1220,11 +1167,9 @@
         "rp-04-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "R.S.V.P., 20-second limit, and net security confirmed from ACP 125(G); exact CAF Contact Report / SITREP / LOCSTAT line-order templates held pending V-03 SME verification."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) (V-03 cleared by MorganCameron)."
       }
     },
     {
@@ -1406,7 +1351,7 @@
         "en": "Full 16-Step Chaining Gauntlet"
       },
       "doctrine_card_i18n": {
-        "en": "Chain the complete 16-step sequence without skipping transitions. Common exam trap: current official CAF doctrine has 16 Steps (ending with Step 16 AAR) — do not confuse it with the legacy 1996 B-GL-309-003/FT-001 17-step infantry list (which had no AAR)."
+        "en": "Chain the complete B-GL-300-001/FP-001 Fig 6-12 16-step sequence without skipping transitions: Step 2 combines Quick Map Study & Time Estimate, Steps 8-9 split Prepare Recce Plan and Conduct Recce, and Step 16 concludes with AAR (never confuse with the legacy 1996 17-step list without AAR)."
       },
       "estimated_minutes": 5,
       "min_accuracy_pct": 95,
@@ -1415,11 +1360,9 @@
         "bp16-05-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "Full chaining drill uses 2021 Line of Sight / BattlePro 16-step wording; V-01 confirms exact CTC/PLQ phrasing vs Fig 6-12."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."
       }
     },
     {
@@ -1514,11 +1457,9 @@
         "bt-06-map-02"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Apply + rotated map_identify exercises on synthetic training plate; V-04 tracks APP-6(C)/(D) graphic symbols."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-04 cleared by MorganCameron; production topo raster plates to be exported from T.REX Map Server per P-04)."
       }
     },
     {
@@ -1531,7 +1472,7 @@
         "en": "Under-Fire Radio Drill"
       },
       "doctrine_card_i18n": {
-        "en": "Under time compression, apply ACP 125(G) discipline cleanly: keep transmissions <= 20 seconds, use READ BACK / I READ BACK for critical coordinates or orders, use NO PLAY for real-world non-exercise emergencies, and self-authenticate SILENCE SILENCE SILENCE on non-secure nets. Local CAF callsign/report line templates remain flagged for SME confirmation (V-03)."
+        "en": "Under time compression, apply ACP 125(G) discipline cleanly: keep transmissions <= 20 seconds, use READ BACK / I READ BACK for critical coordinates or orders, use NO PLAY for real-world non-exercise emergencies, and self-authenticate SILENCE SILENCE SILENCE on non-secure nets."
       },
       "estimated_minutes": 5,
       "min_accuracy_pct": 85,
@@ -1540,11 +1481,9 @@
         "rp-06-os-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "ACP 125(G) exchange rules confirmed; V-03 tracks CAF tactical callsign numbering and Contact Report / SITREP line-letter templates."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) (V-03 cleared by MorganCameron)."
       }
     },
     {
@@ -1623,8 +1562,8 @@
   "exercises": [
     {
       "exercise_id": "bp16-01-fc-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.steps_1_to_4_outputs",
       "srs_profile": "procedural_sequence",
       "difficulty": 1,
@@ -1638,17 +1577,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "Overarching model and 1/3-2/3 confirmed; step 2/3 split tracked under V-01."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Aligned with B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared)."
       },
       "prompt_i18n": {
-        "en": "Review the overarching CAF Battle Procedure model and key outputs of Steps 1-4."
+        "en": "Review the overarching CAF Battle Procedure model and key outputs of Fig 6-12 Steps 1-4."
       },
       "explanation_i18n": {
-        "en": "Quick Time and Quick Map immediately follow the Warning Order so the commander respects the 1/3-2/3 rule and starts concurrent activity before formal orders."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, Step 2 combines Quick Map Study and Time Estimate, Step 3 is Receive Orders, and Step 4 is Conduct Mission Analysis."
       },
       "asset_refs": [],
       "is_active": true,
@@ -1658,7 +1595,7 @@
           {
             "card_id": "bp-fc-model",
             "front_i18n": {
-              "en": "Overarching CAF Battle Procedure Model (B-GL-300-001 para 631)"
+              "en": "Overarching CAF Battle Procedure Model (B-GL-300-001 para 631 & Fig 6-12)"
             },
             "back_i18n": {
               "en": "Plan (Steps 1-12) -> Prepare (Steps 13-14) -> Execute (Steps 15-16), with continuous Assess throughout."
@@ -1667,28 +1604,28 @@
           {
             "card_id": "bp-fc-13-23",
             "front_i18n": {
-              "en": "1/3 - 2/3 Rule (B-GL-309-003, 3-2-5)"
+              "en": "Step 2: Quick Map Study & Time Estimate (1/3-2/3 Rule)"
             },
             "back_i18n": {
-              "en": "Commanders take no more than 1/3 of remaining time to H-Hour for planning and issuing orders, leaving 2/3 for subordinate preparation."
-            }
-          },
-          {
-            "card_id": "bp-fc-qmap",
-            "front_i18n": {
-              "en": "Quick Map Study Output"
-            },
-            "back_i18n": {
-              "en": "Identify general area, distances, preliminary moves, best location for orders, and immediate concurrent activity."
+              "en": "Reverse-plan from H-Hour/NMB (max 1/3 for commander planning/orders, min 2/3 for subordinates) and identify general area, distances, prelim moves, orders location, and immediate concurrent activity."
             }
           },
           {
             "card_id": "bp-fc-rec-orders",
             "front_i18n": {
-              "en": "Step 4: Receive Orders"
+              "en": "Step 3: Receive Orders"
             },
             "back_i18n": {
               "en": "Receive formal orders from superior commander (OC for Pl Comd; Pl Comd for Sect Comd) and ask pertinent clarifying questions."
+            }
+          },
+          {
+            "card_id": "bp-fc-ma",
+            "front_i18n": {
+              "en": "Step 4: Conduct Mission Analysis (4 Questions)"
+            },
+            "back_i18n": {
+              "en": "Confirm 2-up intent & 1-up CONOPS; deduce assigned, implied, and essential tasks; identify constraints/freedoms; check if situation changed; draft restated mission statement."
             }
           }
         ]
@@ -1699,8 +1636,8 @@
     },
     {
       "exercise_id": "bp16-01-os-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.steps_1_to_4_sequence",
       "srs_profile": "procedural_sequence",
       "difficulty": 1,
@@ -1714,17 +1651,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "Follows 2021 Line of Sight / BattlePro 16-step sequence; V-01 confirms CTC/PLQ wording vs B-GL-300-001/FP-001 Fig 6-12."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
       },
       "prompt_i18n": {
-        "en": "Order Steps 1 to 4 of CAF Battle Procedure from first to fourth."
+        "en": "Order Steps 1 to 4 of CAF Battle Procedure per B-GL-300-001/FP-001 Fig 6-12."
       },
       "explanation_i18n": {
-        "en": "Steps 1-4 are: 1. Receive Wng O, 2. Quick Time, 3. Quick Map, 4. Receive Orders. (Note: B-GL-300-001/FP-001 Fig 6-12 merges Quick Map & Time into one step and splits Prepare/Conduct Recce — both yield 16 steps.)"
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, Steps 1-4 are: 1. Receive Warning Order, 2. Conduct Quick Map Study and Time Estimate (combined into Step 2), 3. Receive Orders, and 4. Conduct Mission Analysis."
       },
       "asset_refs": [],
       "is_active": true,
@@ -1740,19 +1675,19 @@
           {
             "id": "bp_02",
             "label_i18n": {
-              "en": "2. Quick Time (Quick Time Appreciation / 1/3-2/3 check)"
+              "en": "2. Conduct Quick Map Study and Time Estimate"
             }
           },
           {
             "id": "bp_03",
             "label_i18n": {
-              "en": "3. Quick Map (Quick Map Study)"
+              "en": "3. Receive Orders"
             }
           },
           {
             "id": "bp_04",
             "label_i18n": {
-              "en": "4. Receive Orders"
+              "en": "4. Conduct Mission Analysis"
             }
           }
         ]
@@ -1766,14 +1701,15 @@
         ],
         "critical_step_ids": [
           "bp_01",
+          "bp_03",
           "bp_04"
         ]
       }
     },
     {
       "exercise_id": "bp16-02-mp-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.copped_terrain_mnemonic",
       "srs_profile": "procedural_sequence",
       "difficulty": 1,
@@ -1791,10 +1727,10 @@
         "gate_ids": []
       },
       "prompt_i18n": {
-        "en": "Match each COPPED element used in Step 8 (Detailed Map Study) to its CAF tactical meaning."
+        "en": "Match each COPPED element used in Step 7 (Detailed Map Study & Outline Plan) to its CAF tactical meaning."
       },
       "explanation_i18n": {
-        "en": "COPPED stands for Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, and Distance — used in Step 8 Detailed Map Study to turn raw terrain into deductions and candidate COAs."
+        "en": "COPPED stands for Cover/Concealment, Obstacles, Positions for fire, Positions for observation, Enemy, and Distance — used in Fig 6-12 Step 7 (Detailed Map Study & Outline Plan) to turn raw terrain into deductions and candidate COAs."
       },
       "asset_refs": [],
       "is_active": true,
@@ -1845,8 +1781,8 @@
     },
     {
       "exercise_id": "bp16-02-os-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.steps_5_to_8_sequence",
       "srs_profile": "procedural_sequence",
       "difficulty": 2,
@@ -1861,13 +1797,14 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": []
+        "gate_ids": [],
+        "notes": "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
       },
       "prompt_i18n": {
-        "en": "Order Steps 5 to 8 of CAF Battle Procedure from fifth to eighth."
+        "en": "Order Steps 5 to 8 of CAF Battle Procedure per B-GL-300-001/FP-001 Fig 6-12."
       },
       "explanation_i18n": {
-        "en": "Always conduct Mission Analysis (Step 5) and push an Initial Warning Order (Step 6) BEFORE sinking time into Detailed Time (Step 7) and Detailed Map (Step 8) so subordinates can run concurrent activity."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, push the Initial Warning Order (Step 5) immediately after Mission Analysis (Step 4), then complete Detailed Time Estimate (Step 6), Detailed Map Study via COPPED & Outline Plan (Step 7), and Prepare a Recce Plan (Step 8) before stepping out on recce."
       },
       "asset_refs": [],
       "is_active": true,
@@ -1877,25 +1814,25 @@
           {
             "id": "bp_05",
             "label_i18n": {
-              "en": "5. Mission Analysis"
+              "en": "5. Issue Initial Warning Order (Wng O)"
             }
           },
           {
             "id": "bp_06",
             "label_i18n": {
-              "en": "6. Issue Warning Order (Initial Wng O)"
+              "en": "6. Make a Detailed Time Estimate"
             }
           },
           {
             "id": "bp_07",
             "label_i18n": {
-              "en": "7. Detailed Time (Detailed Time Estimate)"
+              "en": "7. Conduct Detailed Map Study (COPPED) and Prepare an Outline Plan"
             }
           },
           {
             "id": "bp_08",
             "label_i18n": {
-              "en": "8. Detailed Map (Detailed Map Study via COPPED & Outline Plan)"
+              "en": "8. Prepare a Reconnaissance (Recce) Plan"
             }
           }
         ]
@@ -1909,7 +1846,7 @@
         ],
         "critical_step_ids": [
           "bp_05",
-          "bp_06"
+          "bp_08"
         ]
       }
     },
@@ -1977,8 +1914,8 @@
     },
     {
       "exercise_id": "bp16-03-os-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.steps_9_to_12_sequence",
       "srs_profile": "procedural_sequence",
       "difficulty": 2,
@@ -1992,17 +1929,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "Follows 2021 Line of Sight / BattlePro merged Step 9; V-01 checks CTC phrasing vs Fig 6-12."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (Step 8 = Prepare Recce Plan; Step 9 = Conduct Recce)."
       },
       "prompt_i18n": {
-        "en": "Order Steps 9 to 12 of CAF Battle Procedure from ninth to twelfth."
+        "en": "Order Steps 9 to 12 of CAF Battle Procedure per B-GL-300-001/FP-001 Fig 6-12."
       },
       "explanation_i18n": {
-        "en": "Steps 9-12 close out PLAN: conduct recce (9), complete estimate/plan and back-brief higher if required (10), push a Supplementary Warning Order for any newly discovered timings/kit/prelim moves (11), and issue formal SMESC orders (12)."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12, Steps 9-12 close out PLAN: Conduct Recce (9, following Step 8 Recce Plan), Complete Estimate & Plan / Back Brief (10), Issue Supplementary Wng O (11), and Prepare & Issue SMESC Orders (12)."
       },
       "asset_refs": [],
       "is_active": true,
@@ -2012,7 +1947,7 @@
           {
             "id": "bp_09",
             "label_i18n": {
-              "en": "9. Recce Plan and Conduct Recce"
+              "en": "9. Conduct Reconnaissance (Recce)"
             }
           },
           {
@@ -2024,7 +1959,7 @@
           {
             "id": "bp_11",
             "label_i18n": {
-              "en": "11. Issue a Supplementary Warning Order"
+              "en": "11. Issue Supplementary Warning Order (Wng O)"
             }
           },
           {
@@ -2254,8 +2189,8 @@
     },
     {
       "exercise_id": "bp16-05-os-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.full_chain_milestones",
       "srs_profile": "procedural_sequence",
       "difficulty": 3,
@@ -2269,17 +2204,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-01"
-        ],
-        "notes": "Tests confirmed milestone progression across all 16 steps; V-01 tracks Step 2/3 & Step 9 wording."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
       },
       "prompt_i18n": {
-        "en": "Order these 6 key milestones across the full 16 Steps of Battle Procedure from earliest to latest."
+        "en": "Order these 6 key milestones across the B-GL-300-001/FP-001 Fig 6-12 16 Steps of Battle Procedure from earliest to latest."
       },
       "explanation_i18n": {
-        "en": "After receiving orders (4) and conducting Mission Analysis (5), push the Initial Wng O (6) before Detailed Time/Map (7-8), then Recce (9), Complete Plan (10), Supplementary Wng O (11), SMESC Orders (12), Prepare (13-14), Execute (15), and AAR (16)."
+        "en": "Per B-GL-300-001/FP-001 Fig 6-12: Receive Orders (3) -> Mission Analysis (4) -> Initial Wng O (5) -> Detailed Time (6) -> Detailed Map & Outline Plan (7) -> Prepare Recce Plan (8) -> Conduct Recce (9) -> Complete Estimate (10) -> Supp Wng O (11) -> SMESC Orders (12) -> Prepare (13-14) -> Execute (15) -> AAR (16)."
       },
       "asset_refs": [],
       "is_active": true,
@@ -2289,25 +2222,25 @@
           {
             "id": "ms_rec_orders",
             "label_i18n": {
-              "en": "Step 4: Receive Orders"
+              "en": "Step 3: Receive Orders"
             }
           },
           {
             "id": "ms_init_wngo",
             "label_i18n": {
-              "en": "Step 6: Issue Initial Warning Order"
+              "en": "Step 5: Issue Initial Warning Order"
             }
           },
           {
             "id": "ms_det_map",
             "label_i18n": {
-              "en": "Step 8: Detailed Map Study (COPPED) & Outline Plan"
+              "en": "Step 7: Detailed Map Study (COPPED) & Outline Plan"
             }
           },
           {
-            "id": "ms_supp_wngo",
+            "id": "ms_recce_plan",
             "label_i18n": {
-              "en": "Step 11: Issue Supplementary Warning Order"
+              "en": "Step 8: Prepare a Reconnaissance (Recce) Plan"
             }
           },
           {
@@ -2329,7 +2262,7 @@
           "ms_rec_orders",
           "ms_init_wngo",
           "ms_det_map",
-          "ms_supp_wngo",
+          "ms_recce_plan",
           "ms_smesc",
           "ms_aar"
         ],
@@ -2408,8 +2341,8 @@
     },
     {
       "exercise_id": "bp16-06-tfw-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.implied_tasks_vs_routine_sops",
       "srs_profile": "tactical_scenario",
       "difficulty": 2,
@@ -2436,7 +2369,7 @@
       "exercise_type": "true_false_why",
       "payload": {
         "statement_i18n": {
-          "en": "During Step 5 (Mission Analysis), a commander should record routine SOP actions such as sending scheduled SITREPs and routine refuelling as 'implied tasks'."
+          "en": "During Fig 6-12 Step 4 (Conduct Mission Analysis), a commander should record routine SOP actions such as sending scheduled SITREPs and routine refuelling as 'implied tasks'."
         },
         "rationale_options": [
           {
@@ -2544,8 +2477,8 @@
     },
     {
       "exercise_id": "bp16-07-ssd-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "bp16.protect_two_thirds_and_early_wngo",
       "srs_profile": "tactical_scenario",
       "difficulty": 3,
@@ -2566,7 +2499,7 @@
         "en": "Diagnose the root Battle Procedure failure in this post-mortem vignette."
       },
       "explanation_i18n": {
-        "en": "Eating into subordinates' 2/3 preparation time by over-polishing orders and failing to push an early Step 6 Warning Order starves the 2IC of concurrent prep time for meals, ammo, kit, rest, and rehearsals."
+        "en": "Eating into subordinates' 2/3 preparation time by over-polishing orders and failing to push an early Step 5 Initial Warning Order (Fig 6-12) starves the 2IC of concurrent prep time for meals, ammo, kit, rest, and rehearsals."
       },
       "asset_refs": [],
       "is_active": true,
@@ -2580,7 +2513,7 @@
           {
             "id": "opt_ate_two_thirds",
             "label_i18n": {
-              "en": "Violated the 1/3-2/3 rule (used 75% of time) and skipped Step 6 Initial Wng O, preventing the 2IC from running concurrent activity."
+              "en": "Violated the 1/3-2/3 rule (used 75% of time) and skipped Step 5 Initial Wng O, preventing the 2IC from running concurrent activity."
             }
           },
           {
@@ -2598,7 +2531,7 @@
           {
             "id": "opt_skipped_copped",
             "label_i18n": {
-              "en": "Used COPPED during Step 8 Detailed Map Study instead of waiting until Step 14."
+              "en": "Used COPPED during Step 7 Detailed Map Study instead of waiting until Step 14."
             }
           }
         ]
@@ -2768,11 +2701,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "B-GL-331-003/FP-001 linear control measures confirmed; APP-6(C)/(D) graphic symbol updates tracked under V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Review B-GL-331-003/FP-001 linear control measures and tactical marking rules, then confirm recall."
@@ -2843,11 +2774,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Core B-GL-331-003/FP-001 rules confirmed; APP-6(C)/(D) graphic delta check pending V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Match each tactical map graphic rule to its B-GL-331-003/FP-001 convention."
@@ -2919,11 +2848,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Definitions confirmed from B-GL-331-003/FP-001 pp. 35-39; V-04 checks post-2008 APP-6(C)/(D) additions (SUPPRESS, DEFEAT, TURN)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Review these confirmed B-GL-331-003/FP-001 fire-effect and enemy-focused Mission Task Verbs."
@@ -3005,10 +2932,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Definitions confirmed against B-GL-331-003/FP-001 pp. 35-39; V-04 tracks post-2008 additions."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Which CAF Mission Task Verb specifically means 'move onto an objective, key terrain, or area WITHOUT opposition and control that entire area'?"
@@ -3070,9 +2995,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-04"
-        ]
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Evaluate this statement about CAF security task verbs and select the matching doctrinal reason."
@@ -3131,11 +3055,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Definitions confirmed from B-GL-331-003/FP-001 pp. 35-39; APP-6(C)/(D) delta check tracked under V-04."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Review these confirmed B-GL-331-003/FP-001 terrain, manoeuvre, and security Battle Task Words."
@@ -3216,11 +3138,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Confirmed definitions from B-GL-331-003/FP-001 pp. 35-39; V-04 checks APP-6(C)/(D) graphic symbols."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Match each CAF Mission Task Verb to its exact B-GL-331-003/FP-001 definition."
@@ -3415,10 +3335,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Uses synthetic training terrain plate map_starter_sector_alpha (zero real base imagery)."
+        "gate_ids": [],
+        "notes": "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
       },
       "prompt_i18n": {
         "en": "Tap the feature on Sector Alpha that matches the commander's SEIZE tasking."
@@ -3509,11 +3427,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Rotated map_identify exercise on synthetic plate map_starter_sector_alpha; V-04 tracks APP-6(C)/(D) graphic symbols."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
       },
       "prompt_i18n": {
         "en": "Tap the feature on Sector Alpha that matches a SECURE tasking to preserve a vital crossing intact."
@@ -3605,9 +3521,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-04"
-        ]
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Select the exact CAF Mission Task Verb for your SMESC Execution paragraph."
@@ -3672,10 +3587,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Gesture text from B-GL-392-004/FP-001 Fig 4-13; SVG silhouettes pending V-02."
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "Review these core patrol control & alert hand signals, then confirm recall."
@@ -3750,10 +3663,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Confirmed text from B-GL-392-004/FP-001 Fig 4-13; visual SVG plate pending V-02."
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "Match each CAF dismounted hand signal to its gesture description."
@@ -3825,11 +3736,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Confirmed text from B-GL-392-004/FP-001 Fig 4-13; visual SVG plates and Annex A extras pending V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "Review these CAF dismounted formation and pace hand signals, then confirm recall."
@@ -3909,11 +3818,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Text confirmed from B-GL-392-004/FP-001 Fig 4-13; SVG posture verification pending V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "Match each movement or formation signal to its confirmed B-GL-392-004/FP-001 gesture."
@@ -3985,11 +3892,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Text confirmed from B-GL-392-004/FP-001 Fig 4-13 & para 76; Annex B mounted visual plates pending V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "Review patrol group, obstacle, and night/silent-count signals, then confirm recall."
@@ -4069,11 +3974,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02"
-        ],
-        "notes": "Role gesture distinction confirmed from B-GL-392-004/FP-001 Fig 4-13; SVG plates pending V-02."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
       },
       "prompt_i18n": {
         "en": "During a silent patrol halt, the Platoon Commander holds three fingers against their arm. Who is being summoned?"
@@ -6222,7 +6125,7 @@
       "verification": {
         "status": "confirmed",
         "gate_ids": [],
-        "notes": "Strictly ACP 125(G) Ch 3 Annex A prowords; local radio-check shorthand remains gated under V-03."
+        "notes": "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Review these ACP 125(G) clarity, verification, and net-control prowords, then confirm recall."
@@ -6303,10 +6206,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "WAIT / WAIT OUT confirmed in ACP 125(G) Ch 3 Annex A; lesson rp-02 also tracks V-03 for local radio-check phrasing."
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "You need 20 seconds to check your map before answering a call on the platoon net. Which proword should you transmit?"
@@ -6497,11 +6398,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "Follows strict ACP 125(G) '[Called] THIS IS [Calling] — OVER' (no 'Hello'); V-03 confirms CAF callsign numbering and local opening SOP."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-03 cleared by MorganCameron: ACP 125(G) opening and CAF callsign numbering 1, 11, 11A-11C, 19, 19B confirmed)."
       },
       "prompt_i18n": {
         "en": "Assemble the standard ACP 125(G) initial call opening in exact order (no 'Hello')."
@@ -6578,11 +6477,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "ACP 125(G) para 213d/248 & B-GL-309-003 consolidation SITREP confirmed; full CAF Contact/SITREP/LOCSTAT line templates pending V-03."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) para 213d/248 & B-GL-309-003 (V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Under ACP 125(G) para 213d and para 248, which practice is doctrinally required when sending tactical reports on a non-secure voice net?"
@@ -6834,11 +6731,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "ACP 125(G) READ BACK / I READ BACK / CORRECT exchange confirmed; CAF callsign examples await V-03 confirmation."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Order this 4-turn ACP 125(G) critical-order exchange using READ BACK verification."
@@ -6907,11 +6802,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-03"
-        ],
-        "notes": "NO PLAY proword confirmed in ACP 125(G) Ch 3 Annex A; local callsign conventions tracked under V-03."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "During a field exercise, a soldier suffers a real severe ankle fracture while the net is busy with simulated contact traffic. Which proword breaks through to announce a real-world emergency?"
@@ -6961,8 +6854,8 @@
     },
     {
       "exercise_id": "sbp-01-fc-01",
-      "content_version": 1,
-      "change_severity": "typo",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
       "concept_key": "section_bp.ogp_and_group_structure",
       "srs_profile": "procedural_sequence",
       "difficulty": 2,
@@ -6975,17 +6868,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-05"
-        ],
-        "notes": "Section O Gp and 2IC duties confirmed; legacy 1996 Fig 5-2-1 numbering-off noted pending V-05 modern Light vs Mechanized ORBAT confirmation."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed 2x C9 Light rifle section establishment (V-05 cleared by MorganCameron)."
       },
       "prompt_i18n": {
-        "en": "Review Section O Gp rules, Section 2IC duties, and Group 1 / Group 2 context (V-05 tracks modern Light vs Mech ORBAT)."
+        "en": "Review Section O Gp rules, Section 2IC duties, and the 2x C9 Light rifle section Group 1 / Group 2 structure."
       },
       "explanation_i18n": {
-        "en": "Always preserve Group 1 / Group 2 and fire-team integrity, brief every soldier in the Section O Gp, and follow current unit/CTC establishment tables once V-05 clears."
+        "en": "Always preserve Group 1 / Group 2 (each anchored by a C9 LMG in the 2x C9 Light rifle section) and fire-team integrity, and brief every soldier in the Section O Gp."
       },
       "asset_refs": [],
       "is_active": true,
@@ -7013,10 +6904,10 @@
           {
             "card_id": "sbp-fc-groups",
             "front_i18n": {
-              "en": "Legacy B-GL-309-003 Fig 5-2-1 Group 1 / Group 2 Context (V-05 Check)"
+              "en": "Light Rifle Section Group 1 / Group 2 (2x C9 Establishment)"
             },
             "back_i18n": {
-              "en": "1996 Fig 5-2-1 lists Group 1 (Rifleman 1, Rifleman 2, LMG Gunner 1) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, LMG Gunner 2), plus driver/gunner if mechanized. Exact modern Light vs LAV 6.0 numbering-off awaits V-05 SME confirmation."
+              "en": "Dismounted Light rifle section fields 2x C9 LMGs (one per group): Group 1 (Rifleman 1, Rifleman 2, C9 LMG Gunner 1 — under Sect Comd) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, C9 LMG Gunner 2)."
             }
           }
         ]
@@ -7659,11 +7550,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-04"
-        ],
-        "notes": "Synthetic training plate map_starter_sector_alpha; inherits Unit 1 V-04 graphic check."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-04 cleared by MorganCameron; production topo plate workflow uses T.REX Map Server per P-04)."
       },
       "prompt_i18n": {
         "en": "Tap the feature on Sector Alpha that matches an OCCUPY tasking."
@@ -7828,12 +7717,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-02",
-          "V-03"
-        ],
-        "notes": "Drills confirmed ACP 125(G) & B-GL-392-004 rules; inherits Unit 1 capstone gates V-02/V-03."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-02 and V-03 cleared by MorganCameron)."
       },
       "prompt_i18n": {
         "en": "Select the combined silent and radio action that respects CAF patrol and ACP 125(G) discipline."

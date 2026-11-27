@@ -18,8 +18,6 @@ xp_reward: 40
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-01"
-    - "V-05"
-  notes: "Capstone authored from confirmed Unit 2 doctrine; inherits Unit 2 SME gates V-01 and V-05."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-01 Fig 6-12 and V-05 2x C9 cleared by MorganCameron on 2026-11-27)."

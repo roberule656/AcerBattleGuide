@@ -13,11 +13,9 @@ doctrine_ref_ids:
   - "b-gl-392-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-    - "V-03"
-  notes: "Drills confirmed ACP 125(G) & B-GL-392-004 rules; inherits Unit 1 capstone gates V-02/V-03."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 and V-03 cleared by MorganCameron)."
 prompt_i18n:
   en: "Select the combined silent and radio action that respects CAF patrol and ACP 125(G) discipline."
 payload:

@@ -6,14 +6,13 @@ srs_profile: "procedural_sequence"
 title_i18n:
   en: "R.S.V.P., Net Security & Tactical Report Triggers"
 doctrine_card_i18n:
-  en: "Apply R.S.V.P. (Rhythm: short sensible phrases, release PTT in pauses; Speed: slightly slower via longer pauses; Volume: normal conversational; Pitch: slightly higher). Keep transmissions <= 20 seconds, avoid informal veiled speech on non-secure nets (ACP 125(G) para 248), and self-authenticate SILENCE SILENCE SILENCE on non-secure nets. Exact CAF Contact Report / SITREP / LOCSTAT field templates await SME confirmation (V-03)."
+  en: "Apply R.S.V.P. (Rhythm: short sensible phrases, release PTT in pauses; Speed: slightly slower via longer pauses; Volume: normal conversational; Pitch: slightly higher). Keep transmissions <= 20 seconds, avoid informal veiled speech on non-secure nets (ACP 125(G) para 248), and self-authenticate SILENCE SILENCE SILENCE on non-secure nets."
 estimated_minutes: 4
 min_accuracy_pct: 90
 exercise_ids:
   - "rp-04-mp-01"
   - "rp-04-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-03"
-  notes: "R.S.V.P., 20-second limit, and net security confirmed from ACP 125(G); exact CAF Contact Report / SITREP / LOCSTAT line-order templates held pending V-03 SME verification."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) (V-03 cleared by MorganCameron)."

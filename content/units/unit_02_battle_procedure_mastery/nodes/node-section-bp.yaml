@@ -7,7 +7,7 @@ node_type: "core"
 title_i18n:
   en: "Section Battle Procedure"
 description_i18n:
-  en: "Section Comd vs 2IC concurrent duties, Battle Drill 1, rehearsal priorities, Section Combat Estimate (COPPED), SMESC, and G.E.T.M. battle orders."
+  en: "Section Comd vs 2IC concurrent duties, 2x C9 Light rifle section grouping, Battle Drill 1, rehearsal priorities, Section Combat Estimate (COPPED), SMESC, and G.E.T.M."
 prerequisite_node_ids:
   - "node-bp-16-steps"
   - "node-hand-signals"
@@ -19,6 +19,5 @@ max_mastery_level: 3
 is_deprecated: false
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-05"
-  notes: "V-05 ship-blocking check: confirm current Light vs Mechanized rifle section establishment and numbering-off table."
+  gate_ids: []
+  notes: "Confirmed 2x C9 Light rifle section establishment (V-05 cleared by MorganCameron on 2026-11-27)."

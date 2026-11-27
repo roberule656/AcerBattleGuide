@@ -14,7 +14,6 @@ exercise_ids:
   - "bt-06-map-01"
   - "bt-06-map-02"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Apply + rotated map_identify exercises on synthetic training plate; V-04 tracks APP-6(C)/(D) graphic symbols."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-04 cleared by MorganCameron; production topo raster plates to be exported from T.REX Map Server per P-04)."

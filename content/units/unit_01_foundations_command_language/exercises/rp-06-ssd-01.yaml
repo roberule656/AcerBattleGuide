@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "acp-125-g"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-03"
-  notes: "NO PLAY proword confirmed in ACP 125(G) Ch 3 Annex A; local callsign conventions tracked under V-03."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
 prompt_i18n:
   en: "During a field exercise, a soldier suffers a real severe ankle fracture while the net is busy with simulated contact traffic. Which proword breaks through to announce a real-world emergency?"
 payload:

@@ -14,8 +14,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-04"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
 prompt_i18n:
   en: "Select the exact CAF Mission Task Verb for your SMESC Execution paragraph."
 payload:

@@ -16,6 +16,5 @@ max_mastery_level: 3
 is_deprecated: false
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-03"
-  notes: "Core ACP 125(G) prowords confirmed; V-03 tracks CAF-local callsign numbering, radio-check shorthand, and Contact/SITREP/LOCSTAT templates."
+  gate_ids: []
+  notes: "Confirmed (V-03 cleared by MorganCameron on 2026-11-27: ACP 125(G) prowords and CAF infantry callsign numbering confirmed)."

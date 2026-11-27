@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-392-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-  notes: "Role gesture distinction confirmed from B-GL-392-004/FP-001 Fig 4-13; SVG plates pending V-02."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
 prompt_i18n:
   en: "During a silent patrol halt, the Platoon Commander holds three fingers against their arm. Who is being summoned?"
 payload:

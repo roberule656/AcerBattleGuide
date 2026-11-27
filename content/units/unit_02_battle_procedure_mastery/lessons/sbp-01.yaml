@@ -4,16 +4,15 @@ order_index: 1
 mode: "memorize"
 srs_profile: "procedural_sequence"
 title_i18n:
-  en: "Section Comd vs 2IC Concurrent Duties"
+  en: "Section Comd vs 2IC Concurrent Duties & 2x C9 Structure"
 doctrine_card_i18n:
-  en: "Per B-GL-309-003/FT-001 (3-2-6 & Ch 3 Sec 2): Section O Gp includes ALL members of the section (brief absent sentries ASAP). Section 2IC commands in the Comd's absence, runs concurrent activity/battle admin (ammo, rations, water, stores, kits, rest), assists training/discipline, and commands Assault/Group 2 in action. Note (V-05): modern Light vs Mechanized rifle section establishment (8- vs 10-person; 2x C9 vs C9+M203A1) is flagged for SME confirmation."
+  en: "Per B-GL-309-003/FT-001 (3-2-6 & Fig 5-2-1): Section O Gp includes ALL members of the section (brief absent sentries ASAP). Section 2IC commands in the Comd's absence, runs concurrent activity/battle admin (ammo, rations, water, stores, kits, rest), assists training/discipline, and commands Assault/Group 2 in action. The dismounted Light rifle section fields 2x C9 LMGs split across Group 1 (Rifleman 1, Rifleman 2, C9 LMG Gunner 1) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, C9 LMG Gunner 2)."
 estimated_minutes: 3
 min_accuracy_pct: 90
 exercise_ids:
   - "sbp-01-mp-01"
   - "sbp-01-fc-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-05"
-  notes: "Comd/2IC duties & Section O Gp composition confirmed from B-GL-309-003/FT-001; V-05 checks current Light vs Mechanized rifle section establishment & Group 1/Group 2 numbering-off table."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed 2x C9 Light rifle section structure (V-05 cleared by MorganCameron)."

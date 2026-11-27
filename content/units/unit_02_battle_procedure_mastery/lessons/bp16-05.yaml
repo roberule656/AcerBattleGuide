@@ -6,14 +6,13 @@ srs_profile: "procedural_sequence"
 title_i18n:
   en: "Full 16-Step Chaining Gauntlet"
 doctrine_card_i18n:
-  en: "Chain the complete 16-step sequence without skipping transitions. Common exam trap: current official CAF doctrine has 16 Steps (ending with Step 16 AAR) — do not confuse it with the legacy 1996 B-GL-309-003/FT-001 17-step infantry list (which had no AAR)."
+  en: "Chain the complete B-GL-300-001/FP-001 Fig 6-12 16-step sequence without skipping transitions: Step 2 combines Quick Map Study & Time Estimate, Steps 8-9 split Prepare Recce Plan and Conduct Recce, and Step 16 concludes with AAR (never confuse with the legacy 1996 17-step list without AAR)."
 estimated_minutes: 5
 min_accuracy_pct: 95
 exercise_ids:
   - "bp16-05-os-01"
   - "bp16-05-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-01"
-  notes: "Full chaining drill uses 2021 Line of Sight / BattlePro 16-step wording; V-01 confirms exact CTC/PLQ phrasing vs Fig 6-12."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed per B-GL-300-001/FP-001 Fig 6-12 (V-01 cleared by MorganCameron)."

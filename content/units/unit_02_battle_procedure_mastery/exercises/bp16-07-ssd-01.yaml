@@ -1,6 +1,6 @@
 exercise_id: "bp16-07-ssd-01"
-content_version: 1
-change_severity: "typo"
+content_version: 2
+change_severity: "doctrine_update"
 concept_key: "bp16.protect_two_thirds_and_early_wngo"
 srs_profile: "tactical_scenario"
 exercise_type: "short_scenario_drill"
@@ -24,7 +24,7 @@ payload:
   options:
     - id: "opt_ate_two_thirds"
       label_i18n:
-        en: "Violated the 1/3-2/3 rule (used 75% of time) and skipped Step 6 Initial Wng O, preventing the 2IC from running concurrent activity."
+        en: "Violated the 1/3-2/3 rule (used 75% of time) and skipped Step 5 Initial Wng O, preventing the 2IC from running concurrent activity."
     - id: "opt_wrong_aar"
       label_i18n:
         en: "Failed to run Step 16 AAR before crossing the Line of Departure."
@@ -33,11 +33,11 @@ payload:
         en: "Issued too many Supplementary Warning Orders during recce."
     - id: "opt_skipped_copped"
       label_i18n:
-        en: "Used COPPED during Step 8 Detailed Map Study instead of waiting until Step 14."
+        en: "Used COPPED during Step 7 Detailed Map Study instead of waiting until Step 14."
 grading_rubric:
   correct_option_id: "opt_ate_two_thirds"
   is_safety_critical: false
 explanation_i18n:
-  en: "Eating into subordinates' 2/3 preparation time by over-polishing orders and failing to push an early Step 6 Warning Order starves the 2IC of concurrent prep time for meals, ammo, kit, rest, and rehearsals."
+  en: "Eating into subordinates' 2/3 preparation time by over-polishing orders and failing to push an early Step 5 Initial Warning Order (Fig 6-12) starves the 2IC of concurrent prep time for meals, ammo, kit, rest, and rehearsals."
 asset_refs: []
 is_active: true

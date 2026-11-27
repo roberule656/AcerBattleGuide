@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "B-GL-331-003/FP-001 linear control measures confirmed; APP-6(C)/(D) graphic symbol updates tracked under V-04."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-04 cleared by MorganCameron)."
 prompt_i18n:
   en: "Review B-GL-331-003/FP-001 linear control measures and tactical marking rules, then confirm recall."
 payload:

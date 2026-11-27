@@ -14,7 +14,6 @@ exercise_ids:
   - "bt-03-mcq-01"
   - "bt-03-tfw-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-04"
-  notes: "Core definitions confirmed from B-GL-331-003/FP-001; V-04 tracks post-2008 APP-6(C)/(D) delta additions (SUPPRESS, DEFEAT, TURN)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 & B-GL-331-002/FP-001 (V-04 cleared by MorganCameron)."

@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-309-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-02"
-  notes: "Text confirmed from B-GL-392-004/FP-001 Fig 4-13 & para 76; Annex B mounted visual plates pending V-02."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
 prompt_i18n:
   en: "Review patrol group, obstacle, and night/silent-count signals, then confirm recall."
 payload:

@@ -1,6 +1,6 @@
 exercise_id: "bp16-05-os-01"
-content_version: 1
-change_severity: "typo"
+content_version: 2
+change_severity: "doctrine_update"
 concept_key: "bp16.full_chain_milestones"
 srs_profile: "procedural_sequence"
 exercise_type: "order_sequence"
@@ -13,26 +13,25 @@ doctrine_ref_ids:
   - "b-gl-309-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-01"
-  notes: "Tests confirmed milestone progression across all 16 steps; V-01 tracks Step 2/3 & Step 9 wording."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Updated to canonical B-GL-300-001/FP-001 Fig 6-12 numbering (V-01 cleared)."
 prompt_i18n:
-  en: "Order these 6 key milestones across the full 16 Steps of Battle Procedure from earliest to latest."
+  en: "Order these 6 key milestones across the B-GL-300-001/FP-001 Fig 6-12 16 Steps of Battle Procedure from earliest to latest."
 payload:
   items:
     - id: "ms_rec_orders"
       label_i18n:
-        en: "Step 4: Receive Orders"
+        en: "Step 3: Receive Orders"
     - id: "ms_init_wngo"
       label_i18n:
-        en: "Step 6: Issue Initial Warning Order"
+        en: "Step 5: Issue Initial Warning Order"
     - id: "ms_det_map"
       label_i18n:
-        en: "Step 8: Detailed Map Study (COPPED) & Outline Plan"
-    - id: "ms_supp_wngo"
+        en: "Step 7: Detailed Map Study (COPPED) & Outline Plan"
+    - id: "ms_recce_plan"
       label_i18n:
-        en: "Step 11: Issue Supplementary Warning Order"
+        en: "Step 8: Prepare a Reconnaissance (Recce) Plan"
     - id: "ms_smesc"
       label_i18n:
         en: "Step 12: Prepare and Issue Orders (SMESC)"
@@ -44,7 +43,7 @@ grading_rubric:
     - "ms_rec_orders"
     - "ms_init_wngo"
     - "ms_det_map"
-    - "ms_supp_wngo"
+    - "ms_recce_plan"
     - "ms_smesc"
     - "ms_aar"
   critical_step_ids:
@@ -52,6 +51,6 @@ grading_rubric:
     - "ms_init_wngo"
     - "ms_smesc"
 explanation_i18n:
-  en: "After receiving orders (4) and conducting Mission Analysis (5), push the Initial Wng O (6) before Detailed Time/Map (7-8), then Recce (9), Complete Plan (10), Supplementary Wng O (11), SMESC Orders (12), Prepare (13-14), Execute (15), and AAR (16)."
+  en: "Per B-GL-300-001/FP-001 Fig 6-12: Receive Orders (3) -> Mission Analysis (4) -> Initial Wng O (5) -> Detailed Time (6) -> Detailed Map & Outline Plan (7) -> Prepare Recce Plan (8) -> Conduct Recce (9) -> Complete Estimate (10) -> Supp Wng O (11) -> SMESC Orders (12) -> Prepare (13-14) -> Execute (15) -> AAR (16)."
 asset_refs: []
 is_active: true

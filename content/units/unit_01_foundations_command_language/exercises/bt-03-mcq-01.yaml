@@ -14,9 +14,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-04"
-  notes: "Definitions confirmed against B-GL-331-003/FP-001 pp. 35-39; V-04 tracks post-2008 additions."
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 pp. 35-39 (V-04 cleared by MorganCameron)."
 prompt_i18n:
   en: "Which CAF Mission Task Verb specifically means 'move onto an objective, key terrain, or area WITHOUT opposition and control that entire area'?"
 payload:

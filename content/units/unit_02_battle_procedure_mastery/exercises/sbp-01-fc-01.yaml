@@ -1,6 +1,6 @@
 exercise_id: "sbp-01-fc-01"
-content_version: 1
-change_severity: "typo"
+content_version: 2
+change_severity: "doctrine_update"
 concept_key: "section_bp.ogp_and_group_structure"
 srs_profile: "procedural_sequence"
 exercise_type: "flashcards"
@@ -12,12 +12,11 @@ doctrine_ref_ids:
   - "b-gl-309-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-05"
-  notes: "Section O Gp and 2IC duties confirmed; legacy 1996 Fig 5-2-1 numbering-off noted pending V-05 modern Light vs Mechanized ORBAT confirmation."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed 2x C9 Light rifle section establishment (V-05 cleared by MorganCameron)."
 prompt_i18n:
-  en: "Review Section O Gp rules, Section 2IC duties, and Group 1 / Group 2 context (V-05 tracks modern Light vs Mech ORBAT)."
+  en: "Review Section O Gp rules, Section 2IC duties, and the 2x C9 Light rifle section Group 1 / Group 2 structure."
 payload:
   cards:
     - card_id: "sbp-fc-ogp"
@@ -32,12 +31,12 @@ payload:
         en: "1. Command section in Comd's absence; 2. Run concurrent activity & battle admin (ammo, rations, water, stores, kits, rest); 3. Assist training/discipline; 4. Command Assault / Group 2 in action."
     - card_id: "sbp-fc-groups"
       front_i18n:
-        en: "Legacy B-GL-309-003 Fig 5-2-1 Group 1 / Group 2 Context (V-05 Check)"
+        en: "Light Rifle Section Group 1 / Group 2 (2x C9 Establishment)"
       back_i18n:
-        en: "1996 Fig 5-2-1 lists Group 1 (Rifleman 1, Rifleman 2, LMG Gunner 1) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, LMG Gunner 2), plus driver/gunner if mechanized. Exact modern Light vs LAV 6.0 numbering-off awaits V-05 SME confirmation."
+        en: "Dismounted Light rifle section fields 2x C9 LMGs (one per group): Group 1 (Rifleman 1, Rifleman 2, C9 LMG Gunner 1 — under Sect Comd) and Group 2 (Rifleman 3, Rifleman 4, Sect 2IC, C9 LMG Gunner 2)."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
-  en: "Always preserve Group 1 / Group 2 and fire-team integrity, brief every soldier in the Section O Gp, and follow current unit/CTC establishment tables once V-05 clears."
+  en: "Always preserve Group 1 / Group 2 (each anchored by a C9 LMG in the 2x C9 Light rifle section) and fire-team integrity, and brief every soldier in the Section O Gp."
 asset_refs: []
 is_active: true

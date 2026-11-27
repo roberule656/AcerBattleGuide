@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-309-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-03"
-  notes: "ACP 125(G) para 213d/248 & B-GL-309-003 consolidation SITREP confirmed; full CAF Contact/SITREP/LOCSTAT line templates pending V-03."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against ACP 125(G) para 213d/248 & B-GL-309-003 (V-03 cleared by MorganCameron)."
 prompt_i18n:
   en: "Under ACP 125(G) para 213d and para 248, which practice is doctrinally required when sending tactical reports on a non-secure voice net?"
 payload:

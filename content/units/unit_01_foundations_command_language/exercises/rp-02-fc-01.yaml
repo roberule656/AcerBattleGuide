@@ -14,7 +14,7 @@ classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
   gate_ids: []
-  notes: "Strictly ACP 125(G) Ch 3 Annex A prowords; local radio-check shorthand remains gated under V-03."
+  notes: "Confirmed against ACP 125(G) Ch 3 Annex A (V-03 cleared by MorganCameron)."
 prompt_i18n:
   en: "Review these ACP 125(G) clarity, verification, and net-control prowords, then confirm recall."
 payload:
