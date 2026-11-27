@@ -1,0 +1,50 @@
+exercise_id: "rec-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.point_recce_conduct_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "recce-planning-conduct"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the Part B Point Recce conduct sequence from ORV occupation through post-recce debrief."
+payload:
+  items:
+    - id: "rec_s1_orv"
+      label_i18n:
+        en: "Occupy ORV, complete listening halt, issue 5-Point Contingency Plan to ORV security, move forward on leader's recce"
+    - id: "rec_s2_relp_vp"
+      label_i18n:
+        en: "Confirm objective, select Rel P & VP, leave observer/Security A at VP with 5-Point Contingency Plan, return to ORV (challenged)"
+    - id: "rec_s3_kit_move"
+      label_i18n:
+        en: "Brief patrol, drop heavy kit (ORV in 8-man; Rel P in 4-man), move to Rel P, confirm obj via silent hand signal with VP"
+    - id: "rec_s4_loa_clover"
+      label_i18n:
+        en: "Issue 5-Point Contingency Plan, designate far-side LOA, and launch Cloverleaf recce from Rel P (NOT VP) recording S.A.L.U.T.E."
+    - id: "rec_s5_return_debrief"
+      label_i18n:
+        en: "Return to Rel P from rear under cover, verify intel, withdraw VP security, return to ORV (challenged), and run quick debrief before departing"
+grading_rubric:
+  correct_order:
+    - "rec_s1_orv"
+    - "rec_s2_relp_vp"
+    - "rec_s3_kit_move"
+    - "rec_s4_loa_clover"
+    - "rec_s5_return_debrief"
+  critical_step_ids:
+    - "rec_s2_relp_vp"
+    - "rec_s4_loa_clover"
+    - "rec_s5_return_debrief"
+explanation_i18n:
+  en: "Every safety invariant in B-GL-392-004/FP-001 Ch 5 protects the patrol from compromise and blue-on-blue: establish VP eyes-on before bringing the patrol forward, set a far-side LOA and launch Cloverleaf from the Rel P (never the VP), challenge on return to ORV, and run a quick debrief before departing."
+asset_refs: []
+is_active: true

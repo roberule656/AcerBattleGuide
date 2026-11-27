@@ -1,10 +1,10 @@
 {
   "release": {
-    "release_id": "2026.11.4-phase2-unit4-confirmed",
-    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-4 Confirmed (V-01..V-09 & V-13 cleared; V-14 CalVer watch only)",
-    "published_at": "2026-11-27T20:30:00Z",
+    "release_id": "2026.11.5-phase2-units-4-5-confirmed",
+    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-5 Confirmed (V-01..V-13 cleared; V-14 CalVer watch only)",
+    "published_at": "2026-11-27T20:40:00Z",
     "min_app_version": "0.1.0",
-    "changelog_md": "Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — Owner Sign-Off Applied (2026-11-27):\n- Added Unit 4 (unit_04_firepower_map_craft) with 5 skill nodes (node-weapon-stats, node-gpmg-theory, node-map-traces, node-killing-zones-vital-ground, node-unit04-capstone), 24 lessons, and 54 exercises.\n- Added 8 official CAF doctrine reference records (B-GL-382-001, B-GL-385-002/004/007/009/016, B-GL-321-006, Canada.ca Equipment & IPB).\n- Added 2 neutral non-sensitive Unit 4 training map plates (map_firepower_sector_charlie, map_kz_sector_delta) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution policy.\n- Extended Phase 2 map exercise schemas (map_place_symbol, map_trace_draw, map_draw_arc_zone) in @acer/content-schema with referential validation and playable stub renderers in @acer/mobile.\n- Cleared V-06..V-09 per MorganCameron sign-off (2026-11-27): current published curriculum figures stand unless a DIN PAM later contradicts; citation notes retained without inventing mil figures.\n- Cleared V-13 post-launch spot-check flags across Units 2-3 (pbp-01, orv-02, Unit 3 capstone).\n- V-14 confirmed: no curriculum change; CAF equipment modernization remains a future CalVer watch only.\n",
+    "changelog_md": "Phase 2 Units 4-5 Full Curriculum Release — Owner Sign-Off Applied (2026-11-27):\n- Stacked Unit 5 (unit_05_recce_and_operations) cleanly onto Unit 4 (unit_04_firepower_map_craft) with temporary Unit 4 DAG stubs removed.\n- Unit 5 adds 5 skill nodes (node-recce, node-hasty-attacks, node-the-defensive, node-deliberate-attacks, node-unit05-capstone), 24 lessons, 52 exercises, and 3 neutral non-sensitive map plates (map_recce_sector_charlie, map_hasty_sector_delta, map_ops_sector_echo) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution.\n- Cleared V-06..V-11 per MorganCameron sign-off (2026-11-27): published curriculum figures stand unless a DIN PAM later contradicts; no mil figures invented.\n- V-10 locked: Section Battle Drill 2 teaches exact CAF sequence Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (updated ha-01, ha-01-os-01, u05-cap-01; DDCOSF-without-Double-Tap excluded).\n- V-12 locked: Dismounted infantry reconnaissance teaches Point, Area, and Route only; Zone Recce excluded as out of scope.\n- V-13 cleared across Units 2-3 (pbp-01, orv-02, Unit 3 capstone); V-14 remains a future CalVer watch only.\n",
     "classification_attestation": "unclassified_public"
   },
   "doctrine_references": [
@@ -255,6 +255,23 @@
       ],
       "pack_id": "pack_unit_04",
       "capstone_node_id": "node-unit04-capstone"
+    },
+    {
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 5,
+      "title_i18n": {
+        "en": "Unit 5: Recce & Operations"
+      },
+      "description_i18n": {
+        "en": "Phase 2 dismounted platoon operations: Reconnaissance planning & conduct, Hasty Attacks & Battle Drills, The Defensive (Priority of Work & 6 Battle Trench Stages), and Deliberate Attacks."
+      },
+      "release_phase": "phase_2_v1_1",
+      "bundled_in_binary": false,
+      "prerequisite_unit_ids": [
+        "unit_04_firepower_map_craft"
+      ],
+      "pack_id": "pack_unit_05",
+      "capstone_node_id": "node-unit05-capstone"
     }
   ],
   "skill_nodes": [
@@ -378,6 +395,37 @@
       }
     },
     {
+      "node_id": "node-recce",
+      "topic_id": "recce-planning-conduct",
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 1,
+      "dag_tier": 4,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "Reconnaissance (Recce) — Planning & Conduct"
+      },
+      "description_i18n": {
+        "en": "Commander's Recce Plan (BP Step 9), Point/Area/Route recce patrol types, 4-man & 8-man Point Recce (Rel P, VP, LOA, Cloverleaf), S.A.L.U.T.E., and anti-compromise discipline."
+      },
+      "prerequisite_node_ids": [
+        "node-platoon-bp",
+        "node-occupying-orv",
+        "node-killing-zones-vital-ground"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 25,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 Ch 5 & B-GL-309-003/FT-001 Ch 3 (V-12 cleared by MorganCameron on 2026-11-27: dismounted infantry teaches Point, Area, and Route only; Zone Recce excluded as out of scope)."
+      }
+    },
+    {
       "node_id": "node-radio-prowords",
       "topic_id": "radio-procedure-prowords",
       "unit_id": "unit_01_foundations_command_language",
@@ -493,6 +541,37 @@
       }
     },
     {
+      "node_id": "node-hasty-attacks",
+      "topic_id": "hasty-attacks",
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 2,
+      "dag_tier": 5,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "Hasty Attacks & Offensive Battle Drills"
+      },
+      "description_i18n": {
+        "en": "Hasty vs Deliberate thresholds, 7 Section Battle Drills (GRIT, G.E.T.M., F&M levels), 3 Dismounted Platoon Offensive Battle Drills, flanking Quick Attack, and overmatch recognition."
+      },
+      "prerequisite_node_ids": [
+        "node-section-bp",
+        "node-weapon-stats",
+        "node-radio-prowords"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 30,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 para 722.3a & B-GL-309-003/FT-001 Ch 5-6 (V-10 cleared by MorganCameron on 2026-11-27: Section Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate)."
+      }
+    },
+    {
       "node_id": "node-battle-task-symbols",
       "topic_id": "battle-task-words-symbols",
       "unit_id": "unit_01_foundations_command_language",
@@ -575,6 +654,37 @@
         "status": "confirmed",
         "gate_ids": [],
         "notes": "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia & linear control-measure rules stand unless DIN PAM later contradicts)."
+      }
+    },
+    {
+      "node_id": "node-the-defensive",
+      "topic_id": "the-defensive",
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 3,
+      "dag_tier": 5,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "The Defensive (Section & Platoon Defence)"
+      },
+      "description_i18n": {
+        "en": "Fundamentals of defence, 13-step Priority of Work, 6 Battle Trench Stages (Stage 4 OHP, Stage 5 OHC, Stage 6 Improvements), Range Cards, STANAG 2159 challenging, Stand-To, and reverse-slope siting."
+      },
+      "prerequisite_node_ids": [
+        "node-platoon-bp",
+        "node-gpmg-theory",
+        "node-killing-zones-vital-ground"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 30,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 Ch 7 (V-11 cleared by MorganCameron on 2026-11-27: reconciled Battle Trench Stages 4-6 & CF 947 doctrine stand unless DIN PAM later contradicts)."
       }
     },
     {
@@ -673,6 +783,38 @@
       }
     },
     {
+      "node_id": "node-deliberate-attacks",
+      "topic_id": "deliberate-attacks",
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 4,
+      "dag_tier": 5,
+      "node_type": "map_exercise",
+      "title_i18n": {
+        "en": "Deliberate Attacks"
+      },
+      "description_i18n": {
+        "en": "Three Stages of a Deliberate Attack (Mounting, Assault [Break-In + Fighting Through], Consolidation + optional Exploitation), FUP/LD/LOE control measures, Night Attack rules, and Platoon Battle Drill 3 Battle Admin."
+      },
+      "prerequisite_node_ids": [
+        "node-platoon-bp",
+        "node-recce",
+        "node-hasty-attacks",
+        "node-gpmg-theory"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "xp_reward": 30,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 para 722.3b & B-GL-309-003/FT-001 Ch 5-6 (V-06 cleared by MorganCameron on 2026-11-27: published deliberate attack & lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      }
+    },
+    {
       "node_id": "node-unit04-capstone",
       "topic_id": "unit-04-capstone",
       "unit_id": "unit_04_firepower_map_craft",
@@ -706,6 +848,39 @@
         "status": "confirmed",
         "gate_ids": [],
         "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless DIN PAMs later contradict)."
+      }
+    },
+    {
+      "node_id": "node-unit05-capstone",
+      "topic_id": "unit-05-capstone",
+      "unit_id": "unit_05_recce_and_operations",
+      "order_index": 5,
+      "dag_tier": 5,
+      "node_type": "boss_check",
+      "title_i18n": {
+        "en": "Unit 5 Capstone: Recce & Platoon Operations Check"
+      },
+      "description_i18n": {
+        "en": "Phase 2 operations mastery check integrating Recce Planning & Conduct, Hasty Attacks & Battle Drills, The Defensive, and Deliberate Attacks."
+      },
+      "prerequisite_node_ids": [
+        "node-recce",
+        "node-hasty-attacks",
+        "node-the-defensive",
+        "node-deliberate-attacks"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "xp_reward": 50,
+      "max_mastery_level": 3,
+      "is_deprecated": false,
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06, V-10, V-11 cleared by MorganCameron on 2026-11-27: Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate; published C6 safety discipline and Battle Trench/CF 947 doctrine stand unless DIN PAMs later contradict)."
       }
     }
   ],
@@ -1072,6 +1247,126 @@
       }
     },
     {
+      "lesson_id": "da-01",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Three Stages of a Deliberate Attack"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-300-001/FP-001 (para 722.3b) & B-GL-309-003/FT-001 (6-2-1): A Deliberate Attack is the planned and coordinated employment of firepower and manoeuvre to close with and destroy/capture a well-prepared enemy (or after a hasty attack fails) — trading speed for preparation. Three sequential stages ONLY: 1. Mounting (all prep prior to H-Hour: 16-step BP, recce to section level, terrain models & all-ranks briefs, talk/walk/full-speed rehearsals, mark & secure routes/FUP/LD with guides), 2. Assault (begins at H-Hour crossing the LD: Break-In + Fighting Through), 3. Consolidation. Exploitation may follow if ordered by higher, but is NOT a 4th stage."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "da-01-fc-01",
+        "da-01-os-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-300-001/FP-001 para 722.3b & B-GL-309-003/FT-001 Ch 6 Sec 1-2."
+      }
+    },
+    {
+      "lesson_id": "def-01",
+      "node_id": "node-the-defensive",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Fundamentals & Priority of Work (Steps 1-6)"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 7) & B-GL-300-001/FP-001 (para 752): Deliberate Defence (out of contact / time available) vs Hasty Defence (in contact or imminent). At platoon level, Mutual Support takes precedence over depth. Five Liaison Rules: Left to Right, Rear to Front, Higher to Lower, Supporting to Supported, Moving to Static. After recce, eye-level ground check, split-locking trenches, and confirming Stand-to positions, execute Priority of Work Steps 1-6: 1. Security (sentries relieved every 30 min during initial dig), 2. Site Weapons, 3. Clear Fields of Fire (min 100 m; 50 m in very close country), 4. Track Plan, 5. Range Cards, 6. Battle Trenches Stages 1 & 2."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "def-01-fc-01",
+        "def-01-os-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 para 752."
+      }
+    },
+    {
+      "lesson_id": "ha-01",
+      "node_id": "node-hasty-attacks",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Hasty vs Deliberate Triggers & Section Battle Drills 1-3"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-300-001/FP-001 (para 722.3a) & B-GL-309-003/FT-001 (Ch 5-6): A Hasty Attack trades preparation time for speed to exploit an opportunity with readily available forces (minimal recce, NO rehearsals; 5 preparations: map/obs info, prelim orders, brief recce, combat estimate, simple plan). Section Battle Drills 1-3: BD1 Preparation for Battle -> BD2 Reaction to Effective Enemy Fire (TAKE COVER: Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate) -> BD3 Locating the Enemy (Indicate -> Speculative Fire -> Move to Draw Fire)."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "ha-01-os-01",
+        "ha-01-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 para 722.3a & B-GL-309-003/FT-001 Ch 5-6 (V-10 cleared by MorganCameron on 2026-11-27: Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate)."
+      }
+    },
+    {
+      "lesson_id": "rec-01",
+      "node_id": "node-recce",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Recce Types, Principles & Commander's Recce Plan (BP Step 9)"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-392-004/FP-001 (Ch 5, paras 4 & 7) and B-GL-309-003/FT-001 (Ch 3, paras 26-27): Dismounted infantry conducts three recce patrol types — Point, Area, and Route. Guiding rule: stealth and patience are paramount; fight ONLY to accomplish the mission or in self-defence as a last resort. In Battle Procedure Step 9 (Prepare Recce Plan / Conduct Recce), confirm the exact questions to answer, plan R Gp, timings, security, and CAF 5-Point Contingency Plan, then confirm or adjust the outline plan without compromising security."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "rec-01-fc-01",
+        "rec-01-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 Ch 5 & B-GL-309-003/FT-001 Ch 3 (V-12 cleared by MorganCameron on 2026-11-27: dismounted infantry teaches Point, Area, and Route only; Zone Recce excluded as out of scope)."
+      }
+    },
+    {
+      "lesson_id": "u05-cap-01",
+      "node_id": "node-unit05-capstone",
+      "order_index": 1,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Unit 5 Capstone (Part 1): Recce, Attack & Defence Recall Check"
+      },
+      "doctrine_card_i18n": {
+        "en": "No-hint recall check across Unit 5: Point Recce Rel P vs VP & far-side LOA (B-GL-392-004), Section Battle Drill 2 (Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate) & Hasty vs Deliberate triggers, Defensive Priority of Work & reconciled 6 Battle Trench Stages (Stage 4 OHP, Stage 5 OHC, Stage 6 Improvements), and Three Stages of a Deliberate Attack (Mounting, Assault, Consolidation; Exploitation optional, not a 4th stage)."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "u05-cap-tfw-01",
+        "u05-cap-os-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-10 & V-11 cleared by MorganCameron on 2026-11-27: BD2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate; published trench/CF 947 doctrine stands unless DIN PAM later contradicts)."
+      }
+    },
+    {
       "lesson_id": "bt-02",
       "node_id": "node-battle-task-symbols",
       "order_index": 2,
@@ -1434,6 +1729,126 @@
       }
     },
     {
+      "lesson_id": "da-02",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "FUP, LD & Fire Support Control Measures"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 6 Sec 2): Routes, the Forming Up Place (FUP / Attack Position), and the Line of Departure (LD) must be marked and secured ahead of time (with guides, especially at night). Keep time spent in the FUP to an absolute minimum to avoid enemy indirect fire. Synchronize Fire Base and indirect-fire lift/shift signals with redundant primary and backup cues (radio + pre-arranged visual signal) to prevent fratricide at break-in, always observing official B-GL-385-004/PT-001 safety angles and overhead-fire clearances."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "da-02-mp-01",
+        "da-02-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: control-measure and redundant lift/shift discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      }
+    },
+    {
+      "lesson_id": "def-02",
+      "node_id": "node-the-defensive",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Priority of Work (Steps 7-13) & 6 Battle Trench Stages"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 7 & Annex A, MVP reconciled): Priority of Work Steps 7-13 continue: 7. Early Warning & Close Protection (trip flares, Claymores recorded on CF 947, AT mine necklaces), 8. Battle Trenches Stages 3 & 4 (Stage 3 Revet + Elbow Rest 0.25 m x 0.45 m; Stage 4 Shelter Bay + OHP with 0.3-0.5 m packed soil), 9. Obstacles (wire outside grenade-throwing range, protective mines on CF 947, covered by fire), 10. Non-Radio Comms, 11. Alternate & Dummy Positions, 12. Battle Trenches Stages 5 & 6 (Stage 5 OHC light removable weather/concealment shield; Stage 6 Improvements: 45 deg grenade sump, drainage sump, ammo bays, crawl trenches), 13. Admin Areas & Confirmatory Orders."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "def-02-os-01",
+        "def-02-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27: published Battle Trench Stages 4-6 dimensions & CF 947 reporting stand unless DIN PAM later contradicts)."
+      }
+    },
+    {
+      "lesson_id": "ha-02",
+      "node_id": "node-hasty-attacks",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Section Battle Drills 4-7 (Fire Fight to Consolidation)"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 4 Sec 6 & Ch 5 Sec 2): BD4 Winning the Fire Fight (report to Pl Comd, issue G.R.I.T. Fire Control Order to neutralize enemy while doing Combat Estimate) -> BD5 The Approach (NEVER start before winning the firefight; fix bayonets, full mags, G.E.T.M. orders, move to grenade range ideally flanking 90 deg using Platoon/Section/Group/Team F&M only as needed) -> BD6 The Assault ('PREPARE TO ASSAULT!', G.E.T.M., name Grenadier & Trenchman, 'GRENADE!', assault clears trench while Support Group lifts fire to depth) -> BD7 Consolidation ('CONSOLIDATE!', hasty all-round defence facing CATK, ammo/cas state in numbering order, Sect 2IC redistributes ammo, 'SEARCH OBJECTIVE', liaise right)."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 95,
+      "exercise_ids": [
+        "ha-02-os-01",
+        "ha-02-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 4 Sec 6 & Ch 5 Sec 2."
+      }
+    },
+    {
+      "lesson_id": "rec-02",
+      "node_id": "node-recce",
+      "order_index": 2,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Point Recce Conduct (Rel P, VP, LOA & Cloverleaf)"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-392-004/FP-001 (Ch 5, Figs 5-3 & 5-4): After occupying the ORV and completing the listening halt, the Patrol Commander issues a CAF 5-Point Contingency Plan to ORV security and conducts a leader's recce to confirm the objective and select a Release Point (Rel P) and Vantage Point (VP). Leave an observer (or Security A in an 8-man patrol) at the VP with a 5-Point Contingency Plan, return to ORV (challenged), brief the patrol, drop heavy kit (at ORV in 8-man; at Rel P in 4-man), move to Rel P, confirm objective via silent hand signal with VP, drop radio at VP in 4-man recce, set a far-side Limit of Advance (LOA), and launch the Cloverleaf recce from the Rel P (NEVER from the VP)."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 95,
+      "exercise_ids": [
+        "rec-02-os-01",
+        "rec-02-mcq-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-392-004/FP-001 Ch 5 Sections 1-3."
+      }
+    },
+    {
+      "lesson_id": "u05-cap-02",
+      "node_id": "node-unit05-capstone",
+      "order_index": 2,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Unit 5 Capstone (Part 2): Integrated Platoon Operations Check"
+      },
+      "doctrine_card_i18n": {
+        "en": "Integrated operational mastery check linking Reconnaissance intelligence, Hasty vs Deliberate threshold judgement, redundant lift/shift fire coordination (observing B-GL-385-004/PT-001 safety angles), immediate Platoon Battle Drill 3 Consolidation, and interlocking defensive fire-arc siting on synthetic Sector Echo."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 85,
+      "exercise_ids": [
+        "u05-cap-ssd-01",
+        "u05-cap-map-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published lift/shift fire coordination discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      }
+    },
+    {
       "lesson_id": "bt-03",
       "node_id": "node-battle-task-symbols",
       "order_index": 3,
@@ -1696,6 +2111,102 @@
         "status": "confirmed",
         "gate_ids": [],
         "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001 figures stand unless DIN B-GL-385-004/PT-001 or M203A1 PAM later contradicts)."
+      }
+    },
+    {
+      "lesson_id": "da-03",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 3,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Break-In, Fighting Through & Trench Clearing"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (6-2-1 & 6-2-4): Stage 2 Assault starts at H-Hour crossing the LD via marked routes, breaching obstacles under covering fire as fire support maximizes suppression and lifts/shifts to depth on signal. At Break-In, capture enough trench to get the ENTIRE platoon below ground first, then fight outward/depth while the reserve section trails one tactical bound behind to mop up, handle PWs/casualties, or pass through to depth. Six mandatory Night Deliberate Attack rules: limited objectives, NEVER pass one assault group through another, avoid converging on enemy muzzle flashes, avoid grenades exploding above ground level, positive ID before firing, and plan first-light search & daylight resiting."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "da-03-os-01",
+        "da-03-mcq-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 6 Sec 2 (6-2-1 & 6-2-4)."
+      }
+    },
+    {
+      "lesson_id": "def-03",
+      "node_id": "node-the-defensive",
+      "order_index": 3,
+      "mode": "memorize",
+      "srs_profile": "visual_symbol",
+      "title_i18n": {
+        "en": "Arcs of Fire, Fixed Lines & Range Cards"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 7 Sec 2): Always verify every weapon's line of fire with your eye at ground level before split-locking trenches. Assign Stand-to positions (weapons pointing centre of arc), Primary and Secondary arcs converging on the Killing Zone (KZ), and C6 Fixed Lines / FPF tasks. Consolidate individual trench Range Cards into Section and Platoon fire plans. Standard dimensions: Section = 4 trenches ~10 m apart; ~150-200 m between sections; Platoon in open country up to ~300 m frontage x ~100 m depth."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "def-03-fc-01",
+        "def-03-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 7 Sec 2."
+      }
+    },
+    {
+      "lesson_id": "ha-03",
+      "node_id": "node-hasty-attacks",
+      "order_index": 3,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Three Dismounted Platoon Offensive Battle Drills"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 5 Sec 3): Platoon BD1 (Reaction to Section Under Effective Enemy Fire: Pl Comd moves forward & sends Contact Report while Pl 2IC brings rear sections forward out of the fight & summons Sect Comds; Pl Comd chooses section alone / section + support / platoon attack) -> Platoon BD2 (The Hasty Attack: Stage 1 Approach led by section on chosen assault flank -> Pl HQ -> remainder; Stage 2 Assault with fire base boosting rate then shifting across front while reserve section trails 1 bound back to mop up/handle PWs & WIA) -> Platoon BD3 (Consolidation: recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP; Pl 2IC runs CCP/PW point & work party)."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "ha-03-os-01",
+        "ha-03-mcq-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 5 Sec 3."
+      }
+    },
+    {
+      "lesson_id": "rec-03",
+      "node_id": "node-recce",
+      "order_index": 3,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "S.A.L.U.T.E. Reporting & Anti-Compromise Discipline"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-392-004/FP-001 (p. 153-154): Record observations using S.A.L.U.T.E. (Size, Activity, Location, Unit, Time, Equipment) plus a sketch and assault/fire-base positions if tasked. Between Rel P and VP use silent hand signals (or quiet verbal exchange at night) — radio codewords and light recognition signals are NOT advisable close to the enemy. Always return to Rel P from the rear under cover, withdraw VP security, and conduct a quick debrief at Rel P/ORV before departing so multiple soldiers carry the intelligence if separated."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 90,
+      "exercise_ids": [
+        "rec-03-mp-01",
+        "rec-03-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-392-004/FP-001 Ch 5 p. 153-154."
       }
     },
     {
@@ -1966,6 +2477,104 @@
       }
     },
     {
+      "lesson_id": "da-04",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 4,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Consolidation & Battle Admin (Platoon Battle Drill 3)"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 5 Sec 3 & Ch 6): Immediately upon capture, execute Stage 3 Consolidation (Platoon Battle Drill 3): face the most likely counter-attack (CATK) axis, recall the fire base, establish central Pl HQ, send SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/siting, and post an OP on the CATK route. Delegate Battle Admin to Pl 2IC + Sect 2ICs + 1 soldier/section work party (CCP/PW point, ammo/casualty state to CSM, redistribute ammo, evacuate WIA/PWs, search enemy dead) so Pl Comd prepares immediately for enemy CATK. After a night attack, search carefully at first light and adjust to daylight layout."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 95,
+      "exercise_ids": [
+        "da-04-os-01",
+        "da-04-mp-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 5 Sec 3 & Ch 6."
+      }
+    },
+    {
+      "lesson_id": "def-04",
+      "node_id": "node-the-defensive",
+      "order_index": 4,
+      "mode": "memorize",
+      "srs_profile": "procedural_sequence",
+      "title_i18n": {
+        "en": "Defensive Routine, Stand-To & Reverse-Slope Trade-offs"
+      },
+      "doctrine_card_i18n": {
+        "en": "Per B-GL-309-003/FT-001 (Ch 7 Sec 4): Routine Stand-To runs 30 min before to 30 min after first & last light (plus on completion & during clearance patrols; always SITREP higher). Sentry scales: Contact Not Imminent = 1 day / 2 night per Platoon; Contact Imminent = 1 day / 2 night per Section (shifts <= 2 hrs, staggered). Weapon cleaning is staggered — strip ONLY ONE LMG at a time per section. STANAG 2159 Challenging Procedure changes passwords daily at 1200 hrs. Use a Reverse Slope when enemy long-range direct fire dominates the forward slope (dominate crest by fire; post OPs/standing patrols forward at night)."
+      },
+      "estimated_minutes": 3,
+      "min_accuracy_pct": 85,
+      "exercise_ids": [
+        "def-04-tfw-01",
+        "def-04-mcq-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 7 Sec 1 & 4."
+      }
+    },
+    {
+      "lesson_id": "ha-04",
+      "node_id": "node-hasty-attacks",
+      "order_index": 4,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Contact! 60-Second Platoon Quick Attack Drill"
+      },
+      "doctrine_card_i18n": {
+        "en": "Apply Platoon Battle Drills 1-3 on synthetic Sector Delta: keep the contact section suppressing as the fire base, route assaulting sections via covered ground onto a 90 deg flanking assault position at grenade range (avoiding exposed frontal meadows), issue Quick Dismounted Attack Battle Orders (Terrain -> Enemy -> Mission -> Execution), and execute Platoon BD3 Consolidation immediately on capture."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 85,
+      "exercise_ids": [
+        "ha-04-map-01",
+        "ha-04-map-02",
+        "ha-04-ssd-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-309-003/FT-001 Ch 3 (3-2-24) & Ch 5 Sec 3; uses synthetic plate map_hasty_sector_delta."
+      }
+    },
+    {
+      "lesson_id": "rec-04",
+      "node_id": "node-recce",
+      "order_index": 4,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Map Drill: Plan a Commander's & Point Recce"
+      },
+      "doctrine_card_i18n": {
+        "en": "Apply B-GL-392-004/FP-001 Ch 5 on synthetic Sector Charlie: site the Vantage Point (VP) on concealed ground off the skyline overlooking Obj BIRCH, launch your Cloverleaf recce loop from the covered Release Point (Rel P) — never straight out of the VP — bounded by the far-side Limit of Advance (LOA), and fit your commander's recce cleanly inside the Platoon 1/3-2/3 timeline."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "rec-04-map-01",
+        "rec-04-map-02",
+        "rec-04-ssd-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-392-004/FP-001 Ch 5 & B-GL-309-003/FT-001 Ch 3; uses synthetic plate map_recce_sector_charlie."
+      }
+    },
+    {
       "lesson_id": "bt-05",
       "node_id": "node-battle-task-symbols",
       "order_index": 5,
@@ -2232,6 +2841,104 @@
       }
     },
     {
+      "lesson_id": "da-05",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 5,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Capstone Map Drill: Plan a Platoon Deliberate Attack"
+      },
+      "doctrine_card_i18n": {
+        "en": "Apply B-GL-309-003/FT-001 Ch 6 on synthetic Sector Echo: site a concealed Forming Up Place (FUP) short of the Alder Creek LD (minimizing FUP dwell time), trace the assault axis crossing the LD onto the flanking break-in of Obj SPRUCE through to the LOE while avoiding the enemy's frontal valley killing zone, and orient the Fire Base on the East Wooded Knoll for clear flanking suppression."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 85,
+      "exercise_ids": [
+        "da-05-map-01",
+        "da-05-map-02",
+        "da-05-ssd-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-309-003/FT-001 Ch 6 & B-GL-300-001/FP-001 para 722.3b; uses synthetic plate map_ops_sector_echo."
+      }
+    },
+    {
+      "lesson_id": "def-05",
+      "node_id": "node-the-defensive",
+      "order_index": 5,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Map Drill: Site a Platoon Defensive Position"
+      },
+      "doctrine_card_i18n": {
+        "en": "Apply B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 para 765 on synthetic Sector Echo: build the defence around the Killing Zone (KZ) and key direct-fire weapons (C6 SF GPMG & anti-armour) sited on concealed flanking terrain for enfilade grazing fire, control Vital Ground Ridge 240 without sitting skylined on obvious crests, and confirm every trench from the enemy's vantage point."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "def-05-map-01",
+        "def-05-map-02",
+        "def-05-ssd-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 Ch 7; uses synthetic plate map_ops_sector_echo."
+      }
+    },
+    {
+      "lesson_id": "ha-05",
+      "node_id": "node-hasty-attacks",
+      "order_index": 5,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Overmatch Recognition: When NOT to Go Hasty"
+      },
+      "doctrine_card_i18n": {
+        "en": "Speed cannot overcome a well-prepared, dug-in enemy with interlocking machine guns and obstacles. When contact reveals overmatch beyond platoon hasty capability, avoid a piecemeal attack — fix/suppress from cover, report accurate enemy dispositions to the OC, and set conditions for a coordinated Deliberate Attack (B-GL-300-001 para 722.3b)."
+      },
+      "estimated_minutes": 4,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "ha-05-ssd-01",
+        "ha-05-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-300-001/FP-001 para 722.3 & B-GL-309-003/FT-001 Ch 5-6."
+      }
+    },
+    {
+      "lesson_id": "rec-05",
+      "node_id": "node-recce",
+      "order_index": 5,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Recce-to-Plan Adaptation & Compromise Drill"
+      },
+      "doctrine_card_i18n": {
+        "en": "Reconnaissance exists to confirm or deny map deductions and adapt the outline plan before committing the main body. When recce uncovers unmapped obstacles or enemy shifts, update the outline plan and issue a Supplementary Warning Order (BP Step 11). If compromised on recce, break contact immediately rather than getting drawn into a decisive firefight."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "rec-05-ssd-01",
+        "rec-05-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-392-004/FP-001 Ch 5 & B-GL-300-001/FP-001 Fig 6-12."
+      }
+    },
+    {
       "lesson_id": "bt-06",
       "node_id": "node-battle-task-symbols",
       "order_index": 6,
@@ -2375,6 +3082,54 @@
         "status": "confirmed",
         "gate_ids": [],
         "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Charlie accepted)."
+      }
+    },
+    {
+      "lesson_id": "da-06",
+      "node_id": "node-deliberate-attacks",
+      "order_index": 6,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Capstone Execution & Reorg Under Friction"
+      },
+      "doctrine_card_i18n": {
+        "en": "Under combat friction during a deliberate attack, fratricide prevention and immediate counter-attack readiness come first: execute pre-arranged redundant lift/shift fire signals if radio drops (observing official B-GL-385-004/PT-001 safety angles), never pass one assault group through another at night, recall the fire base immediately on consolidation, delegate Battle Admin to Pl 2IC, and never launch unauthorized exploitation past the LOE."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 85,
+      "exercise_ids": [
+        "da-06-ssd-01",
+        "da-06-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published tactical execution & lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      }
+    },
+    {
+      "lesson_id": "def-06",
+      "node_id": "node-the-defensive",
+      "order_index": 6,
+      "mode": "apply",
+      "srs_profile": "tactical_scenario",
+      "title_i18n": {
+        "en": "Defensive Crisis & Counter-Penetration Drill"
+      },
+      "doctrine_card_i18n": {
+        "en": "In limited visibility and electronic warfare, survival depends on Priority of Work discipline executed beforehand: non-radio comms (line/runners), C6 Fixed Lines/FPF, DF indirect targets, pre-planned secondary arcs for depth sections, strict track plans, and staggered weapon maintenance."
+      },
+      "estimated_minutes": 5,
+      "min_accuracy_pct": 80,
+      "exercise_ids": [
+        "def-06-ssd-01",
+        "def-06-tfw-01"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-309-003/FT-001 Ch 7."
       }
     },
     {
@@ -4414,6 +5169,1796 @@
       }
     },
     {
+      "exercise_id": "da-01-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.definition_three_stages_and_surprise",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 1,
+      "skill_tags": [
+        "deliberate-attacks",
+        "three-stages"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Review the CAF definition of a Deliberate Attack, its Three Sequential Stages, Exploitation rule, and achieving surprise without speed."
+      },
+      "explanation_i18n": {
+        "en": "B-GL-309-003 (6-2-1) defines exactly three sequential stages — Mounting, Assault (Break-In + Fighting Through), and Consolidation — with Exploitation optional if ordered by higher."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "da-fc-def",
+            "front_i18n": {
+              "en": "Official Definition (B-GL-300-001 para 722.3b)"
+            },
+            "back_i18n": {
+              "en": "Planned and coordinated employment of firepower and manoeuvre to close with and destroy/capture a well-prepared enemy (or after a hasty attack fails) — trades speed for preparation."
+            }
+          },
+          {
+            "card_id": "da-fc-stages",
+            "front_i18n": {
+              "en": "Three Sequential Stages of an Attack (B-GL-309-003, 6-2-1)"
+            },
+            "back_i18n": {
+              "en": "1. Mounting (all preparation prior to H-Hour), 2. Assault (begins at H-Hour crossing LD: Break-In + Fighting Through), 3. Consolidation."
+            }
+          },
+          {
+            "card_id": "da-fc-exploit",
+            "front_i18n": {
+              "en": "Is Exploitation a 4th Stage of an Attack?"
+            },
+            "back_i18n": {
+              "en": "NO. Exploitation may follow Consolidation if ordered by higher to destroy enemy coherence, but it is NOT one of the three formal stages."
+            }
+          },
+          {
+            "card_id": "da-fc-surprise",
+            "front_i18n": {
+              "en": "How a Deliberate Attack Achieves Surprise Without Speed"
+            },
+            "back_i18n": {
+              "en": "Through night/limited visibility, deception measures, an unexpected axis of approach, or infiltration. (Normally executed as part of a Company/Combat Team; exception: Platoon Fighting Patrol Raid.)"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "da-01-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.stage1_mounting_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order Stage 1 (Mounting) preparation steps prior to H-Hour in a Deliberate Attack (B-GL-309-003 Ch 6)."
+      },
+      "explanation_i18n": {
+        "en": "Stage 1 (Mounting) encompasses all preparation before H-Hour: full 16-Step BP, section-level recce, models & all-ranks briefs, talk/walk/full-speed rehearsals, and securing/marking routes, FUP, and LD with guides."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "mnt_s1_bp",
+            "label_i18n": {
+              "en": "Receive Company/Combat Team orders and execute full 16-Step Battle Procedure prioritizing thorough preparation over speed"
+            }
+          },
+          {
+            "id": "mnt_s2_recce",
+            "label_i18n": {
+              "en": "Conduct detailed commander's recce down to section level (enemy dispositions, DF tasks, obstacles, routes, FUP/LD, fire base, weakness)"
+            }
+          },
+          {
+            "id": "mnt_s3_models",
+            "label_i18n": {
+              "en": "Build terrain models/sketches for SMESC O Gp orders and all-ranks briefings by Company and Platoon Commanders"
+            }
+          },
+          {
+            "id": "mnt_s4_rehearse",
+            "label_i18n": {
+              "en": "Conduct progressive rehearsals (talk-through -> walk-through -> full-speed, including night rehearsals if night attack) & deception"
+            }
+          },
+          {
+            "id": "mnt_s5_mark_fup_ld",
+            "label_i18n": {
+              "en": "Mark and secure routes, Forming Up Place (FUP / Attack Posn), and Line of Departure (LD) ahead of time; deploy guides"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "mnt_s1_bp",
+          "mnt_s2_recce",
+          "mnt_s3_models",
+          "mnt_s4_rehearse",
+          "mnt_s5_mark_fup_ld"
+        ],
+        "critical_step_ids": [
+          "mnt_s2_recce",
+          "mnt_s4_rehearse",
+          "mnt_s5_mark_fup_ld"
+        ]
+      }
+    },
+    {
+      "exercise_id": "da-02-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.control_measures_fup_ld_loe_firebase",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "deliberate-attacks",
+        "control-measures"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-331-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each Deliberate Attack control measure to its exact tactical purpose."
+      },
+      "explanation_i18n": {
+        "en": "Clear control measures — FUP, LD/H-Hour, Fire Base/Fixed Lines, and LOE — synchronize movement and supporting fires during a Deliberate Attack (B-GL-309-003 Ch 6)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "cm_fup",
+            "left_i18n": {
+              "en": "Forming Up Place (FUP / Attack Position)"
+            },
+            "right_i18n": {
+              "en": "Concealed, secured final deployment area short of the LD where assault sections shake into formation — dwell time kept to an absolute minimum"
+            }
+          },
+          {
+            "pair_id": "cm_ld_hhour",
+            "left_i18n": {
+              "en": "Line of Departure (LD) & H-Hour"
+            },
+            "right_i18n": {
+              "en": "Clearly identifiable terrain line crossed at H-Hour marking the start of Stage 2 (Assault) and coordinating timing across assaulting elements"
+            }
+          },
+          {
+            "pair_id": "cm_fb",
+            "left_i18n": {
+              "en": "Fire Base & Fixed Lines"
+            },
+            "right_i18n": {
+              "en": "Suppresses objective during approach/breach, aids night navigation on flanks, and lifts/shifts to depth on pre-arranged redundant signals"
+            }
+          },
+          {
+            "pair_id": "cm_loe",
+            "left_i18n": {
+              "en": "Limit of Exploitation (LOE)"
+            },
+            "right_i18n": {
+              "en": "Far-side control line beyond which assaulting forces must NOT advance without orders, preventing fratricide and overextension into friendly indirect fire"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "da-02-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.fup_dwell_time_and_lift_shift_redundancy",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: redundant lift/shift signal discipline & minimal FUP dwell time stand; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this FUP and fire-support lift/shift statement and choose the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Minimize dwell time in the FUP (ideally pass smoothly through on marked, secured routes with guides) and ALWAYS establish redundant primary + backup lift/shift fire signals so radio failure never causes fratricide or premature loss of suppression. Always follow official B-GL-385-004/PT-001 tables for exact C6 wartime safety angles (mils) and overhead-fire clearances."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "Assaulting sections should arrive in the FUP 45 minutes before H-Hour to rest together, and a single voice-radio call is sufficient to lift and shift C6 and indirect fire at Break-In."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_min_fup_redundant_signals",
+            "label_i18n": {
+              "en": "Time in the FUP must be kept to an absolute minimum (concentrated troops are prime indirect-fire targets), and lift/shift fire cues require redundant primary + backup signals (e.g., radio + pre-arranged visual flare/smoke) respecting B-GL-385-004/PT-001 C6 safety angles."
+            }
+          },
+          {
+            "id": "rat_long_fup_single_radio",
+            "label_i18n": {
+              "en": "Resting 45 minutes in the FUP improves morale, and VHF voice radio never fails during a break-in."
+            }
+          },
+          {
+            "id": "rat_no_lift_shift",
+            "label_i18n": {
+              "en": "Fire bases stop shooting 500 metres before the assault reaches the objective so no lift/shift signal is required."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_min_fup_redundant_signals",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "da-03-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.night_attack_six_mandatory_rules",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Which set correctly states mandatory Night Deliberate Attack control rules from B-GL-309-003/FT-001 (6-2-4)?"
+      },
+      "explanation_i18n": {
+        "en": "B-GL-309-003/FT-001 (6-2-4) specifies six strict Night Deliberate Attack rules to prevent fratricide and disorientation: limited objectives, NEVER pass one assault group through another, avoid converging on enemy muzzle flashes, avoid grenades exploding above ground level, positively ID before firing, and plan first-light search & daylight layout adjustment in orders."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_night_rules_correct",
+            "label_i18n": {
+              "en": "Assign limited objectives; NEVER pass one assault group through another (fratricide risk); avoid converging on enemy muzzle flashes; avoid grenades exploding above ground; positively ID friend from foe before firing; plan first-light search & daylight resiting."
+            }
+          },
+          {
+            "id": "opt_pass_through_night",
+            "label_i18n": {
+              "en": "Pass the depth assault section straight through the lead assault section in the dark, and have all sections converge on the brightest enemy muzzle flash."
+            }
+          },
+          {
+            "id": "opt_airburst_grenades",
+            "label_i18n": {
+              "en": "Detonate hand grenades above ground level for maximum illumination, and keep night trench positions unchanged after first light."
+            }
+          },
+          {
+            "id": "opt_unlimited_obj",
+            "label_i18n": {
+              "en": "Assign deep, unlimited exploitation objectives at night and fire on any movement without positive ID."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_night_rules_correct",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "da-03-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.stage2_assault_breakin_and_fighting_through",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order Stage 2 (Assault) execution from H-Hour LD crossing through Fighting Through (B-GL-309-003 Ch 6)."
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-309-003 Ch 6, consolidate the Break-In by capturing enough trench to get the entire platoon below ground first (minimizing exposure to enemy defensive fires), then clear outward/depth with the reserve section trailing one tactical bound behind."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "aslt_s1_ld",
+            "label_i18n": {
+              "en": "Move via marked routes/guides and cross the LD at H-Hour (using flank fixed-line MGs / arty as night nav aids if at night)"
+            }
+          },
+          {
+            "id": "aslt_s2_breach_supp",
+            "label_i18n": {
+              "en": "Breach obstacles under covering fire as Fire Base & indirect fire maximize suppression on the objective"
+            }
+          },
+          {
+            "id": "aslt_s3_lift_shift",
+            "label_i18n": {
+              "en": "Trigger pre-arranged lift/shift signal to move Fire Base & indirect fire to depth as assault closes on Break-In"
+            }
+          },
+          {
+            "id": "aslt_s4_below_ground",
+            "label_i18n": {
+              "en": "Break-In: capture enough trench immediately to get the ENTIRE platoon below ground first"
+            }
+          },
+          {
+            "id": "aslt_s5_fight_through",
+            "label_i18n": {
+              "en": "Fight Through outward/depth via F&M & Trench Clearing while Reserve Section trails one tactical bound behind to mop up, take PWs/WIA, or pass through to depth"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "aslt_s1_ld",
+          "aslt_s2_breach_supp",
+          "aslt_s3_lift_shift",
+          "aslt_s4_below_ground",
+          "aslt_s5_fight_through"
+        ],
+        "critical_step_ids": [
+          "aslt_s3_lift_shift",
+          "aslt_s4_below_ground"
+        ]
+      }
+    },
+    {
+      "exercise_id": "da-04-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.consolidation_command_and_admin_roles",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "deliberate-attacks",
+        "consolidation"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each Platoon Consolidation role (Platoon Battle Drill 3) to its immediate post-capture duty."
+      },
+      "explanation_i18n": {
+        "en": "Clean division of labour during Stage 3 Consolidation keeps the Platoon Commander focused on the enemy counter-attack while Pl 2IC runs CCP/PW/ammo/casualty Battle Admin."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "role_plcomd",
+            "left_i18n": {
+              "en": "Platoon Commander"
+            },
+            "right_i18n": {
+              "en": "Recalls fire base, sets central Pl HQ, sends 'POSITION CAPTURED CONSOLIDATING', confirms arcs/siting & CATK OP, prepares to defeat CATK"
+            }
+          },
+          {
+            "pair_id": "role_pl2ic",
+            "left_i18n": {
+              "en": "Platoon 2IC"
+            },
+            "right_i18n": {
+              "en": "Leads Battle Admin with Sect 2ICs & 1 soldier/section work party: CCP/PW point, compiles & sends ammo/casualty state to Pl Comd & CSM, coordinates resupply/evac"
+            }
+          },
+          {
+            "pair_id": "role_sectcomd",
+            "left_i18n": {
+              "en": "Section Commanders"
+            },
+            "right_i18n": {
+              "en": "Site trenches & LMG/SRAAW arcs facing CATK axis, order shell scrapes, search objective, liaise right"
+            }
+          },
+          {
+            "pair_id": "role_firebase",
+            "left_i18n": {
+              "en": "Fire Base (C6 / Support Element)"
+            },
+            "right_i18n": {
+              "en": "Moves forward immediately on recall to integrate onto the primary enemy CATK approach"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "da-04-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.stage3_consolidation_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order Stage 3 (Consolidation / Platoon Battle Drill 3) actions upon capturing a deliberate attack objective."
+      },
+      "explanation_i18n": {
+        "en": "Consolidation is when a newly captured platoon is most vulnerable to counter-attack: face the CATK axis, recall the fire base, establish central Pl HQ, send 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP, and delegate Battle Admin to Pl 2IC."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "con_s1_face_recall",
+            "label_i18n": {
+              "en": "Face most likely enemy counter-attack (CATK) axis, immediately recall Fire Base forward, and establish central Pl HQ"
+            }
+          },
+          {
+            "id": "con_s2_sitrep_arcs",
+            "label_i18n": {
+              "en": "Send SITREP ('POSITION CAPTURED CONSOLIDATING'), confirm section siting/interlocking arcs & site C6/84mm on CATK approaches, post OP on CATK route"
+            }
+          },
+          {
+            "id": "con_s3_battle_admin",
+            "label_i18n": {
+              "en": "Pl 2IC + Sect 2ICs + 1 soldier/section work party run Battle Admin (CCP/PW point, ammo/cas state to CSM, redistribute ammo, evacuate WIA/PWs, search enemy dead)"
+            }
+          },
+          {
+            "id": "con_s4_defeat_catk",
+            "label_i18n": {
+              "en": "Prepare for & defeat enemy counter-attack (after night attack: search area carefully at first light & adjust to daylight layout) OR execute Exploitation ONLY if ordered by higher"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "con_s1_face_recall",
+          "con_s2_sitrep_arcs",
+          "con_s3_battle_admin",
+          "con_s4_defeat_catk"
+        ],
+        "critical_step_ids": [
+          "con_s1_face_recall",
+          "con_s2_sitrep_arcs"
+        ]
+      }
+    },
+    {
+      "exercise_id": "da-05-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.map_place_concealed_fup",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "map-place-symbol"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Place the Forming Up Place (FUP / Attack Position) symbol on Sector Echo for a Platoon Deliberate Attack on Obj SPRUCE (Ridge 240)."
+      },
+      "explanation_i18n": {
+        "en": "A well-sited FUP lies on concealed, covered ground immediately short of the LD, marked and secured in advance by guides so the platoon minimizes dwell time before crossing the LD at H-Hour (B-GL-309-003 Ch 6)."
+      },
+      "asset_refs": [
+        "map_ops_sector_echo"
+      ],
+      "is_active": true,
+      "exercise_type": "map_place_symbol",
+      "payload": {
+        "map_asset_id": "map_ops_sector_echo",
+        "mission_directive_i18n": {
+          "en": "Your platoon is assaulting Obj SPRUCE (Ridge 240) from the south, crossing Alder Creek (LD) at H-Hour. Place the FUP on concealed, defiladed ground short of the LD with covered access to your western break-in flank."
+        },
+        "symbol_id": "fup_attack_position",
+        "symbol_label_i18n": {
+          "en": "Forming Up Place (FUP / Attack Posn)"
+        },
+        "colour_code": "black",
+        "requires_orientation_deg": false
+      },
+      "grading_rubric": {
+        "target_center": {
+          "x": 0.3,
+          "y": 0.8
+        },
+        "tolerance_radius": 0.12,
+        "model_callout_i18n": {
+          "en": "The South Woodline Defilade provides concealment from Obj SPRUCE observation right behind the western end of Alder Creek (LD), allowing assaulting sections to shake out briefly and cross the LD immediately at H-Hour."
+        }
+      }
+    },
+    {
+      "exercise_id": "da-05-map-02",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.map_trace_assault_axis_ld_to_loe",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "deliberate-attacks",
+        "map-trace-draw"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Draw the Deliberate Attack Assault Axis from the South Woodline FUP across Alder Creek (LD), bypassing the Spruce Valley KZ onto the western flank of Obj SPRUCE through to the North Logging Track (LOE)."
+      },
+      "explanation_i18n": {
+        "en": "Integrating FUP, LD, covered flanking approach, flanking Fire Base orientation, Break-In, and LOE prevents crossing your own fire support and avoids walking headlong into an enemy killing zone."
+      },
+      "asset_refs": [
+        "map_ops_sector_echo"
+      ],
+      "is_active": true,
+      "exercise_type": "map_trace_draw",
+      "payload": {
+        "map_asset_id": "map_ops_sector_echo",
+        "mission_directive_i18n": {
+          "en": "Trace the assaulting sections' axis departing the South Woodline FUP, crossing Alder Creek (LD) on the west, staying clear of the enemy's Spruce Valley KZ and your own East Knoll Fire Base line of fire, breaking into Obj SPRUCE from the west flank, and halting at the North Logging Track (LOE)."
+        },
+        "line_type": "deliberate_attack_axis",
+        "line_label_i18n": {
+          "en": "Deliberate Attack Axis (FUP -> LD -> West Break-In -> Obj SPRUCE -> LOE)"
+        },
+        "colour_code": "black",
+        "line_style": "solid"
+      },
+      "grading_rubric": {
+        "corridor_waypoints": [
+          {
+            "x": 0.3,
+            "y": 0.8
+          },
+          {
+            "x": 0.3,
+            "y": 0.66
+          },
+          {
+            "x": 0.28,
+            "y": 0.44
+          },
+          {
+            "x": 0.42,
+            "y": 0.3
+          },
+          {
+            "x": 0.5,
+            "y": 0.24
+          },
+          {
+            "x": 0.5,
+            "y": 0.14
+          }
+        ],
+        "buffer_radius": 0.12,
+        "require_direction_order": false,
+        "model_callout_i18n": {
+          "en": "This western flanking axis crosses the LD cleanly at H-Hour, avoids the enemy's central Spruce Valley KZ, stays nearly 90 degrees off the East Wooded Knoll Fire Base line of fire, breaks into Obj SPRUCE to get the platoon below ground, and stops cleanly at the LOE."
+        }
+      }
+    },
+    {
+      "exercise_id": "da-05-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.copped_firebase_and_fup_justification",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "deliberate-attacks",
+        "copped"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Using COPPED on Sector Echo, why is the East Wooded Knoll superior to the South Woodline FUP for siting the Platoon Fire Base?"
+      },
+      "explanation_i18n": {
+        "en": "COPPED terrain analysis favours a flanking Fire Base with clear observation and fire positions offset from the assault axis: it maximizes suppression duration right up to the lift/shift cue while reducing fratricide risk."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "Your sections are crossing Alder Creek on the west to break into Obj SPRUCE from the western flank. You must decide whether to site the C6/support Fire Base on the East Wooded Knoll or directly behind the assaulting sections in the South Woodline."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_east_knoll_flanking",
+            "label_i18n": {
+              "en": "The East Wooded Knoll gives clear observation/fields of fire onto Obj SPRUCE from a flanking angle (~90 deg to the western assault), allowing sustained suppression longer into Break-In without overhead-fire complications and shifting cleanly to depth/east."
+            }
+          },
+          {
+            "id": "opt_south_behind_assault",
+            "label_i18n": {
+              "en": "Placing the Fire Base straight behind the assaulting sections in the South Woodline is better because troops can march directly through the beaten zone."
+            }
+          },
+          {
+            "id": "opt_no_firebase",
+            "label_i18n": {
+              "en": "A deliberate attack does not need a Fire Base once indirect artillery fires are planned."
+            }
+          },
+          {
+            "id": "opt_valley_floor",
+            "label_i18n": {
+              "en": "Place the Fire Base in the open Spruce Valley Floor so the gunners are closer to the wire."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_east_knoll_flanking",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "da-06-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.capstone_lift_shift_radio_failure_and_catk",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "deliberate-attacks",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001",
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: redundant lift/shift signal & consolidation sequence stand; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      },
+      "prompt_i18n": {
+        "en": "Your assaulting section reaches the pre-planned lift/shift trigger line on Obj SPRUCE, but your primary radio dies while the Fire Base C6 is still firing rapid bursts. What is your immediate sequence?"
+      },
+      "explanation_i18n": {
+        "en": "Redundant lift/shift signals save lives when radios fail: execute the pre-arranged backup cue immediately, secure the Break-In below ground, clear to the LOE (never past without orders), and immediately transition into Platoon BD3 Consolidation facing the northern CATK avenue (always observing official B-GL-385-004/PT-001 safety-angle tables)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "H+12 min: 1 Section is at the western Break-In point of Obj SPRUCE; your platoon radio handset fails mid-transmission. Your SMESC Orders specified a redundant backup visual signal (pre-arranged flare/smoke) to shift C6 fire to the eastern depth trenches. Enemy dismounts are expected to counter-attack down the North Logging Track within minutes of capture."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_backup_signal_breakin_consolidate",
+            "label_i18n": {
+              "en": "Immediately fire the pre-arranged backup visual signal to shift C6 fire to depth (observing B-GL-385-004/PT-001 safety angles), break in to get the platoon below ground, clear to LOE, then execute Platoon BD3 Consolidation facing north (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate Battle Admin to Pl 2IC)."
+            }
+          },
+          {
+            "id": "opt_rush_into_c6_fire",
+            "label_i18n": {
+              "en": "Order 1 Section to charge directly through active C6 fire without shifting it so you do not lose momentum."
+            }
+          },
+          {
+            "id": "opt_halt_in_open_fix_radio",
+            "label_i18n": {
+              "en": "Halt both assaulting sections in the open for 10 minutes to troubleshoot the radio battery before resuming."
+            }
+          },
+          {
+            "id": "opt_pursue_past_loe",
+            "label_i18n": {
+              "en": "Once Obj SPRUCE falls, skip recalling the fire base and chase retreating enemy 600 metres past the LOE without higher orders."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_backup_signal_breakin_consolidate",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "da-06-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "deliberate.diagnose_fatal_attack_failures",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "deliberate-attacks",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this post-capture consolidation statement and select the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Per B-GL-309-003 Ch 5-6, the Platoon Commander delegates Battle Admin (CCP/PW/ammo/cas/search dead) to Pl 2IC so the Pl Comd stays focused on defeating enemy counter-attacks, recalls the Fire Base immediately, and always plans first-light clearing and daylight resiting after a night attack."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "After capturing an objective in a night Deliberate Attack, the Platoon Commander should personally run the PW/CCP point and ammo redistribution while leaving the Fire Base at its old support knoll, and skip searching the area again at first light."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_delegate_admin_recall_fb_firstlight",
+            "label_i18n": {
+              "en": "The Platoon Commander MUST immediately recall the Fire Base, confirm CATK arcs/OP, and focus on defeating an enemy counter-attack — delegating PW/CCP/ammo Battle Admin to Pl 2IC — and MUST plan a careful first-light search & daylight layout adjustment after a night attack."
+            }
+          },
+          {
+            "id": "rat_plcomd_runs_ccp",
+            "label_i18n": {
+              "en": "The Platoon Commander personally handles all PWs and ammo counts while the Fire Base remains indefinitely at its old knoll."
+            }
+          },
+          {
+            "id": "rat_night_layout_permanent",
+            "label_i18n": {
+              "en": "Night consolidation trenches never require first-light searching or daylight adjustment."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_delegate_admin_recall_fb_firstlight",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "def-01-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.types_fundamentals_and_5_liaison_rules",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 1,
+      "skill_tags": [
+        "the-defensive",
+        "fundamentals"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Review the Types of Defence, Fundamentals of Defence, and Five Liaison Rules (B-GL-309-003 Ch 7 & B-GL-300-001 para 752)."
+      },
+      "explanation_i18n": {
+        "en": "B-GL-309-003/FT-001 Ch 7 establishes Deliberate vs. Hasty Defence, Mutual Support over depth at platoon level, and the Five Liaison Rules."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "def-fc-types",
+            "front_i18n": {
+              "en": "Two Types of Defence (B-GL-309-003, 7-1-1)"
+            },
+            "back_i18n": {
+              "en": "Deliberate Defence (conducted out of contact with time available for full siting, digging, obstacles & rehearsals) vs. Hasty Defence (conducted in contact or when contact is imminent)."
+            }
+          },
+          {
+            "card_id": "def-fc-mutual",
+            "front_i18n": {
+              "en": "Mutual Support vs. Depth at Platoon Level"
+            },
+            "back_i18n": {
+              "en": "At platoon level, Mutual Support takes precedence over depth so adjacent sections and trenches continuously cover each other's fronts and flanks."
+            }
+          },
+          {
+            "card_id": "def-fc-liaison",
+            "front_i18n": {
+              "en": "Five CAF Liaison Rules (B-GL-309-003, 7-1-2)"
+            },
+            "back_i18n": {
+              "en": "1. Left to Right, 2. Rear to Front, 3. Higher to Lower, 4. Supporting to Supported, 5. Moving to Static."
+            }
+          },
+          {
+            "card_id": "def-fc-prep",
+            "front_i18n": {
+              "en": "Minimum Defensive Preparation Timings (7-2-3)"
+            },
+            "back_i18n": {
+              "en": "Main position with OHP + surface mines = 24 hrs (+2 ambush positions per section = 36 hrs; +several = 48 hrs)."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "def-01-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.priority_of_work_steps_1_to_6",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order Defensive Priority of Work Steps 1 through 6 (B-GL-309-003/FT-001 Ch 7) after initial siting and split-locking."
+      },
+      "explanation_i18n": {
+        "en": "Never start digging before posting security, verifying weapon arcs at ground level, clearing fields of fire, enforcing a track plan, and producing range cards (B-GL-309-003 Ch 7)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "pow_1_sec",
+            "label_i18n": {
+              "en": "1. Security — post sentries, standing patrols & OPs (relieve sentries every 30 min during initial dig)"
+            }
+          },
+          {
+            "id": "pow_2_site",
+            "label_i18n": {
+              "en": "2. Site Weapons — confirm primary & secondary arcs converging on the Killing Zone"
+            }
+          },
+          {
+            "id": "pow_3_clear",
+            "label_i18n": {
+              "en": "3. Clear Fields of Fire — min 100 m (50 m in very close country), preserving concealment"
+            }
+          },
+          {
+            "id": "pow_4_track",
+            "label_i18n": {
+              "en": "4. Track Plan — confirm & enforce strict concealed movement routes"
+            }
+          },
+          {
+            "id": "pow_5_rcard",
+            "label_i18n": {
+              "en": "5. Range Cards — individual trench range cards consolidated into Section & Platoon fire plans"
+            }
+          },
+          {
+            "id": "pow_6_dig12",
+            "label_i18n": {
+              "en": "6. Battle Trenches Stages 1 & 2 — Stage 1 Shell Scrape -> Stage 2 Fire Trench"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "pow_1_sec",
+          "pow_2_site",
+          "pow_3_clear",
+          "pow_4_track",
+          "pow_5_rcard",
+          "pow_6_dig12"
+        ],
+        "critical_step_ids": [
+          "pow_1_sec",
+          "pow_2_site",
+          "pow_4_track"
+        ]
+      }
+    },
+    {
+      "exercise_id": "def-02-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.six_battle_trench_stages_reconciled",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "battle-trenches"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27: reconciled Stages 4-6 & dimensions stand unless DIN PAM later contradicts)."
+      },
+      "prompt_i18n": {
+        "en": "Match each Battle Trench stage (B-GL-309-003 Ch 7 Annex A — MVP reconciled) to its exact protective specification."
+      },
+      "explanation_i18n": {
+        "en": "Never invert OHP and OHC: per B-GL-309-003/FT-001 Ch 7 Annex A, Stage 4 is Shelter Bay + OHP (0.3-0.5 m packed soil against artillery/mortar fragments), Stage 5 is OHC (light removable concealment/weather/chemical shield), and Stage 6 is Improvements (45 deg grenade sump, drainage sump, ammo bays, crawl trenches)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "stg_1_2",
+            "left_i18n": {
+              "en": "Stages 1 & 2 — Shell Scrape -> Fire Trench"
+            },
+            "right_i18n": {
+              "en": "Stage 1: 2.0 m x 0.75 m prone depth -> Stage 2: 1.6 m x 0.75 m x 1.4 m deep (or armpit depth)"
+            }
+          },
+          {
+            "pair_id": "stg_3",
+            "left_i18n": {
+              "en": "Stage 3 — Revet Fire Trench + Elbow Rest"
+            },
+            "right_i18n": {
+              "en": "Revetment walls plus elbow rest 0.25 m deep x 0.45 m wide"
+            }
+          },
+          {
+            "pair_id": "stg_4_ohp",
+            "left_i18n": {
+              "en": "Stage 4 — Shelter Bay + OHP (Overhead Protection)"
+            },
+            "right_i18n": {
+              "en": "2.4 m x 1.2 m deep revetted structural shelter with min 0.3 m (desirable 0.5 m) packed soil against fragments"
+            }
+          },
+          {
+            "pair_id": "stg_5_ohc",
+            "left_i18n": {
+              "en": "Stage 5 — OHC (Overhead Cover)"
+            },
+            "right_i18n": {
+              "en": "Light removable concealment, weather, and chemical-droplet shield (NOT structural fragment protection)"
+            }
+          },
+          {
+            "pair_id": "stg_6_imp",
+            "left_i18n": {
+              "en": "Stage 6 — Improvements"
+            },
+            "right_i18n": {
+              "en": "Ammo bays, 45 deg grenade sump (0.5 m deep x 0.3 m dia), drainage sump (min 0.3 m cube), crawl trenches"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "def-02-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.priority_of_work_steps_7_to_13",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 Ch 7 (V-11 cleared by MorganCameron on 2026-11-27: published PoW 7-13, trench stages & CF 947 reporting stand unless DIN PAM later contradicts)."
+      },
+      "prompt_i18n": {
+        "en": "Order Defensive Priority of Work Steps 7 through 13 per B-GL-309-003/FT-001 Ch 7."
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-309-003/FT-001 Ch 7, Shelter Bay + OHP (Stage 4) is built in Priority of Work 8 BEFORE obstacles (9), non-radio comms (10), and alternate positions (11); OHC (Stage 5) and Improvements (Stage 6) follow in Priority of Work 12, concluding with Admin Areas & Confirmatory Orders (13)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "pow_7_ew",
+            "label_i18n": {
+              "en": "7. Early Warning & Close Protection — trip flares, Claymores (recorded on CF 947), AT mine necklaces"
+            }
+          },
+          {
+            "id": "pow_8_dig34",
+            "label_i18n": {
+              "en": "8. Battle Trenches Stages 3 & 4 — Revet + Elbow Rest (Stage 3), Shelter Bay + OHP (Stage 4)"
+            }
+          },
+          {
+            "id": "pow_9_obs",
+            "label_i18n": {
+              "en": "9. Obstacles — wire outside grenade-throwing range & protective minefields (CF 947), covered by fire"
+            }
+          },
+          {
+            "id": "pow_10_11_comms_alt",
+            "label_i18n": {
+              "en": "10-11. Non-Radio Comms (line/field phones/runners) -> Alternate & Dummy Positions"
+            }
+          },
+          {
+            "id": "pow_12_dig56",
+            "label_i18n": {
+              "en": "12. Battle Trenches Stages 5 & 6 — OHC (Stage 5) & Improvements: grenade/drainage sumps, ammo bays, crawl trenches (Stage 6)"
+            }
+          },
+          {
+            "id": "pow_13_admin",
+            "label_i18n": {
+              "en": "13. Admin Areas (latrines, refuse pits), issue Confirmatory Orders & start 24-hr Defensive Routine"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "pow_7_ew",
+          "pow_8_dig34",
+          "pow_9_obs",
+          "pow_10_11_comms_alt",
+          "pow_12_dig56",
+          "pow_13_admin"
+        ],
+        "critical_step_ids": [
+          "pow_8_dig34",
+          "pow_9_obs",
+          "pow_12_dig56"
+        ]
+      }
+    },
+    {
+      "exercise_id": "def-03-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.siting_arcs_dimensions_and_range_cards",
+      "srs_profile": "visual_symbol",
+      "difficulty": 2,
+      "skill_tags": [
+        "the-defensive",
+        "range-cards"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Review defensive siting mechanics, Platoon/Section dimensions, Stand-to positions, and Range Card consolidation."
+      },
+      "explanation_i18n": {
+        "en": "Checking arcs at eye/ground level before digging, marking split-locks, and consolidating range cards upward prevent dead-ground gaps across the Killing Zone."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "def-fc-splitlock",
+            "front_i18n": {
+              "en": "Ground-Level Check & 'Split-Locking'"
+            },
+            "back_i18n": {
+              "en": "Section Commander verifies every weapon's line of fire with their eye AT GROUND LEVEL (spotting dead ground), then marks the forward edge of each trench with shovel/tape ('split-locks') and has troops stand briefly to verify spacing & interlocking arcs before digging."
+            }
+          },
+          {
+            "card_id": "def-fc-standto-pos",
+            "front_i18n": {
+              "en": "Stand-To Weapon Position"
+            },
+            "back_i18n": {
+              "en": "Each weapon is laid pointing along the centre of its primary arc of fire during Stand-To, with Primary & Secondary arcs converging on the assigned Killing Zone (KZ)."
+            }
+          },
+          {
+            "card_id": "def-fc-dims",
+            "front_i18n": {
+              "en": "Section & Platoon Defensive Dimensions (B-GL-309-003, 7-2-3)"
+            },
+            "back_i18n": {
+              "en": "Section = 4 trenches ~10 m apart; ~150-200 m between sections; Platoon in open country = up to ~300 m frontage x ~100 m depth."
+            }
+          },
+          {
+            "card_id": "def-fc-rcards",
+            "front_i18n": {
+              "en": "Range Card Consolidation Chain"
+            },
+            "back_i18n": {
+              "en": "Individual trench range cards (arcs, landmarks, distances, dead ground, azimuths, north arrow) -> consolidated into Section Fire Plan -> consolidated into Platoon Fire Plan (integrating C6 Fixed Lines/FPF & DF targets)."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "def-03-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.fire_plan_and_ohp_ohc_distinctions",
+      "srs_profile": "visual_symbol",
+      "difficulty": 2,
+      "skill_tags": [
+        "the-defensive",
+        "fire-planning"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each defensive fire-plan and field-craft term to its exact CAF doctrinal role."
+      },
+      "explanation_i18n": {
+        "en": "Distinguishing Primary/Secondary arcs, C6 Fixed Lines, OHP (Stage 4 structural fragment protection), and OHC (Stage 5 light removable concealment/weather cover) is foundational to platoon defensive fire planning."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "fp_primary_sec",
+            "left_i18n": {
+              "en": "Primary vs. Secondary Arcs"
+            },
+            "right_i18n": {
+              "en": "Primary covers the main Killing Zone approach; Secondary provides interlocking mutual support & flank/depth coverage on order"
+            }
+          },
+          {
+            "pair_id": "fp_fixed_line",
+            "left_i18n": {
+              "en": "C6 Fixed Line / FPF"
+            },
+            "right_i18n": {
+              "en": "Tripod-mounted sustained-fire line laid on ground/aiming post for zero-visibility enfilade fire across trenches or KZ exits"
+            }
+          },
+          {
+            "pair_id": "fp_ohp",
+            "left_i18n": {
+              "en": "OHP (Overhead Protection — Stage 4)"
+            },
+            "right_i18n": {
+              "en": "Structural revetted shelter bay covered by 0.3-0.5 m packed earth protecting against shell/mortar fragments"
+            }
+          },
+          {
+            "pair_id": "fp_ohc",
+            "left_i18n": {
+              "en": "OHC (Overhead Cover — Stage 5)"
+            },
+            "right_i18n": {
+              "en": "Light removable screen giving aerial concealment, weather protection, and chemical-droplet shielding"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "def-04-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.reverse_slope_and_sentry_scales",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "the-defensive",
+        "reverse-slope"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "When is a Reverse Slope defence selected, and what are the official CAF Sentry Scales when contact is NOT imminent vs. when contact IS imminent (B-GL-309-003, 7-4-2)?"
+      },
+      "explanation_i18n": {
+        "en": "A Reverse Slope masks trenches from enemy long-range direct fire and observation while dominating the crest by fire (supported by forward OPs/standing patrols at night). Per B-GL-309-003 (7-4-2), Sentry Scales are 1 day / 2 night per Platoon (Contact Not Imminent) and 1 day / 2 night per Section (Contact Imminent), max 2-hour staggered shifts."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_rev_slope_and_scales",
+            "label_i18n": {
+              "en": "Use a Reverse Slope when enemy long-range direct fire dominates the forward slope (dominate crest by fire; post OPs/standing patrols forward at night). Sentry scales: Not Imminent = 1 day / 2 night per Platoon; Imminent = 1 day / 2 night per Section (shifts <= 2 hrs)."
+            }
+          },
+          {
+            "id": "opt_forward_only",
+            "label_i18n": {
+              "en": "Always site on the forward crest for maximum observation; Sentry scales are 2 day / 4 night per section regardless of threat."
+            }
+          },
+          {
+            "id": "opt_rev_no_ops",
+            "label_i18n": {
+              "en": "Use a Reverse Slope without forward OPs so nobody can be captured; Sentry scales are 1 day / 1 night per Platoon even when contact is imminent."
+            }
+          },
+          {
+            "id": "opt_4hr_shifts",
+            "label_i18n": {
+              "en": "Sentry shifts run 4 hours unstaggered, and STANAG 2159 passwords change weekly at midnight."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_rev_slope_and_scales",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "def-04-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.wire_distance_standto_lmg_and_stanag2159",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this defensive routine and obstacle statement and select the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Per B-GL-309-003 Ch 7: place wire fences OUTSIDE grenade-throwing range (covered by fire), stagger weapon cleaning so only ONE LMG is stripped at a time per section, hold Routine Stand-To 30 min before to 30 min after first & last light, and change STANAG 2159 passwords daily at 1200 hrs."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "Protective concertina wire should be placed 15 metres in front of trenches so sentries can hear enemy breaching, and both C9 LMGs in a section may be stripped together right after morning Stand-To to finish cleaning faster."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_wire_outside_grenade_one_lmg",
+            "label_i18n": {
+              "en": "Wire must be placed OUTSIDE grenade-throwing range (so enemy cannot lob grenades into trenches from the wire), and weapon cleaning must be staggered with ONLY ONE LMG stripped at a time per section."
+            }
+          },
+          {
+            "id": "rat_wire_close_both_lmgs",
+            "label_i18n": {
+              "en": "15 metres keeps wire inside close visual range and stripping both LMGs together cuts maintenance time in half."
+            }
+          },
+          {
+            "id": "rat_no_standto",
+            "label_i18n": {
+              "en": "Morning Stand-To is optional once Stage 2 fire trenches are complete."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_wire_outside_grenade_one_lmg",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "def-05-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.map_place_c6_enfilade_knoll",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "map-place-symbol"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Site the Platoon C6 GPMG (SF) on Sector Echo to deliver concealed enfilade grazing fire across the Spruce Valley approach."
+      },
+      "explanation_i18n": {
+        "en": "Build the defence around the Killing Zone and key direct-fire weapons (GPMGs & anti-armour) first, siting the C6 off obvious skylines on a concealed flanking feature for enfilade grazing fire rather than plunging fire from the highest crest (B-GL-300-001 para 765)."
+      },
+      "asset_refs": [
+        "map_ops_sector_echo"
+      ],
+      "is_active": true,
+      "exercise_type": "map_place_symbol",
+      "payload": {
+        "map_asset_id": "map_ops_sector_echo",
+        "mission_directive_i18n": {
+          "en": "Your platoon is defending Ridge 240 (Vital Ground) against an enemy advance from the south through Spruce Valley. Place the C6 GPMG (SF) on a concealed flanking feature that enfilades the valley floor rather than skylining on top of Ridge 240."
+        },
+        "symbol_id": "c6_gpmg_sf_position",
+        "symbol_label_i18n": {
+          "en": "C6 GPMG (SF) — Concealed Flanking Position"
+        },
+        "colour_code": "black",
+        "requires_orientation_deg": false
+      },
+      "grading_rubric": {
+        "target_center": {
+          "x": 0.78,
+          "y": 0.44
+        },
+        "tolerance_radius": 0.12,
+        "model_callout_i18n": {
+          "en": "The East Wooded Knoll provides a concealed flanking position able to deliver long grazing enfilade fire along a Fixed Line across Spruce Valley while protected by adjacent rifle sections."
+        }
+      }
+    },
+    {
+      "exercise_id": "def-05-map-02",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.map_draw_platoon_killing_zone",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "the-defensive",
+        "map-draw-arc-zone"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Draw the Platoon Killing Zone (KZ) polygon on Sector Echo where natural canalizing terrain, wire obstacles, and interlocking fires converge."
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-300-001/FP-001 para 765.6, a CAF Killing Zone (KZ — never US 'Engagement Area') exploits canalizing terrain reinforced by obstacles so the defender can fix and destroy concentrated enemy forces under interlocking fires."
+      },
+      "asset_refs": [
+        "map_ops_sector_echo"
+      ],
+      "is_active": true,
+      "exercise_type": "map_draw_arc_zone",
+      "payload": {
+        "map_asset_id": "map_ops_sector_echo",
+        "mission_directive_i18n": {
+          "en": "Outline the Platoon Killing Zone (KZ 1) in the canalized Spruce Valley Floor forward of Ridge 240 (Vital Ground) and west of the East Wooded Knoll C6 position, where wire obstacles and converging section/C6 fires fix and destroy the attacking enemy."
+        },
+        "zone_kind": "killing_zone",
+        "zone_label_i18n": {
+          "en": "KZ 1 — Spruce Valley Floor"
+        },
+        "colour_code": "black",
+        "dead_ground_polygons": []
+      },
+      "grading_rubric": {
+        "target_polygon": [
+          {
+            "x": 0.36,
+            "y": 0.42
+          },
+          {
+            "x": 0.64,
+            "y": 0.42
+          },
+          {
+            "x": 0.64,
+            "y": 0.58
+          },
+          {
+            "x": 0.36,
+            "y": 0.58
+          }
+        ],
+        "min_iou": 0.55,
+        "model_callout_i18n": {
+          "en": "KZ 1 sits in the canalized Spruce Valley Floor — covered by interlocking fires from Ridge 240 sections and enfilading C6 fire from the East Wooded Knoll, reinforced with wire placed outside grenade-throwing range."
+        }
+      }
+    },
+    {
+      "exercise_id": "def-05-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.enemy_vantage_siting_correction",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "tactical-siting"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Inspecting your platoon layout from the enemy's vantage point reveals 2 Section's trenches sited right on the forward woodline edge. What do you do?"
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-309-003 Ch 7, NEVER site trenches on obvious features (forward edges of woods, skylines, isolated buildings) and avoid parapets unless forced. Catching exposed siting from the enemy's vantage point BEFORE digging saves hours of wasted labour and lives."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "Before troops begin Stage 1 Shell Scrapes, you walk forward to view the position from the enemy's likely approach. 2 Section's split-locked trenches sit directly on the forward treeline edge with a sharp skyline behind them — an obvious target for enemy direct fire and DF tasks."
+        },
+        "time_limit_sec": 40,
+        "options": [
+          {
+            "id": "opt_relocate_inside_cover",
+            "label_i18n": {
+              "en": "Relocate 2 Section slightly back inside the woodline (or into a concealed fold off the obvious edge) before digging starts, re-verify arcs at ground level, and confirm mutual support with 1 & 3 Sections."
+            }
+          },
+          {
+            "id": "opt_dig_parapets",
+            "label_i18n": {
+              "en": "Keep the trenches on the forward edge and pile spoil high into thick parapets to absorb direct fire."
+            }
+          },
+          {
+            "id": "opt_clear_all_trees",
+            "label_i18n": {
+              "en": "Clear-cut all trees in front of 2 Section so they have 500 m unobstructed view from the treeline edge."
+            }
+          },
+          {
+            "id": "opt_leave_until_pow11",
+            "label_i18n": {
+              "en": "Leave 2 Section on the obvious edge now and only fix siting during Priority of Work 11 (Alternate Positions)."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_relocate_inside_cover",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "def-06-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.crisis_jamming_fog_and_counter_penetration",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "the-defensive",
+        "counter-penetration"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "At dawn in thick fog, enemy probes your right flank while jamming jams your platoon VHF net and indirect fire falls on 2 Section. What is your immediate doctrinal response?"
+      },
+      "explanation_i18n": {
+        "en": "Defensive preparation pays off in crisis: non-radio comms (Priority of Work 10), tripod-laid C6 Fixed Lines/FPF for zero-visibility fire, pre-registered DF targets, and pre-sited secondary arcs defeat probes in fog even under EW jamming."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "Visibility has dropped below 40 metres in fog. VHF radio is jammed. Your right-flank OP reports dismounted enemy cutting wire on the right approach while 2 Section is pinned under mortar fire."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_nonradio_fpf_df_secondary",
+            "label_i18n": {
+              "en": "Switch immediately to pre-laid non-radio comms (line/field phone/runner), trigger the C6 Fixed Line / FPF and pre-planned DF task on the wire breach, and order the depth section onto its pre-sited secondary arcs to contain any penetration."
+            }
+          },
+          {
+            "id": "opt_shout_over_jamming",
+            "label_i18n": {
+              "en": "Keep repeating unencrypted orders at maximum radio power until the jamming stops, holding all C6 fire until fog clears."
+            }
+          },
+          {
+            "id": "opt_abandon_trenches",
+            "label_i18n": {
+              "en": "Order 2 Section out of their OHP trenches into the open during the mortar barrage to counter-charge blind into the fog."
+            }
+          },
+          {
+            "id": "opt_strip_weapons",
+            "label_i18n": {
+              "en": "Wait for morning Stand-To to end before engaging so routine timings stay intact."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_nonradio_fpf_df_secondary",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "def-06-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "defensive.diagnose_priority_of_work_and_challenging_errors",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "the-defensive",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this defensive occupation and challenging statement and select the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Digging before verifying arcs, clearing fields of fire, enforcing a track plan (vital against aerial ISR), and writing Range Cards risks poorly sited, compromised trenches. Under STANAG 2159 (B-GL-309-003 Fig 7-4-2), never challenge before alerting the commander and being ready to engage offensively."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "To maximize protection against artillery, sections should dig Stage 4 Shelter Bays + OHP immediately upon arriving in the defensive area — before clearing fields of fire, setting a track plan, or completing Range Cards — and sentries should shout the challenge before getting their weapon ready to engage."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_pow_order_and_cover_first",
+            "label_i18n": {
+              "en": "Security, weapon siting, fields of fire, track plan, and Range Cards MUST precede digging Stages 1-2 (PoW 6) and Stages 3-4 OHP (PoW 8), and under STANAG 2159 a sentry must alert the commander and have the target covered offensively BEFORE shouting 'HALT - HANDS UP'."
+            }
+          },
+          {
+            "id": "rat_ohp_first",
+            "label_i18n": {
+              "en": "OHP always comes first in Priority of Work, and shouting the challenge early scares off enemy scouts."
+            }
+          },
+          {
+            "id": "rat_skip_track_plan",
+            "label_i18n": {
+              "en": "Track plans only apply to mechanized vehicles, never dismounted infantry trenches."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_pow_order_and_cover_first",
+        "is_safety_critical": true
+      }
+    },
+    {
       "exercise_id": "gm-01-fc-01",
       "content_version": 1,
       "change_severity": "typo",
@@ -5437,6 +7982,742 @@
       "grading_rubric": {
         "correct_verdict": false,
         "correct_rationale_id": "rat_pam_mandatory",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "ha-01-os-01",
+      "content_version": 2,
+      "change_severity": "doctrine_update",
+      "concept_key": "hasty.section_battle_drill_2_take_cover_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "hasty-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-10 cleared by MorganCameron on 2026-11-27: Section Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate)."
+      },
+      "prompt_i18n": {
+        "en": "Order Section Battle Drill 2 — Reaction to Effective Enemy Fire (TAKE COVER) in exact CAF sequence."
+      },
+      "explanation_i18n": {
+        "en": "Section Battle Drill 2 (Reaction to Effective Enemy Fire / TAKE COVER) follows the exact sequence: Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (never drop flat in the open without dashing and crawling off the enemy's aiming point)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "bd2_s1_double_tap",
+            "label_i18n": {
+              "en": "Double Tap (return immediate fire toward the enemy)"
+            }
+          },
+          {
+            "id": "bd2_s2_dash",
+            "label_i18n": {
+              "en": "Dash (move rapidly to cover)"
+            }
+          },
+          {
+            "id": "bd2_s3_down",
+            "label_i18n": {
+              "en": "Down (drop/dive into cover)"
+            }
+          },
+          {
+            "id": "bd2_s4_crawl",
+            "label_i18n": {
+              "en": "Crawl (crawl off the down-point to a fire/observation position)"
+            }
+          },
+          {
+            "id": "bd2_s5_observe",
+            "label_i18n": {
+              "en": "Observe (scan for enemy and friendly positions)"
+            }
+          },
+          {
+            "id": "bd2_s6_communicate",
+            "label_i18n": {
+              "en": "Communicate (report enemy location, strength & status)"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "bd2_s1_double_tap",
+          "bd2_s2_dash",
+          "bd2_s3_down",
+          "bd2_s4_crawl",
+          "bd2_s5_observe",
+          "bd2_s6_communicate"
+        ],
+        "critical_step_ids": [
+          "bd2_s1_double_tap",
+          "bd2_s2_dash",
+          "bd2_s3_down",
+          "bd2_s4_crawl"
+        ]
+      }
+    },
+    {
+      "exercise_id": "ha-01-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.definition_and_bd3_locating_enemy",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "hasty-attacks",
+        "battle-drills"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this Hasty Attack and Battle Drill 3 statement and choose the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Per B-GL-300-001 para 722.3a, a Hasty Attack trades preparation time for speed (minimal recce, NO rehearsals). In BD3 (Locating the Enemy), escalate Indicate -> Speculative Fire (1-2 riflemen fire while the rest observe) -> Move to Draw Fire."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "A Hasty Attack always includes full-speed walk-through rehearsals prior to crossing the LD, and in Battle Drill 3 (Locating the Enemy) the entire section fires speculative bursts together."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_hasty_no_rehearsal_bd3",
+            "label_i18n": {
+              "en": "A Hasty Attack trades preparation time for speed (minimal recce, NO rehearsals), and in BD3 Speculative Fire only 1-2 riflemen fire at likely spots while the rest of the section observes (before escalating to Move to Draw Fire)."
+            }
+          },
+          {
+            "id": "rat_always_rehearse",
+            "label_i18n": {
+              "en": "Every CAF attack requires full-speed rehearsals, and the entire section must fire together during Speculative Fire."
+            }
+          },
+          {
+            "id": "rat_skip_indicate",
+            "label_i18n": {
+              "en": "Battle Drill 3 skips visual indication and goes straight to a section charge."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_hasty_no_rehearsal_bd3",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "ha-02-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.grit_getm_and_fm_levels",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "hasty-attacks",
+        "fire-control-orders"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each offensive battle-drill control tool (B-GL-309-003) to its exact CAF doctrinal meaning."
+      },
+      "explanation_i18n": {
+        "en": "G.R.I.T. controls section firepower in BD4, G.E.T.M. drives rapid fragmentary taskings in BD5-6, and graduating F&M levels only as needed preserves speed and soldier stamina (B-GL-309-003 4-6-3 & 5-2-12)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "pair_grit",
+            "left_i18n": {
+              "en": "G.R.I.T. (Fire Control Order)"
+            },
+            "right_i18n": {
+              "en": "Group, Range, Indication, Type of fire (Slow / Rapid / Automatic CQB / Snap 'WATCH AND SHOOT')"
+            }
+          },
+          {
+            "pair_id": "pair_getm",
+            "left_i18n": {
+              "en": "G.E.T.M. (Immediate Battle Order)"
+            },
+            "right_i18n": {
+              "en": "Group, Enemy, Task (cover or assault), Move order (type of movement & time)"
+            }
+          },
+          {
+            "pair_id": "pair_fm_levels",
+            "left_i18n": {
+              "en": "Four Fire & Movement (F&M) Levels"
+            },
+            "right_i18n": {
+              "en": "Platoon -> Section (Grp 1/Grp 2) -> Group (team/team) -> Team (buddy-pair; 'COVERING'); drop levels only as required"
+            }
+          },
+          {
+            "pair_id": "pair_4_states",
+            "left_i18n": {
+              "en": "Soldier's 4 Combat States & Dispersion"
+            },
+            "right_i18n": {
+              "en": "Observing, firing, moving to observation, or moving to fire; maintain ~5 m dispersion"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "ha-02-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.section_battle_drills_4_to_7_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "hasty-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order Section Battle Drills 4 through 7 in exact CAF doctrinal sequence."
+      },
+      "explanation_i18n": {
+        "en": "NEVER begin BD5 (The Approach) before winning the firefight in BD4. Follow exact progression: BD4 Winning the Fire Fight -> BD5 The Approach -> BD6 The Assault -> BD7 Consolidation (B-GL-309-003 Ch 5 Sec 2)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "bd4_firefight",
+            "label_i18n": {
+              "en": "BD4 Winning the Fire Fight — report to Pl Comd, deliver G.R.I.T. FCO to neutralize enemy & complete Combat Estimate"
+            }
+          },
+          {
+            "id": "bd5_approach",
+            "label_i18n": {
+              "en": "BD5 The Approach — fix bayonets, full mags, G.E.T.M. orders, move to grenade range (ideal 90 deg flank) via F&M"
+            }
+          },
+          {
+            "id": "bd6_assault",
+            "label_i18n": {
+              "en": "BD6 The Assault — 'PREPARE TO ASSAULT!', G.E.T.M., name Grenadier & Trenchman, 'GRENADE!', clear trench as Support lifts fire"
+            }
+          },
+          {
+            "id": "bd7_consolidate",
+            "label_i18n": {
+              "en": "BD7 Consolidation — 'CONSOLIDATE!', hasty all-round defence facing CATK, ammo/cas states, redistribute ammo, 'SEARCH OBJECTIVE', liaise right"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "bd4_firefight",
+          "bd5_approach",
+          "bd6_assault",
+          "bd7_consolidate"
+        ],
+        "critical_step_ids": [
+          "bd4_firefight",
+          "bd6_assault",
+          "bd7_consolidate"
+        ]
+      }
+    },
+    {
+      "exercise_id": "ha-03-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.platoon_bd2_lead_section_and_flank_angle",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "hasty-attacks",
+        "platoon-battle-drills"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "In Platoon Battle Drill 2 (The Hasty Attack), which element leads Stage 1 (Approach), and what is the ideal flanking angle relative to the line of supporting fire?"
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-309-003/FT-001 Ch 5 Sec 3, the section on the chosen assault flank leads the Stage 1 Approach (-> Pl HQ -> remainder), taking the open flank at the assault position while approaching ideally at 90 degrees to the fire base's line of supporting fire (maximizing fire-support duration while minimizing fratricide risk)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_flank_sect_90",
+            "label_i18n": {
+              "en": "The section on the chosen assault flank leads Stage 1 (-> Pl HQ -> remainder), ideally flanking at 90 degrees to the line of supporting fire."
+            }
+          },
+          {
+            "id": "opt_pl_hq_45",
+            "label_i18n": {
+              "en": "Platoon HQ always leads Stage 1 in front of all rifle sections, ideally attacking frontally at 0 degrees along the fire base line."
+            }
+          },
+          {
+            "id": "opt_contact_sect_180",
+            "label_i18n": {
+              "en": "The contact section breaks contact to lead Stage 1, approaching from 180 degrees straight into the fire base's line of fire."
+            }
+          },
+          {
+            "id": "opt_reserve_only",
+            "label_i18n": {
+              "en": "The Platoon 2IC leads Stage 1 with the weapons detachment while all rifle sections remain in depth."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_flank_sect_90",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "ha-03-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.platoon_offensive_battle_drills_1_to_3",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "hasty-attacks",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order the three Dismounted Platoon Offensive Battle Drills (B-GL-309-003 Ch 5 Sec 3) from initial section contact through consolidation."
+      },
+      "explanation_i18n": {
+        "en": "Dismounted Platoon Offensive Battle Drills flow cleanly from BD1 (Reaction to Section Contact) -> BD2 (Hasty Attack: Approach & Assault) -> BD3 (Consolidation) per B-GL-309-003 Ch 5 Sec 3."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "pbd1_contact",
+            "label_i18n": {
+              "en": "Platoon BD1 — Reaction to Section Under Effective Enemy Fire (Pl Comd forward + Contact Report; Pl 2IC brings rear sections forward out of fight; decide Sect / Sect+Support / Pl Attack)"
+            }
+          },
+          {
+            "id": "pbd2_approach",
+            "label_i18n": {
+              "en": "Platoon BD2 Stage 1 — The Hasty Attack Approach (assault-flank section leads -> Pl HQ -> remainder into assault position)"
+            }
+          },
+          {
+            "id": "pbd2_assault",
+            "label_i18n": {
+              "en": "Platoon BD2 Stage 2 — The Hasty Attack Assault (assign section objectives, fire base boosts rate & shifts across front, reserve sect 1 bound back mops up)"
+            }
+          },
+          {
+            "id": "pbd3_consolidate",
+            "label_i18n": {
+              "en": "Platoon BD3 — Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP; Pl 2IC runs CCP/PW point & ammo/cas state)"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "pbd1_contact",
+          "pbd2_approach",
+          "pbd2_assault",
+          "pbd3_consolidate"
+        ],
+        "critical_step_ids": [
+          "pbd1_contact",
+          "pbd3_consolidate"
+        ]
+      }
+    },
+    {
+      "exercise_id": "ha-04-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.map_place_90deg_assault_position",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "hasty-attacks",
+        "map-place-symbol"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_hasty_sector_delta (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Place the Assault Position symbol on Sector Delta for your Platoon Hasty Attack while 1 Section fixes the enemy treeline from the south spur."
+      },
+      "explanation_i18n": {
+        "en": "Siting the assault position at grenade range on a 90-degree flank to the fire base maximizes fire-support effectiveness and avoids crossing directly across your own fire base's beaten zone (B-GL-309-003 Fig 5-3-1)."
+      },
+      "asset_refs": [
+        "map_hasty_sector_delta"
+      ],
+      "is_active": true,
+      "exercise_type": "map_place_symbol",
+      "payload": {
+        "map_asset_id": "map_hasty_sector_delta",
+        "mission_directive_i18n": {
+          "en": "1 Section is suppressing the Enemy Treeline from the Fire Base Spur to the south. Place the Assault Position on covered ground at grenade range off the enemy's open flank, roughly 90 degrees to 1 Section's line of supporting fire."
+        },
+        "symbol_id": "assault_position",
+        "symbol_label_i18n": {
+          "en": "Assault Position (Grenade Range — 90 deg Flank)"
+        },
+        "colour_code": "black",
+        "requires_orientation_deg": false
+      },
+      "grading_rubric": {
+        "target_center": {
+          "x": 0.28,
+          "y": 0.24
+        },
+        "tolerance_radius": 0.12,
+        "model_callout_i18n": {
+          "en": "The West Flank Fold puts the assaulting sections at grenade range 90 degrees off 1 Section's fire-base line, letting supporting fire stay on the treeline until the last safe moment before lifting/shifting."
+        }
+      }
+    },
+    {
+      "exercise_id": "ha-04-map-02",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.map_trace_covered_flanking_approach",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "hasty-attacks",
+        "map-trace-draw"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_hasty_sector_delta (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Draw the covered Stage 1 flanking approach route for 2 and 3 Sections from behind the Fire Base Spur to the West Flank Assault Position."
+      },
+      "explanation_i18n": {
+        "en": "In Platoon Battle Drill 2 Stage 1, use dead ground and covered draws to manoeuvre assaulting sections onto the enemy's flank without unmasking into the open frontal field of fire."
+      },
+      "asset_refs": [
+        "map_hasty_sector_delta"
+      ],
+      "is_active": true,
+      "exercise_type": "map_trace_draw",
+      "payload": {
+        "map_asset_id": "map_hasty_sector_delta",
+        "mission_directive_i18n": {
+          "en": "Trace the route for the assaulting sections (led by the open-flank section) moving out of enemy observation behind the Fire Base Spur, up the Covered West Draw, and into the West Flank Fold — completely avoiding the exposed Open Meadow."
+        },
+        "line_type": "flanking_approach_route",
+        "line_label_i18n": {
+          "en": "Covered Flanking Approach (Stage 1 — West Draw)"
+        },
+        "colour_code": "black",
+        "line_style": "solid"
+      },
+      "grading_rubric": {
+        "corridor_waypoints": [
+          {
+            "x": 0.54,
+            "y": 0.8
+          },
+          {
+            "x": 0.3,
+            "y": 0.74
+          },
+          {
+            "x": 0.22,
+            "y": 0.54
+          },
+          {
+            "x": 0.24,
+            "y": 0.34
+          },
+          {
+            "x": 0.28,
+            "y": 0.24
+          }
+        ],
+        "buffer_radius": 0.12,
+        "require_direction_order": false,
+        "model_callout_i18n": {
+          "en": "Routing west behind the spur and up the Covered West Draw preserves surprise and avoids both the enemy's frontal killing ground in the Open Meadow and 1 Section's supporting fire line."
+        }
+      }
+    },
+    {
+      "exercise_id": "ha-04-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.quick_battle_orders_and_p3_consolidation",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "hasty-attacks",
+        "quick-battle-orders"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "acp-125-g"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "1 Section is in contact with an enemy fire team on the treeline. Under a 45-second clock, what is the correct Platoon Commander sequence?"
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-309-003 (3-2-24 & Ch 5 Sec 3), report to the OC, deliver Quick Dismounted Attack Battle Orders (Terrain -> Enemy -> Mission -> Execution) to the travelling O Gp, execute BD2, and immediately execute BD3 Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate battle admin to Pl 2IC)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "1 Section has won the firefight from the Fire Base Spur; Pl 2IC has brought 2 & 3 Sections and their commanders forward out of the fight. You confirm a weak enemy position suitable for a Platoon Hasty Attack."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_contact_qbo_p3",
+            "label_i18n": {
+              "en": "Send Contact Report & outline plan/support request to OC, issue Quick Battle Orders to the travelling O Gp (Terrain -> Enemy -> Mission -> Execution), execute flanking assault, then trigger Platoon BD3 Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING')."
+            }
+          },
+          {
+            "id": "opt_full_smesc_rehearse",
+            "label_i18n": {
+              "en": "Withdraw 1 Section, build a terrain model, issue full written SMESC Orders, and run a 40-minute walk-through rehearsal."
+            }
+          },
+          {
+            "id": "opt_frontal_charge",
+            "label_i18n": {
+              "en": "Order 2 & 3 Sections to charge straight across the open meadow while 1 Section ceases fire to reload."
+            }
+          },
+          {
+            "id": "opt_leave_firebase",
+            "label_i18n": {
+              "en": "Assault the treeline and leave 1 Section indefinitely at the old Fire Base Spur after capture while Pl Comd personally searches enemy dead."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_contact_qbo_p3",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "ha-05-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.overmatch_recognition_vs_deliberate",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "hasty-attacks",
+        "tactical-judgement"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Your lead section draws heavy fire from a dug-in enemy platoon behind wire with interlocking machine guns. What is the doctrinally sound call?"
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-300-001/FP-001 para 722.3b, a well-prepared, dug-in enemy with interlocking MGs and obstacles requires a Deliberate Attack trading speed for coordinated firepower, breaching, and preparation — never throw a platoon piecemeal into an overmatched hasty assault."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "Advancing on a wooded ridge, 1 Section takes sustained medium machine-gun fire from two mutually supporting flanks behind concertina wire. You observe at least 20+ dug-in enemy soldiers — a full prepared platoon position."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_fix_report_deliberate",
+            "label_i18n": {
+              "en": "Do NOT commit to a piecemeal hasty attack; keep 1 Section in cover fixing/observing the enemy, send an accurate Contact Report / S.A.L.U.T.E. to the OC, and set conditions for a coordinated Company/Combat Team Deliberate Attack."
+            }
+          },
+          {
+            "id": "opt_hasty_anyway",
+            "label_i18n": {
+              "en": "Immediately launch a Platoon Hasty Attack into the wire without breaching kit or indirect fire because speed always wins."
+            }
+          },
+          {
+            "id": "opt_team_fm_500m",
+            "label_i18n": {
+              "en": "Start buddy-pair Team F&M from 400 metres out until your platoon reaches the wire."
+            }
+          },
+          {
+            "id": "opt_smoke_own_fb",
+            "label_i18n": {
+              "en": "Throw smoke directly in front of 1 Section's own fire base and push 2 Section forward blind."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_fix_report_deliberate",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "ha-05-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "hasty.common_tactical_gotchas",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "hasty-attacks",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this section/platoon attack statement and select the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. B-GL-309-003 Ch 5 Sec 2 is explicit: win the firefight FIRST (BD4) before moving on the Approach (BD5), check wind before throwing smoke so you never mask your own fire base, and drop down the F&M ladder (Platoon -> Section -> Group -> Team) only as enemy fire requires so troops retain stamina for the assault."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "To maximize protection during an approach from 300 metres out, a section should immediately drop to buddy-pair Team F&M and begin the approach even before winning the firefight."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_win_ff_and_delay_team_fm",
+            "label_i18n": {
+              "en": "NEVER begin the Approach (BD5) before Winning the Fire Fight (BD4), and delay dropping down to Group/Team F&M until enemy fire requires it — overusing Team F&M from long range exhausts troops and stalls momentum."
+            }
+          },
+          {
+            "id": "rat_team_fm_always_best",
+            "label_i18n": {
+              "en": "Buddy-pair Team F&M should always begin at 300+ metres regardless of enemy fire volume."
+            }
+          },
+          {
+            "id": "rat_approach_wins_ff",
+            "label_i18n": {
+              "en": "Moving into the open first forces the enemy to stop firing without needing G.R.I.T. suppression."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_win_ff_and_delay_team_fm",
         "is_safety_critical": true
       }
     },
@@ -9704,6 +12985,746 @@
       }
     },
     {
+      "exercise_id": "rec-01-fc-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.types_principles_and_organizations",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 1,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "patrolling"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 Ch 5 (V-12 cleared by MorganCameron on 2026-11-27: dismounted infantry teaches Point, Area, and Route only; Zone Recce excluded as out of scope)."
+      },
+      "prompt_i18n": {
+        "en": "Review the three dismounted infantry recce patrol types, guiding rule, standard organizations, and Commander's Recce planning steps."
+      },
+      "explanation_i18n": {
+        "en": "B-GL-392-004/FP-001 Ch 5 establishes Point, Area, and Route recce for dismounted infantry, governed by stealth, patience, and explicit 4-man/8-man task organizations."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "flashcards",
+      "payload": {
+        "cards": [
+          {
+            "card_id": "rec-fc-types",
+            "front_i18n": {
+              "en": "Three Dismounted Infantry Recce Patrol Types (B-GL-392-004 Ch 5 para 4)"
+            },
+            "back_i18n": {
+              "en": "1. Point Recce (specific location/small area), 2. Area Recce (extended area or series of points), 3. Route Recce (road/trail or tentative cross-country route for a follow-on force)."
+            }
+          },
+          {
+            "card_id": "rec-fc-rule",
+            "front_i18n": {
+              "en": "Guiding Rule of Reconnaissance Patrols (para 7)"
+            },
+            "back_i18n": {
+              "en": "Stealth and patience are paramount. A recce patrol fights ONLY to accomplish its mission or in self-defence as a last resort — never seek a firefight."
+            }
+          },
+          {
+            "card_id": "rec-fc-org",
+            "front_i18n": {
+              "en": "Standard 4-Man vs. 8-Man Recce Organizations"
+            },
+            "back_i18n": {
+              "en": "4-Man Point Recce: Recce Element (2: Ptl Comd/Nav, Sig) + Security Element (2: Ptl 2IC/Backup Nav, Pacer/C9 Gnr); reduced min = 3. 8-Man Recce: Recce A & B (2 each) + Security A & B (2 each), mirroring section fire-team integrity; reduced min = 6."
+            }
+          },
+          {
+            "card_id": "rec-fc-bp9",
+            "front_i18n": {
+              "en": "Commander's Recce Plan Checklist (Battle Procedure Step 9)"
+            },
+            "back_i18n": {
+              "en": "1. Gather all intel & confirm exact questions to answer. 2. Study map/air photos for vantage points, routes, obstacles & danger areas. 3. Plan time allocation, R Gp composition, security/concealment & CAF 5-Point Contingency Plan. 4. Conduct recce without compromising security to confirm/adjust outline plan."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "min_self_verified_ratio": 1
+      }
+    },
+    {
+      "exercise_id": "rec-01-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.commanders_recce_and_route_checklist",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "commanders-recce"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004",
+        "b-gl-309-003"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each reconnaissance task to its doctrinal priority items."
+      },
+      "explanation_i18n": {
+        "en": "Commander's Recce targets operation-specific questions (Attack vs. Defence per B-GL-309-003 Ch 3), while Route Recce systematically confirms all 9 mobility and security items in B-GL-392-004 para 16."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "rec_atk",
+            "left_i18n": {
+              "en": "Commander's Recce — Attack Focus"
+            },
+            "right_i18n": {
+              "en": "Enemy loc/strength, DF tasks, obstacles, covered approaches, fire base & assault positions, enemy weakness"
+            }
+          },
+          {
+            "pair_id": "rec_def",
+            "left_i18n": {
+              "en": "Commander's Recce — Defence Focus"
+            },
+            "right_i18n": {
+              "en": "Fields of fire, OPs, concealment, concealed routes, deception/ambush & counter-attack sites"
+            }
+          },
+          {
+            "pair_id": "rec_route",
+            "left_i18n": {
+              "en": "Route Recce 9-Item Checklist (para 16)"
+            },
+            "right_i18n": {
+              "en": "Recommended route, movement time, surface/width, bottlenecks & ambush sites, bridges/tunnels, harbours, air cover, defile diversions"
+            }
+          },
+          {
+            "pair_id": "rec_area",
+            "left_i18n": {
+              "en": "Area Recce w/ Single Radio Trade-off"
+            },
+            "right_i18n": {
+              "en": "Weigh splitting patrol against comms loss and enforce strict RV link-up timings & 5-Point Contingency Plans"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "rec-02-mcq-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.4man_vs_8man_kit_and_radio_rules",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "point-recce"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "In a 4-man Point Recce patrol (B-GL-392-004/FP-001), where are heavy kit and the patrol radio left before circling the objective?"
+      },
+      "explanation_i18n": {
+        "en": "In a 4-man Point Recce (where no dedicated ORV guard remains behind), heavy kit is dropped at the Rel P and the radio is dropped at the VP rather than swapping zeroed personal weapons. In an 8-man recce, heavy kit is dropped at the secured ORV."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "mcq",
+      "payload": {
+        "options": [
+          {
+            "id": "opt_relp_vp",
+            "label_i18n": {
+              "en": "Heavy kit is dropped at the Rel P, and the radio is dropped at the VP (never swap zeroed personal weapons)."
+            }
+          },
+          {
+            "id": "opt_orv_swap",
+            "label_i18n": {
+              "en": "Heavy kit is left at the ORV, and the Signaller swaps rifles with the C9 gunner at the VP."
+            }
+          },
+          {
+            "id": "opt_carry_all",
+            "label_i18n": {
+              "en": "Both heavy kit and radio are carried throughout the entire Cloverleaf loop around the objective."
+            }
+          },
+          {
+            "id": "opt_vp_only",
+            "label_i18n": {
+              "en": "Heavy kit is stacked at the VP and the radio is buried outside the ORV."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_relp_vp",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "rec-02-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.point_recce_conduct_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Order the Part B Point Recce conduct sequence from ORV occupation through post-recce debrief."
+      },
+      "explanation_i18n": {
+        "en": "Every safety invariant in B-GL-392-004/FP-001 Ch 5 protects the patrol from compromise and blue-on-blue: establish VP eyes-on before bringing the patrol forward, set a far-side LOA and launch Cloverleaf from the Rel P (never the VP), challenge on return to ORV, and run a quick debrief before departing."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "rec_s1_orv",
+            "label_i18n": {
+              "en": "Occupy ORV, complete listening halt, issue 5-Point Contingency Plan to ORV security, move forward on leader's recce"
+            }
+          },
+          {
+            "id": "rec_s2_relp_vp",
+            "label_i18n": {
+              "en": "Confirm objective, select Rel P & VP, leave observer/Security A at VP with 5-Point Contingency Plan, return to ORV (challenged)"
+            }
+          },
+          {
+            "id": "rec_s3_kit_move",
+            "label_i18n": {
+              "en": "Brief patrol, drop heavy kit (ORV in 8-man; Rel P in 4-man), move to Rel P, confirm obj via silent hand signal with VP"
+            }
+          },
+          {
+            "id": "rec_s4_loa_clover",
+            "label_i18n": {
+              "en": "Issue 5-Point Contingency Plan, designate far-side LOA, and launch Cloverleaf recce from Rel P (NOT VP) recording S.A.L.U.T.E."
+            }
+          },
+          {
+            "id": "rec_s5_return_debrief",
+            "label_i18n": {
+              "en": "Return to Rel P from rear under cover, verify intel, withdraw VP security, return to ORV (challenged), and run quick debrief before departing"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "rec_s1_orv",
+          "rec_s2_relp_vp",
+          "rec_s3_kit_move",
+          "rec_s4_loa_clover",
+          "rec_s5_return_debrief"
+        ],
+        "critical_step_ids": [
+          "rec_s2_relp_vp",
+          "rec_s4_loa_clover",
+          "rec_s5_return_debrief"
+        ]
+      }
+    },
+    {
+      "exercise_id": "rec-03-mp-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.salute_reporting_fields",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 2,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "salute-report"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Match each S.A.L.U.T.E. report element (B-GL-392-004 p. 153) to the concrete field observation."
+      },
+      "explanation_i18n": {
+        "en": "S.A.L.U.T.E. (Size, Activity, Location, Unit, Time, Equipment) structures accurate, verifiable reconnaissance reporting alongside an objective sketch and potential assault/fire-base locations."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "match_pairs",
+      "payload": {
+        "pairs": [
+          {
+            "pair_id": "sal_size",
+            "left_i18n": {
+              "en": "S — Size"
+            },
+            "right_i18n": {
+              "en": "Approximately 8-10 dismounted enemy soldiers (section-sized element)"
+            }
+          },
+          {
+            "pair_id": "sal_activity",
+            "left_i18n": {
+              "en": "A — Activity"
+            },
+            "right_i18n": {
+              "en": "Digging two-person trenches and laying low concertina wire on south slope"
+            }
+          },
+          {
+            "pair_id": "sal_location",
+            "left_i18n": {
+              "en": "L — Location"
+            },
+            "right_i18n": {
+              "en": "Six-figure grid reference on south woodline of Obj BIRCH"
+            }
+          },
+          {
+            "pair_id": "sal_unit_time_equip",
+            "left_i18n": {
+              "en": "U / T / E — Unit, Time, Equipment"
+            },
+            "right_i18n": {
+              "en": "Unidentified infantry markings, observed 0540 hrs, 1x tripod-mounted MG & 2x handheld radios"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "require_exact_all": true
+      }
+    },
+    {
+      "exercise_id": "rec-03-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.relp_vp_signals_loa_and_quick_debrief",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this Point Recce security statement and choose the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. B-GL-392-004/FP-001 (Ch 5 Note 2, p. 154) warns that stepping out directly from the VP compromises the VP security element, and radio codewords or light flashes near the enemy risk immediate detection. Launch from the Rel P using silent hand signals and enforce a far-side LOA."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "During a Point Recce, teams should launch their Cloverleaf loop directly out of the VP after flashing a radio codeword or light signal to confirm the objective is clear."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_relp_silent_loa",
+            "label_i18n": {
+              "en": "Recce loops must depart from the covered Rel P (never straight from the VP) using silent hand signals (or quiet voice at night) — never radio codewords or light flashes near the enemy — with a far-side LOA to prevent blue-on-blue."
+            }
+          },
+          {
+            "id": "rat_vp_faster",
+            "label_i18n": {
+              "en": "Launching from the VP saves 50 metres of movement and filtered light flashes are standard right beside an enemy objective."
+            }
+          },
+          {
+            "id": "rat_no_loa",
+            "label_i18n": {
+              "en": "Neither a Rel P nor a far-side LOA is needed when two recce teams circle opposite flanks of the objective."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_relp_silent_loa",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "rec-04-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.map_place_concealed_vp",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "map-place-symbol"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_recce_sector_charlie (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Place the Vantage Point (VP) symbol on Sector Charlie to maintain concealed eyes-on Obj BIRCH."
+      },
+      "explanation_i18n": {
+        "en": "A good VP provides unobstructed observation of the objective from concealed ground off the skyline, separated from the Rel P so the main recce loop never compromises the VP observer (B-GL-392-004 Ch 5)."
+      },
+      "asset_refs": [
+        "map_recce_sector_charlie"
+      ],
+      "is_active": true,
+      "exercise_type": "map_place_symbol",
+      "payload": {
+        "map_asset_id": "map_recce_sector_charlie",
+        "mission_directive_i18n": {
+          "en": "Your 8-man Point Recce patrol has secured the South Draw ORV and covered Rel P Saddle. Place the VP where Security A has clear observation of Obj BIRCH without skylining on Bare Crest 220."
+        },
+        "symbol_id": "vp_observation_post",
+        "symbol_label_i18n": {
+          "en": "Vantage Point (VP / Security A)"
+        },
+        "colour_code": "black",
+        "requires_orientation_deg": false
+      },
+      "grading_rubric": {
+        "target_center": {
+          "x": 0.36,
+          "y": 0.48
+        },
+        "tolerance_radius": 0.12,
+        "model_callout_i18n": {
+          "en": "Place the VP on the Concealed Wooded Knoll (off the skyline, west-southwest of Obj BIRCH) so Security A maintains continuous eyes-on while remaining visually separated from the Rel P launch point."
+        }
+      }
+    },
+    {
+      "exercise_id": "rec-04-map-02",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.map_trace_cloverleaf_from_relp",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "map-trace-draw"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_recce_sector_charlie (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Draw the eastern Cloverleaf recce route departing from the Rel P Saddle to the Birch Creek far-side LOA and returning to the Rel P from the rear."
+      },
+      "explanation_i18n": {
+        "en": "Per B-GL-392-004/FP-001 Ch 5, Cloverleaf recce loops always launch from the Rel P under cover (never the VP), honour the far-side LOA to separate split recce teams, and return into the Rel P from the rear."
+      },
+      "asset_refs": [
+        "map_recce_sector_charlie"
+      ],
+      "is_active": true,
+      "exercise_type": "map_trace_draw",
+      "payload": {
+        "map_asset_id": "map_recce_sector_charlie",
+        "mission_directive_i18n": {
+          "en": "Trace Recce Team B's loop starting from the covered Rel P Saddle (NOT the VP), arcing under cover around the east side of Obj BIRCH, halting short of the Birch Creek far-side LOA, and closing back into the Rel P from the rear."
+        },
+        "line_type": "recce_cloverleaf_route",
+        "line_label_i18n": {
+          "en": "Cloverleaf Recce Route (Rel P -> East Flank -> LOA -> Rear Return)"
+        },
+        "colour_code": "black",
+        "line_style": "solid"
+      },
+      "grading_rubric": {
+        "corridor_waypoints": [
+          {
+            "x": 0.5,
+            "y": 0.66
+          },
+          {
+            "x": 0.72,
+            "y": 0.54
+          },
+          {
+            "x": 0.7,
+            "y": 0.26
+          },
+          {
+            "x": 0.56,
+            "y": 0.16
+          },
+          {
+            "x": 0.74,
+            "y": 0.58
+          },
+          {
+            "x": 0.5,
+            "y": 0.66
+          }
+        ],
+        "buffer_radius": 0.12,
+        "require_direction_order": false,
+        "model_callout_i18n": {
+          "en": "Launching from the Rel P Saddle keeps the VP concealed, halting at the Birch Creek LOA prevents friendly blue-on-blue with Recce Team A on the west flank, and returning from the rear avoids skylining into the Rel P."
+        }
+      }
+    },
+    {
+      "exercise_id": "rec-04-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.bp_step9_time_allocation_1_3_2_3",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "time-appreciation"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "How should the Platoon Commander manage Step 9 (Conduct Recce) under a tight 3-hour window before H-Hour?"
+      },
+      "explanation_i18n": {
+        "en": "Battle Procedure Step 9 (Conduct Recce) must stay strictly disciplined inside the commander's 1/3 time allocation: confirm only the critical questions needed to validate the outline plan from the best vantage point while Pl 2IC runs concurrent activity, preserving subordinates' 2/3 prep time."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "You receive Company Orders at 0600 hrs for a 0900 hrs LD crossing (3 hours total). Applying the 1/3-2/3 rule gives you 60 minutes (0600-0700 hrs) for planning, recce, and issuing Platoon SMESC Orders so Section Commanders get 2 hours for their battle procedure and rehearsals. A full physical loop around the objective would take 55 minutes alone."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_focused_vantage",
+            "label_i18n": {
+              "en": "Conduct a focused 20-25 min vantage-point recce answering only critical outline-plan questions (covered FUP, fire-base line of sight, enemy weakness) while Pl 2IC runs concurrent prep, then issue SMESC Orders by 0700 hrs."
+            }
+          },
+          {
+            "id": "opt_full_55_late_orders",
+            "label_i18n": {
+              "en": "Take the full 55 minutes on physical recce and issue Platoon SMESC Orders at 0815 hrs."
+            }
+          },
+          {
+            "id": "opt_skip_wng_o",
+            "label_i18n": {
+              "en": "Skip the Initial Warning Order and bring the entire platoon on the recce to save orders time."
+            }
+          },
+          {
+            "id": "opt_cancel_orders",
+            "label_i18n": {
+              "en": "Spend 2 hours on recce and skip formal SMESC Orders altogether."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_focused_vantage",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "rec-05-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.adapt_outline_plan_and_supp_wng_o",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "battle-procedure"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Your recce discovers an unmapped marsh and wire barrier blocking the planned assault axis. What is your immediate doctrinal sequence?"
+      },
+      "explanation_i18n": {
+        "en": "Commander's Recce exists to confirm or deny map deductions. Adjusting the outline plan in Step 10 and issuing a Supplementary Warning Order in Step 11 lets Pl 2IC and sections draw special stores (wire cutters) concurrently before formal SMESC Orders."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "During Commander's Recce (BP Step 9), you observe that recent rain turned your map-studied south approach into an impassable marsh reinforced by low concertina wire, while a wooded spur to the west offers a dry covered approach and requires wire cutters."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_adjust_supp_wng_o",
+            "label_i18n": {
+              "en": "Record exact S.A.L.U.T.E./obstacle detail, adjust the outline plan to the western covered spur in Step 10, back-brief OC if needed, and push a Supplementary Warning Order (Step 11) for special kit (wire cutters) and updated preliminary moves before SMESC Orders."
+            }
+          },
+          {
+            "id": "opt_stick_to_map",
+            "label_i18n": {
+              "en": "Keep the original map-studied south axis so you do not have to alter your draft SMESC Orders."
+            }
+          },
+          {
+            "id": "opt_breach_on_recce",
+            "label_i18n": {
+              "en": "Have the R Gp cut the wire immediately during the recce to save time later."
+            }
+          },
+          {
+            "id": "opt_wait_for_ld",
+            "label_i18n": {
+              "en": "Hold the obstacle information until H-Hour so troops stay focused on rehearsal."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_adjust_supp_wng_o",
+        "is_safety_critical": false
+      }
+    },
+    {
+      "exercise_id": "rec-05-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "recce.compromise_break_contact_and_quick_debrief",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 3,
+      "skill_tags": [
+        "recce-planning-conduct",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": []
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this recce compromise decision and choose the correct CAF doctrinal rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Per B-GL-392-004/FP-001 Ch 5, a recce patrol fights only in self-defence to break contact or accomplish its mission — never get drawn into a firefight. Conducting a quick debrief at the Rel P/ORV ensures vital intelligence survives even if the patrol is separated during exfiltration."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "If an enemy sentry spots a 4-man Point Recce team near the objective, the patrol should fight to hold its Vantage Point so it can finish sketching, and delay any debrief until back at friendly lines."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_break_contact_debrief",
+            "label_i18n": {
+              "en": "A recce patrol avoids decisive engagement — if compromised it breaks contact immediately per its 5-Point Contingency Plan, and always runs a quick debrief at the Rel P/ORV before departing so multiple soldiers carry the intel if separated."
+            }
+          },
+          {
+            "id": "rat_hold_vp",
+            "label_i18n": {
+              "en": "Holding the VP under fire proves aggressive spirit and ensures the sketch is 100% complete."
+            }
+          },
+          {
+            "id": "rat_only_comd_needs_intel",
+            "label_i18n": {
+              "en": "Only the Patrol Commander needs the collected information until returning to Company HQ."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_break_contact_debrief",
+        "is_safety_critical": true
+      }
+    },
+    {
       "exercise_id": "rp-01-fc-01",
       "content_version": 1,
       "change_severity": "typo",
@@ -12708,6 +16729,277 @@
       }
     },
     {
+      "exercise_id": "u05-cap-map-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "unit05.capstone_map_draw_catk_fire_arc",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "unit-05-capstone",
+        "map-draw-arc-zone"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-300-001"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+      },
+      "prompt_i18n": {
+        "en": "Draw the interlocking primary fire-arc zone on Sector Echo covering the northern enemy counter-attack avenue from captured Ridge 240 toward the North Logging Track."
+      },
+      "explanation_i18n": {
+        "en": "During Stage 3 Consolidation (Platoon BD3), immediately orient interlocking primary arcs and recalled support weapons onto the most likely enemy counter-attack axis, backed by an OP on the CATK route (B-GL-309-003 Ch 5-6)."
+      },
+      "asset_refs": [
+        "map_ops_sector_echo"
+      ],
+      "is_active": true,
+      "exercise_type": "map_draw_arc_zone",
+      "payload": {
+        "map_asset_id": "map_ops_sector_echo",
+        "mission_directive_i18n": {
+          "en": "Your platoon has captured Obj SPRUCE (Ridge 240) and recalled the Fire Base forward during Platoon BD3 Consolidation. Draw the interlocking primary fire-arc sector covering the most likely enemy counter-attack avenue approaching from the North Logging Track."
+        },
+        "zone_kind": "fire_arc",
+        "zone_label_i18n": {
+          "en": "Primary Interlocking Fire Arc (North CATK Avenue)"
+        },
+        "colour_code": "black",
+        "dead_ground_polygons": []
+      },
+      "grading_rubric": {
+        "target_polygon": [
+          {
+            "x": 0.42,
+            "y": 0.28
+          },
+          {
+            "x": 0.58,
+            "y": 0.28
+          },
+          {
+            "x": 0.72,
+            "y": 0.08
+          },
+          {
+            "x": 0.28,
+            "y": 0.08
+          }
+        ],
+        "min_iou": 0.55,
+        "model_callout_i18n": {
+          "en": "Orienting the primary interlocking fire arc north from Ridge 240 across the North Logging Track channels the recalled C6 Fire Base and rifle sections directly onto the enemy's most likely counter-attack approach."
+        }
+      }
+    },
+    {
+      "exercise_id": "u05-cap-os-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "unit05.capstone_full_operations_cycle_sequence",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 4,
+      "skill_tags": [
+        "unit-05-capstone",
+        "procedure-sequence"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-10 cleared by MorganCameron on 2026-11-27: links Unit 5 operations cycle with locked BD2 sequence)."
+      },
+      "prompt_i18n": {
+        "en": "Order this end-to-end platoon operational sequence from Recce through Assault, Consolidation, and Transition to Defence."
+      },
+      "explanation_i18n": {
+        "en": "Dismounted platoon operations form a continuous cycle: Reconnaissance feeds Mounting and Assault, which transitions immediately into Consolidation (Platoon BD3) and Defensive Priority of Work to retain Vital Ground against enemy counter-attack."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "order_sequence",
+      "payload": {
+        "items": [
+          {
+            "id": "ops_s1_recce",
+            "label_i18n": {
+              "en": "Conduct Point/Commander's Recce (Cloverleaf from Rel P, S.A.L.U.T.E. & quick debrief) to confirm enemy weakness, routes & FUP/LD"
+            }
+          },
+          {
+            "id": "ops_s2_mount_assault",
+            "label_i18n": {
+              "en": "Complete Mounting (SMESC Orders, rehearsals, marked FUP/LD), cross LD at H-Hour, shift supporting fires on signal, break in below ground & fight through to LOE"
+            }
+          },
+          {
+            "id": "ops_s3_consolidate",
+            "label_i18n": {
+              "en": "Execute Platoon Battle Drill 3 Consolidation (face CATK axis, recall fire base, central Pl HQ, 'POSITION CAPTURED CONSOLIDATING', Pl 2IC runs Battle Admin)"
+            }
+          },
+          {
+            "id": "ops_s4_def_pow",
+            "label_i18n": {
+              "en": "Transition into Defensive Priority of Work (Security -> Site Weapons -> Clear Fields of Fire -> Track Plan -> Range Cards -> Battle Trenches Stages 1-6)"
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_order": [
+          "ops_s1_recce",
+          "ops_s2_mount_assault",
+          "ops_s3_consolidate",
+          "ops_s4_def_pow"
+        ],
+        "critical_step_ids": [
+          "ops_s1_recce",
+          "ops_s3_consolidate",
+          "ops_s4_def_pow"
+        ]
+      }
+    },
+    {
+      "exercise_id": "u05-cap-ssd-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "unit05.capstone_integrated_recce_attack_consolidation_decision",
+      "srs_profile": "tactical_scenario",
+      "difficulty": 4,
+      "skill_tags": [
+        "unit-05-capstone",
+        "safety-critical"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-300-001",
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+      },
+      "prompt_i18n": {
+        "en": "Your Point Recce confirms a dug-in enemy section + tripod MG on Ridge 240 behind wire; your platoon now assaults as part of a Company Deliberate Attack. Which integrated sequence avoids every doctrinal trap?"
+      },
+      "explanation_i18n": {
+        "en": "Mastering Unit 5 means seamlessly chaining all four disciplines: recce intelligence avoids piecemeal hasty attacks, Mounting & redundant lift/shift cues (observing B-GL-385-004/PT-001 safety angles) enable safe Break-In, stopping at the LOE prevents fratricide/overextension, and immediate BD3 Consolidation + Priority of Work secures Vital Ground against counter-attack."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "short_scenario_drill",
+      "payload": {
+        "vignette_i18n": {
+          "en": "Following your S.A.L.U.T.E. report (which prevented a piecemeal hasty attack), your platoon completes Mounting with marked FUP/LD and redundant radio + visual lift/shift cues (observing B-GL-385-004/PT-001 C6 safety angles). Your lead sections break into Ridge 240 and clear to the North Logging Track LOE."
+        },
+        "time_limit_sec": 45,
+        "options": [
+          {
+            "id": "opt_full_integrated_doctrine",
+            "label_i18n": {
+              "en": "Halt at the LOE (no unauthorized exploitation), immediately execute Platoon BD3 Consolidation facing the northern CATK avenue (recall Fire Base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate Battle Admin to Pl 2IC), and begin Defensive Priority of Work (Security -> Site Weapons -> Clear Fields of Fire -> Track Plan -> Range Cards -> Trenches)."
+            }
+          },
+          {
+            "id": "opt_exploit_past_loe_no_fb",
+            "label_i18n": {
+              "en": "Exploit 500 m past the LOE without higher orders while leaving the Fire Base behind and skipping Range Cards."
+            }
+          },
+          {
+            "id": "opt_dig_ohp_first",
+            "label_i18n": {
+              "en": "Start digging Stage 4 OHP immediately on the forward skyline before posting sentries, verifying arcs at ground level, or recalling the Fire Base."
+            }
+          },
+          {
+            "id": "opt_plcomd_admin_only",
+            "label_i18n": {
+              "en": "Have the Platoon Commander personally run the PW/CCP point and strip both section C9 LMGs together for immediate maintenance."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_option_id": "opt_full_integrated_doctrine",
+        "is_safety_critical": true
+      }
+    },
+    {
+      "exercise_id": "u05-cap-tfw-01",
+      "content_version": 1,
+      "change_severity": "typo",
+      "concept_key": "unit05.capstone_reconciled_doctrine_recall",
+      "srs_profile": "procedural_sequence",
+      "difficulty": 3,
+      "skill_tags": [
+        "unit-05-capstone",
+        "doctrine-accuracy"
+      ],
+      "doctrine_ref_ids": [
+        "b-gl-309-003",
+        "b-gl-392-004"
+      ],
+      "classification_attestation": "unclassified_public",
+      "verification": {
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27)."
+      },
+      "prompt_i18n": {
+        "en": "Evaluate this cross-module Unit 5 doctrine statement and select the correct CAF rationale."
+      },
+      "explanation_i18n": {
+        "en": "FALSE. Never invert Battle Trench Stages 4-5 (Stage 4 = Shelter Bay + OHP; Stage 5 = OHC; Stage 6 = Improvements per B-GL-309-003 Ch 7 Annex A) and never count Exploitation as a 4th stage of a Deliberate Attack (3 stages only: Mounting, Assault, Consolidation)."
+      },
+      "asset_refs": [],
+      "is_active": true,
+      "exercise_type": "true_false_why",
+      "payload": {
+        "statement_i18n": {
+          "en": "In CAF Battle Trench construction, Stage 4 is Overhead Cover (OHC) and Stage 5 is Overhead Protection (OHP); and in a Deliberate Attack, Exploitation is the mandatory 4th stage."
+        },
+        "rationale_options": [
+          {
+            "id": "rat_ohp_stage4_exploit_optional",
+            "label_i18n": {
+              "en": "Per B-GL-309-003/FT-001, Battle Trench Stage 4 is Shelter Bay + OHP (0.3-0.5 m packed soil), Stage 5 is OHC (light removable concealment/weather shield), Stage 6 is Improvements — and a Deliberate Attack has only 3 stages (Mounting, Assault, Consolidation), with Exploitation optional if ordered by higher."
+            }
+          },
+          {
+            "id": "rat_ohc_before_ohp",
+            "label_i18n": {
+              "en": "OHC is always built at Stage 4 before OHP at Stage 5, and every platoon must execute Stage 4 Exploitation immediately."
+            }
+          },
+          {
+            "id": "rat_two_stages_only",
+            "label_i18n": {
+              "en": "Battle Trenches have only 3 stages total and Deliberate Attacks have 2 stages."
+            }
+          }
+        ]
+      },
+      "grading_rubric": {
+        "correct_verdict": false,
+        "correct_rationale_id": "rat_ohp_stage4_exploit_optional",
+        "is_safety_critical": false
+      }
+    },
+    {
       "exercise_id": "ws-01-fc-01",
       "content_version": 1,
       "change_severity": "typo",
@@ -13829,6 +18121,73 @@
       }
     },
     {
+      "map_asset_id": "map_hasty_sector_delta",
+      "pack_id": "pack_unit_05",
+      "render_mode": "interactive_vector",
+      "base_image_path": "synthetic://sector-delta-hasty-plate-v1",
+      "width_px": 1000,
+      "height_px": 700,
+      "scale_m_per_px": 1,
+      "synthetic_terrain_attestation": true,
+      "grid_metadata": {
+        "scale_label": "1:25,000 (Synthetic Hasty Attack Training Plate — P-04 T.REX Map Server Target)",
+        "north_deg": 0,
+        "simulated_grid_prefix": "SIM 18T",
+        "source_attribution": "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+      },
+      "default_layers": {
+        "contours": true,
+        "grid": true,
+        "features": [
+          {
+            "id": "feat_enemy_treeline",
+            "label": "Enemy Treeline (250 m North — Contact)",
+            "kind": "objective",
+            "center": {
+              "x": 0.54,
+              "y": 0.24
+            }
+          },
+          {
+            "id": "feat_assault_fold",
+            "label": "West Flank Fold (90 deg Assault Posn)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.28,
+              "y": 0.24
+            }
+          },
+          {
+            "id": "feat_west_draw",
+            "label": "Covered West Draw (Flanking Approach)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.22,
+              "y": 0.54
+            }
+          },
+          {
+            "id": "feat_open_meadow",
+            "label": "Open Meadow (Exposed Frontal Approach)",
+            "kind": "road",
+            "center": {
+              "x": 0.54,
+              "y": 0.52
+            }
+          },
+          {
+            "id": "feat_fire_base_spur",
+            "label": "1 Sect Contact / Fire Base Spur",
+            "kind": "ridge",
+            "center": {
+              "x": 0.54,
+              "y": 0.76
+            }
+          }
+        ]
+      }
+    },
+    {
       "map_asset_id": "map_kz_sector_delta",
       "pack_id": "pack_unit_04",
       "render_mode": "interactive_vector",
@@ -13905,6 +18264,82 @@
       }
     },
     {
+      "map_asset_id": "map_ops_sector_echo",
+      "pack_id": "pack_unit_05",
+      "render_mode": "interactive_vector",
+      "base_image_path": "synthetic://sector-echo-ops-plate-v1",
+      "width_px": 1000,
+      "height_px": 700,
+      "scale_m_per_px": 1.5,
+      "synthetic_terrain_attestation": true,
+      "grid_metadata": {
+        "scale_label": "1:50,000 (Synthetic Platoon Ops Training Plate — P-04 T.REX Map Server Target)",
+        "north_deg": 0,
+        "simulated_grid_prefix": "SIM 18T",
+        "source_attribution": "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+      },
+      "default_layers": {
+        "contours": true,
+        "grid": true,
+        "features": [
+          {
+            "id": "feat_loe_track",
+            "label": "North Logging Track (LOE / CATK Avenue)",
+            "kind": "road",
+            "center": {
+              "x": 0.5,
+              "y": 0.12
+            }
+          },
+          {
+            "id": "feat_vg_ridge_240",
+            "label": "Ridge 240 / Obj SPRUCE (Vital Ground)",
+            "kind": "objective",
+            "center": {
+              "x": 0.5,
+              "y": 0.3
+            }
+          },
+          {
+            "id": "feat_kz_valley",
+            "label": "Spruce Valley Floor (Canalized Approach / KZ)",
+            "kind": "crossing",
+            "center": {
+              "x": 0.5,
+              "y": 0.5
+            }
+          },
+          {
+            "id": "feat_flank_knoll_east",
+            "label": "East Wooded Knoll (Flanking C6 / Fire Base)",
+            "kind": "ridge",
+            "center": {
+              "x": 0.78,
+              "y": 0.44
+            }
+          },
+          {
+            "id": "feat_ld_stream",
+            "label": "Alder Creek (Line of Departure / LD)",
+            "kind": "water",
+            "center": {
+              "x": 0.46,
+              "y": 0.66
+            }
+          },
+          {
+            "id": "feat_fup_woodline",
+            "label": "South Woodline Defilade (Concealed FUP)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.3,
+              "y": 0.8
+            }
+          }
+        ]
+      }
+    },
+    {
       "map_asset_id": "map_orv_sector_bravo",
       "pack_id": "pack_unit_03",
       "render_mode": "interactive_vector",
@@ -13965,6 +18400,82 @@
             "center": {
               "x": 0.5,
               "y": 0.78
+            }
+          }
+        ]
+      }
+    },
+    {
+      "map_asset_id": "map_recce_sector_charlie",
+      "pack_id": "pack_unit_05",
+      "render_mode": "interactive_vector",
+      "base_image_path": "synthetic://sector-charlie-recce-plate-v1",
+      "width_px": 1000,
+      "height_px": 700,
+      "scale_m_per_px": 1,
+      "synthetic_terrain_attestation": true,
+      "grid_metadata": {
+        "scale_label": "1:25,000 (Synthetic Recce Training Plate — P-04 T.REX Map Server Target)",
+        "north_deg": 0,
+        "simulated_grid_prefix": "SIM 18T",
+        "source_attribution": "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+      },
+      "default_layers": {
+        "contours": true,
+        "grid": true,
+        "features": [
+          {
+            "id": "feat_obj_birch",
+            "label": "Obj BIRCH (Suspected Enemy OP)",
+            "kind": "objective",
+            "center": {
+              "x": 0.5,
+              "y": 0.28
+            }
+          },
+          {
+            "id": "feat_far_stream_loa",
+            "label": "Birch Creek (Far-Side LOA)",
+            "kind": "water",
+            "center": {
+              "x": 0.5,
+              "y": 0.12
+            }
+          },
+          {
+            "id": "feat_vp_knoll",
+            "label": "Concealed Wooded Knoll (Off Skyline — VP)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.36,
+              "y": 0.48
+            }
+          },
+          {
+            "id": "feat_bare_crest",
+            "label": "Bare Crest 220 (Exposed Skyline)",
+            "kind": "ridge",
+            "center": {
+              "x": 0.68,
+              "y": 0.44
+            }
+          },
+          {
+            "id": "feat_rel_p_saddle",
+            "label": "Covered Saddle (Release Point / Rel P)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.5,
+              "y": 0.66
+            }
+          },
+          {
+            "id": "feat_orv_south_draw",
+            "label": "South Draw (Patrol ORV)",
+            "kind": "woodline",
+            "center": {
+              "x": 0.5,
+              "y": 0.86
             }
           }
         ]

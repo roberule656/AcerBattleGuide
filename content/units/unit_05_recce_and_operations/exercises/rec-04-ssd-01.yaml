@@ -1,0 +1,44 @@
+exercise_id: "rec-04-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.bp_step9_time_allocation_1_3_2_3"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "recce-planning-conduct"
+  - "time-appreciation"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "How should the Platoon Commander manage Step 9 (Conduct Recce) under a tight 3-hour window before H-Hour?"
+payload:
+  vignette_i18n:
+    en: "You receive Company Orders at 0600 hrs for a 0900 hrs LD crossing (3 hours total). Applying the 1/3-2/3 rule gives you 60 minutes (0600-0700 hrs) for planning, recce, and issuing Platoon SMESC Orders so Section Commanders get 2 hours for their battle procedure and rehearsals. A full physical loop around the objective would take 55 minutes alone."
+  time_limit_sec: 45
+  options:
+    - id: "opt_focused_vantage"
+      label_i18n:
+        en: "Conduct a focused 20-25 min vantage-point recce answering only critical outline-plan questions (covered FUP, fire-base line of sight, enemy weakness) while Pl 2IC runs concurrent prep, then issue SMESC Orders by 0700 hrs."
+    - id: "opt_full_55_late_orders"
+      label_i18n:
+        en: "Take the full 55 minutes on physical recce and issue Platoon SMESC Orders at 0815 hrs."
+    - id: "opt_skip_wng_o"
+      label_i18n:
+        en: "Skip the Initial Warning Order and bring the entire platoon on the recce to save orders time."
+    - id: "opt_cancel_orders"
+      label_i18n:
+        en: "Spend 2 hours on recce and skip formal SMESC Orders altogether."
+grading_rubric:
+  correct_option_id: "opt_focused_vantage"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Battle Procedure Step 9 (Conduct Recce) must stay strictly disciplined inside the commander's 1/3 time allocation: confirm only the critical questions needed to validate the outline plan from the best vantage point while Pl 2IC runs concurrent activity, preserving subordinates' 2/3 prep time."
+asset_refs: []
+is_active: true

@@ -1,0 +1,39 @@
+exercise_id: "da-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.diagnose_fatal_attack_failures"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 4
+skill_tags:
+  - "deliberate-attacks"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this post-capture consolidation statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "After capturing an objective in a night Deliberate Attack, the Platoon Commander should personally run the PW/CCP point and ammo redistribution while leaving the Fire Base at its old support knoll, and skip searching the area again at first light."
+  rationale_options:
+    - id: "rat_delegate_admin_recall_fb_firstlight"
+      label_i18n:
+        en: "The Platoon Commander MUST immediately recall the Fire Base, confirm CATK arcs/OP, and focus on defeating an enemy counter-attack — delegating PW/CCP/ammo Battle Admin to Pl 2IC — and MUST plan a careful first-light search & daylight layout adjustment after a night attack."
+    - id: "rat_plcomd_runs_ccp"
+      label_i18n:
+        en: "The Platoon Commander personally handles all PWs and ammo counts while the Fire Base remains indefinitely at its old knoll."
+    - id: "rat_night_layout_permanent"
+      label_i18n:
+        en: "Night consolidation trenches never require first-light searching or daylight adjustment."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_delegate_admin_recall_fb_firstlight"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Per B-GL-309-003 Ch 5-6, the Platoon Commander delegates Battle Admin (CCP/PW/ammo/cas/search dead) to Pl 2IC so the Pl Comd stays focused on defeating enemy counter-attacks, recalls the Fire Base immediately, and always plans first-light clearing and daylight resiting after a night attack."
+asset_refs: []
+is_active: true

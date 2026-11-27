@@ -1,0 +1,18 @@
+lesson_id: "def-01"
+node_id: "node-the-defensive"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Fundamentals & Priority of Work (Steps 1-6)"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 7) & B-GL-300-001/FP-001 (para 752): Deliberate Defence (out of contact / time available) vs Hasty Defence (in contact or imminent). At platoon level, Mutual Support takes precedence over depth. Five Liaison Rules: Left to Right, Rear to Front, Higher to Lower, Supporting to Supported, Moving to Static. After recce, eye-level ground check, split-locking trenches, and confirming Stand-to positions, execute Priority of Work Steps 1-6: 1. Security (sentries relieved every 30 min during initial dig), 2. Site Weapons, 3. Clear Fields of Fire (min 100 m; 50 m in very close country), 4. Track Plan, 5. Range Cards, 6. Battle Trenches Stages 1 & 2."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "def-01-fc-01"
+  - "def-01-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 para 752."

@@ -1,0 +1,42 @@
+exercise_id: "da-05-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.map_trace_assault_axis_ld_to_loe"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 4
+skill_tags:
+  - "deliberate-attacks"
+  - "map-trace-draw"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Draw the Deliberate Attack Assault Axis from the South Woodline FUP across Alder Creek (LD), bypassing the Spruce Valley KZ onto the western flank of Obj SPRUCE through to the North Logging Track (LOE)."
+payload:
+  map_asset_id: "map_ops_sector_echo"
+  line_type: "deliberate_attack_axis"
+  line_label_i18n:
+    en: "Deliberate Attack Axis (FUP -> LD -> West Break-In -> Obj SPRUCE -> LOE)"
+  mission_directive_i18n:
+    en: "Trace the assaulting sections' axis departing the South Woodline FUP, crossing Alder Creek (LD) on the west, staying clear of the enemy's Spruce Valley KZ and your own East Knoll Fire Base line of fire, breaking into Obj SPRUCE from the west flank, and halting at the North Logging Track (LOE)."
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.30, y: 0.80 }
+    - { x: 0.30, y: 0.66 }
+    - { x: 0.28, y: 0.44 }
+    - { x: 0.42, y: 0.30 }
+    - { x: 0.50, y: 0.24 }
+    - { x: 0.50, y: 0.14 }
+  buffer_radius: 0.12
+  model_callout_i18n:
+    en: "This western flanking axis crosses the LD cleanly at H-Hour, avoids the enemy's central Spruce Valley KZ, stays nearly 90 degrees off the East Wooded Knoll Fire Base line of fire, breaks into Obj SPRUCE to get the platoon below ground, and stops cleanly at the LOE."
+explanation_i18n:
+  en: "Integrating FUP, LD, covered flanking approach, flanking Fire Base orientation, Break-In, and LOE prevents crossing your own fire support and avoids walking headlong into an enemy killing zone."
+asset_refs:
+  - "map_ops_sector_echo"
+is_active: true

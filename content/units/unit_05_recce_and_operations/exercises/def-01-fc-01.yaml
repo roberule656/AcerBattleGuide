@@ -1,0 +1,47 @@
+exercise_id: "def-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.types_fundamentals_and_5_liaison_rules"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "the-defensive"
+  - "fundamentals"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review the Types of Defence, Fundamentals of Defence, and Five Liaison Rules (B-GL-309-003 Ch 7 & B-GL-300-001 para 752)."
+payload:
+  cards:
+    - card_id: "def-fc-types"
+      front_i18n:
+        en: "Two Types of Defence (B-GL-309-003, 7-1-1)"
+      back_i18n:
+        en: "Deliberate Defence (conducted out of contact with time available for full siting, digging, obstacles & rehearsals) vs. Hasty Defence (conducted in contact or when contact is imminent)."
+    - card_id: "def-fc-mutual"
+      front_i18n:
+        en: "Mutual Support vs. Depth at Platoon Level"
+      back_i18n:
+        en: "At platoon level, Mutual Support takes precedence over depth so adjacent sections and trenches continuously cover each other's fronts and flanks."
+    - card_id: "def-fc-liaison"
+      front_i18n:
+        en: "Five CAF Liaison Rules (B-GL-309-003, 7-1-2)"
+      back_i18n:
+        en: "1. Left to Right, 2. Rear to Front, 3. Higher to Lower, 4. Supporting to Supported, 5. Moving to Static."
+    - card_id: "def-fc-prep"
+      front_i18n:
+        en: "Minimum Defensive Preparation Timings (7-2-3)"
+      back_i18n:
+        en: "Main position with OHP + surface mines = 24 hrs (+2 ambush positions per section = 36 hrs; +several = 48 hrs)."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "B-GL-309-003/FT-001 Ch 7 establishes Deliberate vs. Hasty Defence, Mutual Support over depth at platoon level, and the Five Liaison Rules."
+asset_refs: []
+is_active: true

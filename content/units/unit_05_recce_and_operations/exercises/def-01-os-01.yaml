@@ -1,0 +1,54 @@
+exercise_id: "def-01-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.priority_of_work_steps_1_to_6"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Defensive Priority of Work Steps 1 through 6 (B-GL-309-003/FT-001 Ch 7) after initial siting and split-locking."
+payload:
+  items:
+    - id: "pow_1_sec"
+      label_i18n:
+        en: "1. Security — post sentries, standing patrols & OPs (relieve sentries every 30 min during initial dig)"
+    - id: "pow_2_site"
+      label_i18n:
+        en: "2. Site Weapons — confirm primary & secondary arcs converging on the Killing Zone"
+    - id: "pow_3_clear"
+      label_i18n:
+        en: "3. Clear Fields of Fire — min 100 m (50 m in very close country), preserving concealment"
+    - id: "pow_4_track"
+      label_i18n:
+        en: "4. Track Plan — confirm & enforce strict concealed movement routes"
+    - id: "pow_5_rcard"
+      label_i18n:
+        en: "5. Range Cards — individual trench range cards consolidated into Section & Platoon fire plans"
+    - id: "pow_6_dig12"
+      label_i18n:
+        en: "6. Battle Trenches Stages 1 & 2 — Stage 1 Shell Scrape -> Stage 2 Fire Trench"
+grading_rubric:
+  correct_order:
+    - "pow_1_sec"
+    - "pow_2_site"
+    - "pow_3_clear"
+    - "pow_4_track"
+    - "pow_5_rcard"
+    - "pow_6_dig12"
+  critical_step_ids:
+    - "pow_1_sec"
+    - "pow_2_site"
+    - "pow_4_track"
+explanation_i18n:
+  en: "Never start digging before posting security, verifying weapon arcs at ground level, clearing fields of fire, enforcing a track plan, and producing range cards (B-GL-309-003 Ch 7)."
+asset_refs: []
+is_active: true

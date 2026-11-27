@@ -1,0 +1,43 @@
+exercise_id: "da-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.copped_firebase_and_fup_justification"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "copped"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Using COPPED on Sector Echo, why is the East Wooded Knoll superior to the South Woodline FUP for siting the Platoon Fire Base?"
+payload:
+  vignette_i18n:
+    en: "Your sections are crossing Alder Creek on the west to break into Obj SPRUCE from the western flank. You must decide whether to site the C6/support Fire Base on the East Wooded Knoll or directly behind the assaulting sections in the South Woodline."
+  time_limit_sec: 45
+  options:
+    - id: "opt_east_knoll_flanking"
+      label_i18n:
+        en: "The East Wooded Knoll gives clear observation/fields of fire onto Obj SPRUCE from a flanking angle (~90 deg to the western assault), allowing sustained suppression longer into Break-In without overhead-fire complications and shifting cleanly to depth/east."
+    - id: "opt_south_behind_assault"
+      label_i18n:
+        en: "Placing the Fire Base straight behind the assaulting sections in the South Woodline is better because troops can march directly through the beaten zone."
+    - id: "opt_no_firebase"
+      label_i18n:
+        en: "A deliberate attack does not need a Fire Base once indirect artillery fires are planned."
+    - id: "opt_valley_floor"
+      label_i18n:
+        en: "Place the Fire Base in the open Spruce Valley Floor so the gunners are closer to the wire."
+grading_rubric:
+  correct_option_id: "opt_east_knoll_flanking"
+  is_safety_critical: true
+explanation_i18n:
+  en: "COPPED terrain analysis favours a flanking Fire Base with clear observation and fire positions offset from the assault axis: it maximizes suppression duration right up to the lift/shift cue while reducing fratricide risk."
+asset_refs: []
+is_active: true

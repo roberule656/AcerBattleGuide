@@ -1,0 +1,46 @@
+exercise_id: "def-03-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.fire_plan_and_ohp_ohc_distinctions"
+srs_profile: "visual_symbol"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "the-defensive"
+  - "fire-planning"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each defensive fire-plan and field-craft term to its exact CAF doctrinal role."
+payload:
+  pairs:
+    - pair_id: "fp_primary_sec"
+      left_i18n:
+        en: "Primary vs. Secondary Arcs"
+      right_i18n:
+        en: "Primary covers the main Killing Zone approach; Secondary provides interlocking mutual support & flank/depth coverage on order"
+    - pair_id: "fp_fixed_line"
+      left_i18n:
+        en: "C6 Fixed Line / FPF"
+      right_i18n:
+        en: "Tripod-mounted sustained-fire line laid on ground/aiming post for zero-visibility enfilade fire across trenches or KZ exits"
+    - pair_id: "fp_ohp"
+      left_i18n:
+        en: "OHP (Overhead Protection — Stage 4)"
+      right_i18n:
+        en: "Structural revetted shelter bay covered by 0.3-0.5 m packed earth protecting against shell/mortar fragments"
+    - pair_id: "fp_ohc"
+      left_i18n:
+        en: "OHC (Overhead Cover — Stage 5)"
+      right_i18n:
+        en: "Light removable screen giving aerial concealment, weather protection, and chemical-droplet shielding"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Distinguishing Primary/Secondary arcs, C6 Fixed Lines, OHP (Stage 4 structural fragment protection), and OHC (Stage 5 light removable concealment/weather cover) is foundational to platoon defensive fire planning."
+asset_refs: []
+is_active: true

@@ -1,0 +1,45 @@
+exercise_id: "ha-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.platoon_offensive_battle_drills_1_to_3"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "hasty-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order the three Dismounted Platoon Offensive Battle Drills (B-GL-309-003 Ch 5 Sec 3) from initial section contact through consolidation."
+payload:
+  items:
+    - id: "pbd1_contact"
+      label_i18n:
+        en: "Platoon BD1 — Reaction to Section Under Effective Enemy Fire (Pl Comd forward + Contact Report; Pl 2IC brings rear sections forward out of fight; decide Sect / Sect+Support / Pl Attack)"
+    - id: "pbd2_approach"
+      label_i18n:
+        en: "Platoon BD2 Stage 1 — The Hasty Attack Approach (assault-flank section leads -> Pl HQ -> remainder into assault position)"
+    - id: "pbd2_assault"
+      label_i18n:
+        en: "Platoon BD2 Stage 2 — The Hasty Attack Assault (assign section objectives, fire base boosts rate & shifts across front, reserve sect 1 bound back mops up)"
+    - id: "pbd3_consolidate"
+      label_i18n:
+        en: "Platoon BD3 — Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP; Pl 2IC runs CCP/PW point & ammo/cas state)"
+grading_rubric:
+  correct_order:
+    - "pbd1_contact"
+    - "pbd2_approach"
+    - "pbd2_assault"
+    - "pbd3_consolidate"
+  critical_step_ids:
+    - "pbd1_contact"
+    - "pbd3_consolidate"
+explanation_i18n:
+  en: "Dismounted Platoon Offensive Battle Drills flow cleanly from BD1 (Reaction to Section Contact) -> BD2 (Hasty Attack: Approach & Assault) -> BD3 (Consolidation) per B-GL-309-003 Ch 5 Sec 3."
+asset_refs: []
+is_active: true

@@ -1,0 +1,46 @@
+exercise_id: "ha-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.grit_getm_and_fm_levels"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "hasty-attacks"
+  - "fire-control-orders"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each offensive battle-drill control tool (B-GL-309-003) to its exact CAF doctrinal meaning."
+payload:
+  pairs:
+    - pair_id: "pair_grit"
+      left_i18n:
+        en: "G.R.I.T. (Fire Control Order)"
+      right_i18n:
+        en: "Group, Range, Indication, Type of fire (Slow / Rapid / Automatic CQB / Snap 'WATCH AND SHOOT')"
+    - pair_id: "pair_getm"
+      left_i18n:
+        en: "G.E.T.M. (Immediate Battle Order)"
+      right_i18n:
+        en: "Group, Enemy, Task (cover or assault), Move order (type of movement & time)"
+    - pair_id: "pair_fm_levels"
+      left_i18n:
+        en: "Four Fire & Movement (F&M) Levels"
+      right_i18n:
+        en: "Platoon -> Section (Grp 1/Grp 2) -> Group (team/team) -> Team (buddy-pair; 'COVERING'); drop levels only as required"
+    - pair_id: "pair_4_states"
+      left_i18n:
+        en: "Soldier's 4 Combat States & Dispersion"
+      right_i18n:
+        en: "Observing, firing, moving to observation, or moving to fire; maintain ~5 m dispersion"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "G.R.I.T. controls section firepower in BD4, G.E.T.M. drives rapid fragmentary taskings in BD5-6, and graduating F&M levels only as needed preserves speed and soldier stamina (B-GL-309-003 4-6-3 & 5-2-12)."
+asset_refs: []
+is_active: true

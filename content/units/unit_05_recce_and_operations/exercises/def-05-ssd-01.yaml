@@ -1,0 +1,42 @@
+exercise_id: "def-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.enemy_vantage_siting_correction"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "tactical-siting"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Inspecting your platoon layout from the enemy's vantage point reveals 2 Section's trenches sited right on the forward woodline edge. What do you do?"
+payload:
+  vignette_i18n:
+    en: "Before troops begin Stage 1 Shell Scrapes, you walk forward to view the position from the enemy's likely approach. 2 Section's split-locked trenches sit directly on the forward treeline edge with a sharp skyline behind them — an obvious target for enemy direct fire and DF tasks."
+  time_limit_sec: 40
+  options:
+    - id: "opt_relocate_inside_cover"
+      label_i18n:
+        en: "Relocate 2 Section slightly back inside the woodline (or into a concealed fold off the obvious edge) before digging starts, re-verify arcs at ground level, and confirm mutual support with 1 & 3 Sections."
+    - id: "opt_dig_parapets"
+      label_i18n:
+        en: "Keep the trenches on the forward edge and pile spoil high into thick parapets to absorb direct fire."
+    - id: "opt_clear_all_trees"
+      label_i18n:
+        en: "Clear-cut all trees in front of 2 Section so they have 500 m unobstructed view from the treeline edge."
+    - id: "opt_leave_until_pow11"
+      label_i18n:
+        en: "Leave 2 Section on the obvious edge now and only fix siting during Priority of Work 11 (Alternate Positions)."
+grading_rubric:
+  correct_option_id: "opt_relocate_inside_cover"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Per B-GL-309-003 Ch 7, NEVER site trenches on obvious features (forward edges of woods, skylines, isolated buildings) and avoid parapets unless forced. Catching exposed siting from the enemy's vantage point BEFORE digging saves hours of wasted labour and lives."
+asset_refs: []
+is_active: true

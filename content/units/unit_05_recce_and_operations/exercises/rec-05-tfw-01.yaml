@@ -1,0 +1,39 @@
+exercise_id: "rec-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.compromise_break_contact_and_quick_debrief"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "recce-planning-conduct"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this recce compromise decision and choose the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "If an enemy sentry spots a 4-man Point Recce team near the objective, the patrol should fight to hold its Vantage Point so it can finish sketching, and delay any debrief until back at friendly lines."
+  rationale_options:
+    - id: "rat_break_contact_debrief"
+      label_i18n:
+        en: "A recce patrol avoids decisive engagement — if compromised it breaks contact immediately per its 5-Point Contingency Plan, and always runs a quick debrief at the Rel P/ORV before departing so multiple soldiers carry the intel if separated."
+    - id: "rat_hold_vp"
+      label_i18n:
+        en: "Holding the VP under fire proves aggressive spirit and ensures the sketch is 100% complete."
+    - id: "rat_only_comd_needs_intel"
+      label_i18n:
+        en: "Only the Patrol Commander needs the collected information until returning to Company HQ."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_break_contact_debrief"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Per B-GL-392-004/FP-001 Ch 5, a recce patrol fights only in self-defence to break contact or accomplish its mission — never get drawn into a firefight. Conducting a quick debrief at the Rel P/ORV ensures vital intelligence survives even if the patrol is separated during exfiltration."
+asset_refs: []
+is_active: true

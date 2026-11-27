@@ -1,0 +1,42 @@
+exercise_id: "rec-04-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.map_trace_cloverleaf_from_relp"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 4
+skill_tags:
+  - "recce-planning-conduct"
+  - "map-trace-draw"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_recce_sector_charlie (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Draw the eastern Cloverleaf recce route departing from the Rel P Saddle to the Birch Creek far-side LOA and returning to the Rel P from the rear."
+payload:
+  map_asset_id: "map_recce_sector_charlie"
+  line_type: "recce_cloverleaf_route"
+  line_label_i18n:
+    en: "Cloverleaf Recce Route (Rel P -> East Flank -> LOA -> Rear Return)"
+  mission_directive_i18n:
+    en: "Trace Recce Team B's loop starting from the covered Rel P Saddle (NOT the VP), arcing under cover around the east side of Obj BIRCH, halting short of the Birch Creek far-side LOA, and closing back into the Rel P from the rear."
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.50, y: 0.66 }
+    - { x: 0.72, y: 0.54 }
+    - { x: 0.70, y: 0.26 }
+    - { x: 0.56, y: 0.16 }
+    - { x: 0.74, y: 0.58 }
+    - { x: 0.50, y: 0.66 }
+  buffer_radius: 0.12
+  model_callout_i18n:
+    en: "Launching from the Rel P Saddle keeps the VP concealed, halting at the Birch Creek LOA prevents friendly blue-on-blue with Recce Team A on the west flank, and returning from the rear avoids skylining into the Rel P."
+explanation_i18n:
+  en: "Per B-GL-392-004/FP-001 Ch 5, Cloverleaf recce loops always launch from the Rel P under cover (never the VP), honour the far-side LOA to separate split recce teams, and return into the Rel P from the rear."
+asset_refs:
+  - "map_recce_sector_charlie"
+is_active: true

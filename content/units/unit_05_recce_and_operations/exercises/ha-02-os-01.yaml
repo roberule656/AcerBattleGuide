@@ -1,0 +1,46 @@
+exercise_id: "ha-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.section_battle_drills_4_to_7_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "hasty-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Section Battle Drills 4 through 7 in exact CAF doctrinal sequence."
+payload:
+  items:
+    - id: "bd4_firefight"
+      label_i18n:
+        en: "BD4 Winning the Fire Fight — report to Pl Comd, deliver G.R.I.T. FCO to neutralize enemy & complete Combat Estimate"
+    - id: "bd5_approach"
+      label_i18n:
+        en: "BD5 The Approach — fix bayonets, full mags, G.E.T.M. orders, move to grenade range (ideal 90 deg flank) via F&M"
+    - id: "bd6_assault"
+      label_i18n:
+        en: "BD6 The Assault — 'PREPARE TO ASSAULT!', G.E.T.M., name Grenadier & Trenchman, 'GRENADE!', clear trench as Support lifts fire"
+    - id: "bd7_consolidate"
+      label_i18n:
+        en: "BD7 Consolidation — 'CONSOLIDATE!', hasty all-round defence facing CATK, ammo/cas states, redistribute ammo, 'SEARCH OBJECTIVE', liaise right"
+grading_rubric:
+  correct_order:
+    - "bd4_firefight"
+    - "bd5_approach"
+    - "bd6_assault"
+    - "bd7_consolidate"
+  critical_step_ids:
+    - "bd4_firefight"
+    - "bd6_assault"
+    - "bd7_consolidate"
+explanation_i18n:
+  en: "NEVER begin BD5 (The Approach) before winning the firefight in BD4. Follow exact progression: BD4 Winning the Fire Fight -> BD5 The Approach -> BD6 The Assault -> BD7 Consolidation (B-GL-309-003 Ch 5 Sec 2)."
+asset_refs: []
+is_active: true

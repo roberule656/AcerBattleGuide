@@ -1,0 +1,18 @@
+lesson_id: "def-04"
+node_id: "node-the-defensive"
+order_index: 4
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Defensive Routine, Stand-To & Reverse-Slope Trade-offs"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 7 Sec 4): Routine Stand-To runs 30 min before to 30 min after first & last light (plus on completion & during clearance patrols; always SITREP higher). Sentry scales: Contact Not Imminent = 1 day / 2 night per Platoon; Contact Imminent = 1 day / 2 night per Section (shifts <= 2 hrs, staggered). Weapon cleaning is staggered — strip ONLY ONE LMG at a time per section. STANAG 2159 Challenging Procedure changes passwords daily at 1200 hrs. Use a Reverse Slope when enemy long-range direct fire dominates the forward slope (dominate crest by fire; post OPs/standing patrols forward at night)."
+estimated_minutes: 3
+min_accuracy_pct: 85
+exercise_ids:
+  - "def-04-tfw-01"
+  - "def-04-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 7 Sec 1 & 4."

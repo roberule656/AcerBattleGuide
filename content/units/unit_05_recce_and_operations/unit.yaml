@@ -1,0 +1,12 @@
+unit_id: "unit_05_recce_and_operations"
+order_index: 5
+title_i18n:
+  en: "Unit 5: Recce & Operations"
+description_i18n:
+  en: "Phase 2 dismounted platoon operations: Reconnaissance planning & conduct, Hasty Attacks & Battle Drills, The Defensive (Priority of Work & 6 Battle Trench Stages), and Deliberate Attacks."
+release_phase: "phase_2_v1_1"
+bundled_in_binary: false
+prerequisite_unit_ids:
+  - "unit_04_firepower_map_craft"
+pack_id: "pack_unit_05"
+capstone_node_id: "node-unit05-capstone"

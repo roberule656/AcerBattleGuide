@@ -1,0 +1,18 @@
+lesson_id: "da-06"
+node_id: "node-deliberate-attacks"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Capstone Execution & Reorg Under Friction"
+doctrine_card_i18n:
+  en: "Under combat friction during a deliberate attack, fratricide prevention and immediate counter-attack readiness come first: execute pre-arranged redundant lift/shift fire signals if radio drops (observing official B-GL-385-004/PT-001 safety angles), never pass one assault group through another at night, recall the fire base immediately on consolidation, delegate Battle Admin to Pl 2IC, and never launch unauthorized exploitation past the LOE."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "da-06-ssd-01"
+  - "da-06-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published tactical execution & lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."

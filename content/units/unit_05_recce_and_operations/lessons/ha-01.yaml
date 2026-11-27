@@ -1,0 +1,18 @@
+lesson_id: "ha-01"
+node_id: "node-hasty-attacks"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Hasty vs Deliberate Triggers & Section Battle Drills 1-3"
+doctrine_card_i18n:
+  en: "Per B-GL-300-001/FP-001 (para 722.3a) & B-GL-309-003/FT-001 (Ch 5-6): A Hasty Attack trades preparation time for speed to exploit an opportunity with readily available forces (minimal recce, NO rehearsals; 5 preparations: map/obs info, prelim orders, brief recce, combat estimate, simple plan). Section Battle Drills 1-3: BD1 Preparation for Battle -> BD2 Reaction to Effective Enemy Fire (TAKE COVER: Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate) -> BD3 Locating the Enemy (Indicate -> Speculative Fire -> Move to Draw Fire)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "ha-01-os-01"
+  - "ha-01-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 para 722.3a & B-GL-309-003/FT-001 Ch 5-6 (V-10 cleared by MorganCameron on 2026-11-27: Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate)."

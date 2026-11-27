@@ -1,0 +1,40 @@
+exercise_id: "def-04-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.reverse_slope_and_sentry_scales"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "the-defensive"
+  - "reverse-slope"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "When is a Reverse Slope defence selected, and what are the official CAF Sentry Scales when contact is NOT imminent vs. when contact IS imminent (B-GL-309-003, 7-4-2)?"
+payload:
+  options:
+    - id: "opt_rev_slope_and_scales"
+      label_i18n:
+        en: "Use a Reverse Slope when enemy long-range direct fire dominates the forward slope (dominate crest by fire; post OPs/standing patrols forward at night). Sentry scales: Not Imminent = 1 day / 2 night per Platoon; Imminent = 1 day / 2 night per Section (shifts <= 2 hrs)."
+    - id: "opt_forward_only"
+      label_i18n:
+        en: "Always site on the forward crest for maximum observation; Sentry scales are 2 day / 4 night per section regardless of threat."
+    - id: "opt_rev_no_ops"
+      label_i18n:
+        en: "Use a Reverse Slope without forward OPs so nobody can be captured; Sentry scales are 1 day / 1 night per Platoon even when contact is imminent."
+    - id: "opt_4hr_shifts"
+      label_i18n:
+        en: "Sentry shifts run 4 hours unstaggered, and STANAG 2159 passwords change weekly at midnight."
+grading_rubric:
+  correct_option_id: "opt_rev_slope_and_scales"
+  is_safety_critical: false
+explanation_i18n:
+  en: "A Reverse Slope masks trenches from enemy long-range direct fire and observation while dominating the crest by fire (supported by forward OPs/standing patrols at night). Per B-GL-309-003 (7-4-2), Sentry Scales are 1 day / 2 night per Platoon (Contact Not Imminent) and 1 day / 2 night per Section (Contact Imminent), max 2-hour staggered shifts."
+asset_refs: []
+is_active: true

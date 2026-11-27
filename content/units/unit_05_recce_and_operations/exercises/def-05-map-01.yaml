@@ -1,0 +1,37 @@
+exercise_id: "def-05-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.map_place_c6_enfilade_knoll"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "map-place-symbol"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Site the Platoon C6 GPMG (SF) on Sector Echo to deliver concealed enfilade grazing fire across the Spruce Valley approach."
+payload:
+  map_asset_id: "map_ops_sector_echo"
+  symbol_id: "c6_gpmg_sf_position"
+  symbol_label_i18n:
+    en: "C6 GPMG (SF) — Concealed Flanking Position"
+  mission_directive_i18n:
+    en: "Your platoon is defending Ridge 240 (Vital Ground) against an enemy advance from the south through Spruce Valley. Place the C6 GPMG (SF) on a concealed flanking feature that enfilades the valley floor rather than skylining on top of Ridge 240."
+grading_rubric:
+  target_center: { x: 0.78, y: 0.44 }
+  tolerance_radius: 0.12
+  model_callout_i18n:
+    en: "The East Wooded Knoll provides a concealed flanking position able to deliver long grazing enfilade fire along a Fixed Line across Spruce Valley while protected by adjacent rifle sections."
+explanation_i18n:
+  en: "Build the defence around the Killing Zone and key direct-fire weapons (GPMGs & anti-armour) first, siting the C6 off obvious skylines on a concealed flanking feature for enfilade grazing fire rather than plunging fire from the highest crest (B-GL-300-001 para 765)."
+asset_refs:
+  - "map_ops_sector_echo"
+is_active: true

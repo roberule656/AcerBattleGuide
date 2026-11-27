@@ -1,0 +1,18 @@
+lesson_id: "u05-cap-01"
+node_id: "node-unit05-capstone"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Unit 5 Capstone (Part 1): Recce, Attack & Defence Recall Check"
+doctrine_card_i18n:
+  en: "No-hint recall check across Unit 5: Point Recce Rel P vs VP & far-side LOA (B-GL-392-004), Section Battle Drill 2 (Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate) & Hasty vs Deliberate triggers, Defensive Priority of Work & reconciled 6 Battle Trench Stages (Stage 4 OHP, Stage 5 OHC, Stage 6 Improvements), and Three Stages of a Deliberate Attack (Mounting, Assault, Consolidation; Exploitation optional, not a 4th stage)."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "u05-cap-tfw-01"
+  - "u05-cap-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-10 & V-11 cleared by MorganCameron on 2026-11-27: BD2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate; published trench/CF 947 doctrine stands unless DIN PAM later contradicts)."

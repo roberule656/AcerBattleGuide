@@ -1,0 +1,47 @@
+exercise_id: "da-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.definition_three_stages_and_surprise"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "deliberate-attacks"
+  - "three-stages"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Review the CAF definition of a Deliberate Attack, its Three Sequential Stages, Exploitation rule, and achieving surprise without speed."
+payload:
+  cards:
+    - card_id: "da-fc-def"
+      front_i18n:
+        en: "Official Definition (B-GL-300-001 para 722.3b)"
+      back_i18n:
+        en: "Planned and coordinated employment of firepower and manoeuvre to close with and destroy/capture a well-prepared enemy (or after a hasty attack fails) — trades speed for preparation."
+    - card_id: "da-fc-stages"
+      front_i18n:
+        en: "Three Sequential Stages of an Attack (B-GL-309-003, 6-2-1)"
+      back_i18n:
+        en: "1. Mounting (all preparation prior to H-Hour), 2. Assault (begins at H-Hour crossing LD: Break-In + Fighting Through), 3. Consolidation."
+    - card_id: "da-fc-exploit"
+      front_i18n:
+        en: "Is Exploitation a 4th Stage of an Attack?"
+      back_i18n:
+        en: "NO. Exploitation may follow Consolidation if ordered by higher to destroy enemy coherence, but it is NOT one of the three formal stages."
+    - card_id: "da-fc-surprise"
+      front_i18n:
+        en: "How a Deliberate Attack Achieves Surprise Without Speed"
+      back_i18n:
+        en: "Through night/limited visibility, deception measures, an unexpected axis of approach, or infiltration. (Normally executed as part of a Company/Combat Team; exception: Platoon Fighting Patrol Raid.)"
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "B-GL-309-003 (6-2-1) defines exactly three sequential stages — Mounting, Assault (Break-In + Fighting Through), and Consolidation — with Exploitation optional if ordered by higher."
+asset_refs: []
+is_active: true

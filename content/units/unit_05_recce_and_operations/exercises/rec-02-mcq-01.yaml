@@ -1,0 +1,39 @@
+exercise_id: "rec-02-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.4man_vs_8man_kit_and_radio_rules"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "recce-planning-conduct"
+  - "point-recce"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "In a 4-man Point Recce patrol (B-GL-392-004/FP-001), where are heavy kit and the patrol radio left before circling the objective?"
+payload:
+  options:
+    - id: "opt_relp_vp"
+      label_i18n:
+        en: "Heavy kit is dropped at the Rel P, and the radio is dropped at the VP (never swap zeroed personal weapons)."
+    - id: "opt_orv_swap"
+      label_i18n:
+        en: "Heavy kit is left at the ORV, and the Signaller swaps rifles with the C9 gunner at the VP."
+    - id: "opt_carry_all"
+      label_i18n:
+        en: "Both heavy kit and radio are carried throughout the entire Cloverleaf loop around the objective."
+    - id: "opt_vp_only"
+      label_i18n:
+        en: "Heavy kit is stacked at the VP and the radio is buried outside the ORV."
+grading_rubric:
+  correct_option_id: "opt_relp_vp"
+  is_safety_critical: false
+explanation_i18n:
+  en: "In a 4-man Point Recce (where no dedicated ORV guard remains behind), heavy kit is dropped at the Rel P and the radio is dropped at the VP rather than swapping zeroed personal weapons. In an 8-man recce, heavy kit is dropped at the secured ORV."
+asset_refs: []
+is_active: true

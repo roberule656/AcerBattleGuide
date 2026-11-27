@@ -1,0 +1,41 @@
+exercise_id: "u05-cap-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit05.capstone_reconciled_doctrine_recall"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "unit-05-capstone"
+  - "doctrine-accuracy"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27)."
+prompt_i18n:
+  en: "Evaluate this cross-module Unit 5 doctrine statement and select the correct CAF rationale."
+payload:
+  statement_i18n:
+    en: "In CAF Battle Trench construction, Stage 4 is Overhead Cover (OHC) and Stage 5 is Overhead Protection (OHP); and in a Deliberate Attack, Exploitation is the mandatory 4th stage."
+  rationale_options:
+    - id: "rat_ohp_stage4_exploit_optional"
+      label_i18n:
+        en: "Per B-GL-309-003/FT-001, Battle Trench Stage 4 is Shelter Bay + OHP (0.3-0.5 m packed soil), Stage 5 is OHC (light removable concealment/weather shield), Stage 6 is Improvements — and a Deliberate Attack has only 3 stages (Mounting, Assault, Consolidation), with Exploitation optional if ordered by higher."
+    - id: "rat_ohc_before_ohp"
+      label_i18n:
+        en: "OHC is always built at Stage 4 before OHP at Stage 5, and every platoon must execute Stage 4 Exploitation immediately."
+    - id: "rat_two_stages_only"
+      label_i18n:
+        en: "Battle Trenches have only 3 stages total and Deliberate Attacks have 2 stages."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_ohp_stage4_exploit_optional"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Never invert Battle Trench Stages 4-5 (Stage 4 = Shelter Bay + OHP; Stage 5 = OHC; Stage 6 = Improvements per B-GL-309-003 Ch 7 Annex A) and never count Exploitation as a 4th stage of a Deliberate Attack (3 stages only: Mounting, Assault, Consolidation)."
+asset_refs: []
+is_active: true
