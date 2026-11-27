@@ -1,0 +1,17 @@
+.git
+.expo
+.expo-shared
+node_modules
+dist
+apps/mobile/dist
+apps/mobile/ios
+apps/mobile/android
+apps/mobile/.expo
+coverage
+*.log
+*.tsbuildinfo
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store

@@ -17,7 +17,7 @@ interface AppStoreState {
   themeMode: ThemeMode;
   tacticalMinimalMode: boolean;
   fieldModeOffline: boolean;
-  bootstrap: () => void;
+  bootstrap: () => Promise<void>;
   refreshSnapshot: () => void;
   setThemeMode: (mode: ThemeMode) => void;
   toggleTacticalMinimalMode: () => void;
@@ -41,9 +41,9 @@ export const useAppStore = create<AppStoreState>((set) => ({
   tacticalMinimalMode: false,
   fieldModeOffline: true,
 
-  bootstrap: () => {
+  bootstrap: async () => {
     try {
-      initializeDatabases();
+      await initializeDatabases();
       const snapshot = loadAppSnapshot();
       set({ isReady: true, initError: null, snapshot });
     } catch (err) {

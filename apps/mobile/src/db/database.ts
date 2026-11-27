@@ -1,6 +1,7 @@
 import { eq } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/expo-sqlite';
 import * as SQLite from 'expo-sqlite';
+import { Platform } from 'react-native';
 import type {
   ContentBundle,
   DoctrineReference,
@@ -227,11 +228,25 @@ CREATE TABLE IF NOT EXISTS srs_review_log (
 CREATE INDEX IF NOT EXISTS idx_srs_due ON srs_card_state (user_id, doctrine_stale DESC, due_at ASC);
 `;
 
-const contentSqlite = SQLite.openDatabaseSync(CONTENT_DB_NAME);
-const userSqlite = SQLite.openDatabaseSync(USER_DB_NAME);
+let contentSqlite: SQLite.SQLiteDatabase | null = null;
+let userSqlite: SQLite.SQLiteDatabase | null = null;
+let contentDbInstance: ReturnType<typeof drizzle<typeof contentSchema>> | null = null;
+let userDbInstance: ReturnType<typeof drizzle<typeof userSchema>> | null = null;
+let initPromise: Promise<void> | null = null;
 
-export const contentDb = drizzle(contentSqlite, { schema: contentSchema });
-export const userDb = drizzle(userSqlite, { schema: userSchema });
+function getContentHandles() {
+  if (!contentSqlite || !contentDbInstance) {
+    throw new Error('content.sqlite is not initialized. Call initializeDatabases() first.');
+  }
+  return { sqlite: contentSqlite, db: contentDbInstance };
+}
+
+function getUserHandles() {
+  if (!userSqlite || !userDbInstance) {
+    throw new Error('user.sqlite is not initialized. Call initializeDatabases() first.');
+  }
+  return { sqlite: userSqlite, db: userDbInstance };
+}
 
 function makeId(prefix: string): string {
   return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
@@ -298,78 +313,108 @@ export interface AppSnapshot {
   totalAttempts: number;
 }
 
-export function initializeDatabases(): void {
-  contentSqlite.execSync(CONTENT_BOOTSTRAP_DDL);
-  userSqlite.execSync(USER_BOOTSTRAP_DDL);
-
-  const seed = bundledSeedPack as unknown as ContentBundle;
-  const existingReleases = contentDb.select().from(contentSchema.contentRelease).all();
-  const activeRelease = existingReleases[0];
-
-  if (!activeRelease || activeRelease.release_id !== seed.release.release_id) {
-    seedContentDatabase(seed);
+export async function initializeDatabases(): Promise<void> {
+  if (initPromise) {
+    return initPromise;
   }
 
-  const existingProfiles = userDb.select().from(userSchema.userProfile).all();
-  const nowIso = new Date().toISOString();
+  initPromise = (async () => {
+    if (Platform.OS === 'web' && typeof SharedArrayBuffer === 'undefined') {
+      throw new Error(
+        'Web SQLite requires a cross-origin isolated HTTPS context (SharedArrayBuffer unavailable). ' +
+          'Serve the app over HTTPS (e.g. Tailscale Serve) with Cross-Origin-Opener-Policy: same-origin ' +
+          'and Cross-Origin-Embedder-Policy: require-corp.',
+      );
+    }
 
-  if (existingProfiles.length === 0) {
-    const guestId = makeId('guest');
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Toronto';
-    userDb
-      .insert(userSchema.userProfile)
-      .values({
-        user_id: guestId,
-        auth_provider: 'guest',
-        display_name: 'Candidate',
-        preferred_language: 'en',
-        daily_xp_goal: 30,
-        timezone: tz,
-        active_content_release_id: seed.release.release_id,
-        created_at: nowIso,
-        updated_at: nowIso,
-      })
-      .run();
+    const openedContent = await SQLite.openDatabaseAsync(CONTENT_DB_NAME);
+    const openedUser = await SQLite.openDatabaseAsync(USER_DB_NAME);
+    contentSqlite = openedContent;
+    userSqlite = openedUser;
+    contentDbInstance = drizzle(openedContent, { schema: contentSchema });
+    userDbInstance = drizzle(openedUser, { schema: userSchema });
 
-    userDb
-      .insert(userSchema.gamificationState)
-      .values({
-        user_id: guestId,
-        total_xp: 0,
-        req_credits: 0,
-        current_streak_days: 0,
-        longest_streak_days: 0,
-        last_active_local_date: null,
-        streak_freezes_available: 1,
-        field_pause_start_date: null,
-        field_pause_end_date: null,
-        recomputed_at: nowIso,
-      })
-      .run();
-  }
+    const { db: contentDb } = getContentHandles();
+    const { db: userDb } = getUserHandles();
 
-  const existingPack = userDb
-    .select()
-    .from(userSchema.downloadedPack)
-    .where(eq(userSchema.downloadedPack.pack_id, 'pack_unit_01'))
-    .all();
+    openedContent.execSync(CONTENT_BOOTSTRAP_DDL);
+    openedUser.execSync(USER_BOOTSTRAP_DDL);
 
-  if (existingPack.length === 0) {
-    userDb
-      .insert(userSchema.downloadedPack)
-      .values({
-        pack_id: 'pack_unit_01',
-        release_id: seed.release.release_id,
-        size_bytes: JSON.stringify(seed).length,
-        sha256: 'bundled_binary_seed',
-        downloaded_at: nowIso,
-        pinned_for_offline: 1,
-      })
-      .run();
-  }
+    const seed = bundledSeedPack as unknown as ContentBundle;
+    const existingReleases = contentDb.select().from(contentSchema.contentRelease).all();
+    const activeRelease = existingReleases[0];
+
+    if (!activeRelease || activeRelease.release_id !== seed.release.release_id) {
+      seedContentDatabase(seed);
+    }
+
+    const existingProfiles = userDb.select().from(userSchema.userProfile).all();
+    const nowIso = new Date().toISOString();
+
+    if (existingProfiles.length === 0) {
+      const guestId = makeId('guest');
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Toronto';
+      userDb
+        .insert(userSchema.userProfile)
+        .values({
+          user_id: guestId,
+          auth_provider: 'guest',
+          display_name: 'Candidate',
+          preferred_language: 'en',
+          daily_xp_goal: 30,
+          timezone: tz,
+          active_content_release_id: seed.release.release_id,
+          created_at: nowIso,
+          updated_at: nowIso,
+        })
+        .run();
+
+      userDb
+        .insert(userSchema.gamificationState)
+        .values({
+          user_id: guestId,
+          total_xp: 0,
+          req_credits: 0,
+          current_streak_days: 0,
+          longest_streak_days: 0,
+          last_active_local_date: null,
+          streak_freezes_available: 1,
+          field_pause_start_date: null,
+          field_pause_end_date: null,
+          recomputed_at: nowIso,
+        })
+        .run();
+    }
+
+    const existingPack = userDb
+      .select()
+      .from(userSchema.downloadedPack)
+      .where(eq(userSchema.downloadedPack.pack_id, 'pack_unit_01'))
+      .all();
+
+    if (existingPack.length === 0) {
+      userDb
+        .insert(userSchema.downloadedPack)
+        .values({
+          pack_id: 'pack_unit_01',
+          release_id: seed.release.release_id,
+          size_bytes: JSON.stringify(seed).length,
+          sha256: 'bundled_binary_seed',
+          downloaded_at: nowIso,
+          pinned_for_offline: 1,
+        })
+        .run();
+    }
+  })().catch((err) => {
+    initPromise = null;
+    throw err;
+  });
+
+  return initPromise;
 }
 
 function seedContentDatabase(bundle: ContentBundle): void {
+  const { sqlite: contentSqlite, db: contentDb } = getContentHandles();
   contentSqlite.withTransactionSync(() => {
     contentSqlite.execSync(`
       DELETE FROM lesson;
@@ -515,6 +560,8 @@ function seedContentDatabase(bundle: ContentBundle): void {
 }
 
 export function loadAppSnapshot(): AppSnapshot {
+  const { db: contentDb } = getContentHandles();
+  const { db: userDb } = getUserHandles();
   const releaseRow = contentDb.select().from(contentSchema.contentRelease).all()[0];
   if (!releaseRow) {
     throw new Error('content.sqlite is not initialized');
@@ -799,6 +846,7 @@ export function recordCompletedSession(params: {
     Math.round((now.getTime() - new Date(params.startedAtIso).getTime()) / 1000),
   );
   const attemptId = makeId('att');
+  const { sqlite: userSqlite, db: userDb } = getUserHandles();
 
   userSqlite.withTransactionSync(() => {
     userDb
@@ -1017,6 +1065,7 @@ export function recordCompletedSession(params: {
 }
 
 export function setDailyXpGoal(xpGoal: 15 | 30 | 50): void {
+  const { db: userDb } = getUserHandles();
   const snapshot = loadAppSnapshot();
   userDb
     .update(userSchema.userProfile)
@@ -1029,6 +1078,7 @@ export function setDailyXpGoal(xpGoal: 15 | 30 | 50): void {
 }
 
 export function toggleFieldExPause(days = 7): void {
+  const { db: userDb } = getUserHandles();
   const snapshot = loadAppSnapshot();
   const userId = snapshot.profile.user_id;
   const now = new Date();
