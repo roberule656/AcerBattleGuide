@@ -1,0 +1,46 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
+map_asset_id: "map_ops_sector_echo"
+pack_id: "pack_unit_05"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-echo-ops-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.5
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:50,000 (Synthetic Platoon Ops Training Plate — P-04 T.REX Map Server Target)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+  source_attribution: "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_loe_track"
+      label: "North Logging Track (LOE / CATK Avenue)"
+      kind: "road"
+      center: { x: 0.50, y: 0.12 }
+    - id: "feat_vg_ridge_240"
+      label: "Ridge 240 / Obj SPRUCE (Vital Ground)"
+      kind: "objective"
+      center: { x: 0.50, y: 0.30 }
+    - id: "feat_kz_valley"
+      label: "Spruce Valley Floor (Canalized Approach / KZ)"
+      kind: "crossing"
+      center: { x: 0.50, y: 0.50 }
+    - id: "feat_flank_knoll_east"
+      label: "East Wooded Knoll (Flanking C6 / Fire Base)"
+      kind: "ridge"
+      center: { x: 0.78, y: 0.44 }
+    - id: "feat_ld_stream"
+      label: "Alder Creek (Line of Departure / LD)"
+      kind: "water"
+      center: { x: 0.46, y: 0.66 }
+    - id: "feat_fup_woodline"
+      label: "South Woodline Defilade (Concealed FUP)"
+      kind: "woodline"
+      center: { x: 0.30, y: 0.80 }

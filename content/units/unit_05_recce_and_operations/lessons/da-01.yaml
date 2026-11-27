@@ -1,0 +1,18 @@
+lesson_id: "da-01"
+node_id: "node-deliberate-attacks"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Three Stages of a Deliberate Attack"
+doctrine_card_i18n:
+  en: "Per B-GL-300-001/FP-001 (para 722.3b) & B-GL-309-003/FT-001 (6-2-1): A Deliberate Attack is the planned and coordinated employment of firepower and manoeuvre to close with and destroy/capture a well-prepared enemy (or after a hasty attack fails) — trading speed for preparation. Three sequential stages ONLY: 1. Mounting (all prep prior to H-Hour: 16-step BP, recce to section level, terrain models & all-ranks briefs, talk/walk/full-speed rehearsals, mark & secure routes/FUP/LD with guides), 2. Assault (begins at H-Hour crossing the LD: Break-In + Fighting Through), 3. Consolidation. Exploitation may follow if ordered by higher, but is NOT a 4th stage."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "da-01-fc-01"
+  - "da-01-os-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-300-001/FP-001 para 722.3b & B-GL-309-003/FT-001 Ch 6 Sec 1-2."

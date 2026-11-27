@@ -1,0 +1,39 @@
+exercise_id: "def-06-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.diagnose_priority_of_work_and_challenging_errors"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this defensive occupation and challenging statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "To maximize protection against artillery, sections should dig Stage 4 Shelter Bays + OHP immediately upon arriving in the defensive area — before clearing fields of fire, setting a track plan, or completing Range Cards — and sentries should shout the challenge before getting their weapon ready to engage."
+  rationale_options:
+    - id: "rat_pow_order_and_cover_first"
+      label_i18n:
+        en: "Security, weapon siting, fields of fire, track plan, and Range Cards MUST precede digging Stages 1-2 (PoW 6) and Stages 3-4 OHP (PoW 8), and under STANAG 2159 a sentry must alert the commander and have the target covered offensively BEFORE shouting 'HALT - HANDS UP'."
+    - id: "rat_ohp_first"
+      label_i18n:
+        en: "OHP always comes first in Priority of Work, and shouting the challenge early scares off enemy scouts."
+    - id: "rat_skip_track_plan"
+      label_i18n:
+        en: "Track plans only apply to mechanized vehicles, never dismounted infantry trenches."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_pow_order_and_cover_first"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Digging before verifying arcs, clearing fields of fire, enforcing a track plan (vital against aerial ISR), and writing Range Cards risks poorly sited, compromised trenches. Under STANAG 2159 (B-GL-309-003 Fig 7-4-2), never challenge before alerting the commander and being ready to engage offensively."
+asset_refs: []
+is_active: true

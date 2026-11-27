@@ -1,0 +1,42 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
+map_asset_id: "map_hasty_sector_delta"
+pack_id: "pack_unit_05"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-delta-hasty-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.0
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:25,000 (Synthetic Hasty Attack Training Plate — P-04 T.REX Map Server Target)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+  source_attribution: "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_enemy_treeline"
+      label: "Enemy Treeline (250 m North — Contact)"
+      kind: "objective"
+      center: { x: 0.54, y: 0.24 }
+    - id: "feat_assault_fold"
+      label: "West Flank Fold (90 deg Assault Posn)"
+      kind: "woodline"
+      center: { x: 0.28, y: 0.24 }
+    - id: "feat_west_draw"
+      label: "Covered West Draw (Flanking Approach)"
+      kind: "woodline"
+      center: { x: 0.22, y: 0.54 }
+    - id: "feat_open_meadow"
+      label: "Open Meadow (Exposed Frontal Approach)"
+      kind: "road"
+      center: { x: 0.54, y: 0.52 }
+    - id: "feat_fire_base_spur"
+      label: "1 Sect Contact / Fire Base Spur"
+      kind: "ridge"
+      center: { x: 0.54, y: 0.76 }

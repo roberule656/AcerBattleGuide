@@ -1,0 +1,45 @@
+exercise_id: "u05-cap-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit05.capstone_integrated_recce_attack_consolidation_decision"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "unit-05-capstone"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+prompt_i18n:
+  en: "Your Point Recce confirms a dug-in enemy section + tripod MG on Ridge 240 behind wire; your platoon now assaults as part of a Company Deliberate Attack. Which integrated sequence avoids every doctrinal trap?"
+payload:
+  vignette_i18n:
+    en: "Following your S.A.L.U.T.E. report (which prevented a piecemeal hasty attack), your platoon completes Mounting with marked FUP/LD and redundant radio + visual lift/shift cues (observing B-GL-385-004/PT-001 C6 safety angles). Your lead sections break into Ridge 240 and clear to the North Logging Track LOE."
+  time_limit_sec: 45
+  options:
+    - id: "opt_full_integrated_doctrine"
+      label_i18n:
+        en: "Halt at the LOE (no unauthorized exploitation), immediately execute Platoon BD3 Consolidation facing the northern CATK avenue (recall Fire Base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate Battle Admin to Pl 2IC), and begin Defensive Priority of Work (Security -> Site Weapons -> Clear Fields of Fire -> Track Plan -> Range Cards -> Trenches)."
+    - id: "opt_exploit_past_loe_no_fb"
+      label_i18n:
+        en: "Exploit 500 m past the LOE without higher orders while leaving the Fire Base behind and skipping Range Cards."
+    - id: "opt_dig_ohp_first"
+      label_i18n:
+        en: "Start digging Stage 4 OHP immediately on the forward skyline before posting sentries, verifying arcs at ground level, or recalling the Fire Base."
+    - id: "opt_plcomd_admin_only"
+      label_i18n:
+        en: "Have the Platoon Commander personally run the PW/CCP point and strip both section C9 LMGs together for immediate maintenance."
+grading_rubric:
+  correct_option_id: "opt_full_integrated_doctrine"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Mastering Unit 5 means seamlessly chaining all four disciplines: recce intelligence avoids piecemeal hasty attacks, Mounting & redundant lift/shift cues (observing B-GL-385-004/PT-001 safety angles) enable safe Break-In, stopping at the LOE prevents fratricide/overextension, and immediate BD3 Consolidation + Priority of Work secures Vital Ground against counter-attack."
+asset_refs: []
+is_active: true

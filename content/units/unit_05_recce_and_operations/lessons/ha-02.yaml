@@ -1,0 +1,18 @@
+lesson_id: "ha-02"
+node_id: "node-hasty-attacks"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Section Battle Drills 4-7 (Fire Fight to Consolidation)"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 4 Sec 6 & Ch 5 Sec 2): BD4 Winning the Fire Fight (report to Pl Comd, issue G.R.I.T. Fire Control Order to neutralize enemy while doing Combat Estimate) -> BD5 The Approach (NEVER start before winning the firefight; fix bayonets, full mags, G.E.T.M. orders, move to grenade range ideally flanking 90 deg using Platoon/Section/Group/Team F&M only as needed) -> BD6 The Assault ('PREPARE TO ASSAULT!', G.E.T.M., name Grenadier & Trenchman, 'GRENADE!', assault clears trench while Support Group lifts fire to depth) -> BD7 Consolidation ('CONSOLIDATE!', hasty all-round defence facing CATK, ammo/cas state in numbering order, Sect 2IC redistributes ammo, 'SEARCH OBJECTIVE', liaise right)."
+estimated_minutes: 4
+min_accuracy_pct: 95
+exercise_ids:
+  - "ha-02-os-01"
+  - "ha-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 4 Sec 6 & Ch 5 Sec 2."

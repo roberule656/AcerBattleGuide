@@ -1,0 +1,19 @@
+lesson_id: "da-05"
+node_id: "node-deliberate-attacks"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Capstone Map Drill: Plan a Platoon Deliberate Attack"
+doctrine_card_i18n:
+  en: "Apply B-GL-309-003/FT-001 Ch 6 on synthetic Sector Echo: site a concealed Forming Up Place (FUP) short of the Alder Creek LD (minimizing FUP dwell time), trace the assault axis crossing the LD onto the flanking break-in of Obj SPRUCE through to the LOE while avoiding the enemy's frontal valley killing zone, and orient the Fire Base on the East Wooded Knoll for clear flanking suppression."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "da-05-map-01"
+  - "da-05-map-02"
+  - "da-05-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-309-003/FT-001 Ch 6 & B-GL-300-001/FP-001 para 722.3b; uses synthetic plate map_ops_sector_echo."

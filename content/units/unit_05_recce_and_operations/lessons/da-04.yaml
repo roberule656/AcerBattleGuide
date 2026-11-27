@@ -1,0 +1,18 @@
+lesson_id: "da-04"
+node_id: "node-deliberate-attacks"
+order_index: 4
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Consolidation & Battle Admin (Platoon Battle Drill 3)"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 5 Sec 3 & Ch 6): Immediately upon capture, execute Stage 3 Consolidation (Platoon Battle Drill 3): face the most likely counter-attack (CATK) axis, recall the fire base, establish central Pl HQ, send SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/siting, and post an OP on the CATK route. Delegate Battle Admin to Pl 2IC + Sect 2ICs + 1 soldier/section work party (CCP/PW point, ammo/casualty state to CSM, redistribute ammo, evacuate WIA/PWs, search enemy dead) so Pl Comd prepares immediately for enemy CATK. After a night attack, search carefully at first light and adjust to daylight layout."
+estimated_minutes: 3
+min_accuracy_pct: 95
+exercise_ids:
+  - "da-04-os-01"
+  - "da-04-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 5 Sec 3 & Ch 6."

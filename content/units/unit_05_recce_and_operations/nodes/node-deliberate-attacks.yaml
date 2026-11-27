@@ -1,0 +1,25 @@
+node_id: "node-deliberate-attacks"
+topic_id: "deliberate-attacks"
+unit_id: "unit_05_recce_and_operations"
+order_index: 4
+dag_tier: 5
+node_type: "map_exercise"
+title_i18n:
+  en: "Deliberate Attacks"
+description_i18n:
+  en: "Three Stages of a Deliberate Attack (Mounting, Assault [Break-In + Fighting Through], Consolidation + optional Exploitation), FUP/LD/LOE control measures, Night Attack rules, and Platoon Battle Drill 3 Battle Admin."
+prerequisite_node_ids:
+  - "node-platoon-bp"
+  - "node-recce"
+  - "node-hasty-attacks"
+  - "node-gpmg-theory"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+xp_reward: 30
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 para 722.3b & B-GL-309-003/FT-001 Ch 5-6 (V-06 cleared by MorganCameron on 2026-11-27: published deliberate attack & lift/shift safety discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."

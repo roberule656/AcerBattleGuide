@@ -1,0 +1,44 @@
+exercise_id: "rec-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.adapt_outline_plan_and_supp_wng_o"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "recce-planning-conduct"
+  - "battle-procedure"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Your recce discovers an unmapped marsh and wire barrier blocking the planned assault axis. What is your immediate doctrinal sequence?"
+payload:
+  vignette_i18n:
+    en: "During Commander's Recce (BP Step 9), you observe that recent rain turned your map-studied south approach into an impassable marsh reinforced by low concertina wire, while a wooded spur to the west offers a dry covered approach and requires wire cutters."
+  time_limit_sec: 45
+  options:
+    - id: "opt_adjust_supp_wng_o"
+      label_i18n:
+        en: "Record exact S.A.L.U.T.E./obstacle detail, adjust the outline plan to the western covered spur in Step 10, back-brief OC if needed, and push a Supplementary Warning Order (Step 11) for special kit (wire cutters) and updated preliminary moves before SMESC Orders."
+    - id: "opt_stick_to_map"
+      label_i18n:
+        en: "Keep the original map-studied south axis so you do not have to alter your draft SMESC Orders."
+    - id: "opt_breach_on_recce"
+      label_i18n:
+        en: "Have the R Gp cut the wire immediately during the recce to save time later."
+    - id: "opt_wait_for_ld"
+      label_i18n:
+        en: "Hold the obstacle information until H-Hour so troops stay focused on rehearsal."
+grading_rubric:
+  correct_option_id: "opt_adjust_supp_wng_o"
+  is_safety_critical: false
+explanation_i18n:
+  en: "Commander's Recce exists to confirm or deny map deductions. Adjusting the outline plan in Step 10 and issuing a Supplementary Warning Order in Step 11 lets Pl 2IC and sections draw special stores (wire cutters) concurrently before formal SMESC Orders."
+asset_refs: []
+is_active: true

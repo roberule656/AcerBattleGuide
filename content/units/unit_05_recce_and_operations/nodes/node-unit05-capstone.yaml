@@ -1,0 +1,26 @@
+node_id: "node-unit05-capstone"
+topic_id: "unit-05-capstone"
+unit_id: "unit_05_recce_and_operations"
+order_index: 5
+dag_tier: 5
+node_type: "boss_check"
+title_i18n:
+  en: "Unit 5 Capstone: Recce & Platoon Operations Check"
+description_i18n:
+  en: "Phase 2 operations mastery check integrating Recce Planning & Conduct, Hasty Attacks & Battle Drills, The Defensive, and Deliberate Attacks."
+prerequisite_node_ids:
+  - "node-recce"
+  - "node-hasty-attacks"
+  - "node-the-defensive"
+  - "node-deliberate-attacks"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+xp_reward: 50
+max_mastery_level: 3
+is_deprecated: false
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06, V-10, V-11 cleared by MorganCameron on 2026-11-27: Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate; published C6 safety discipline and Battle Trench/CF 947 doctrine stand unless DIN PAMs later contradict)."

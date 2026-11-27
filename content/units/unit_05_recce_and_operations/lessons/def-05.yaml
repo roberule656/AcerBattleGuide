@@ -1,0 +1,19 @@
+lesson_id: "def-05"
+node_id: "node-the-defensive"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Map Drill: Site a Platoon Defensive Position"
+doctrine_card_i18n:
+  en: "Apply B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 para 765 on synthetic Sector Echo: build the defence around the Killing Zone (KZ) and key direct-fire weapons (C6 SF GPMG & anti-armour) sited on concealed flanking terrain for enfilade grazing fire, control Vital Ground Ridge 240 without sitting skylined on obvious crests, and confirm every trench from the enemy's vantage point."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "def-05-map-01"
+  - "def-05-map-02"
+  - "def-05-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-309-003/FT-001 Ch 7 & B-GL-300-001/FP-001 Ch 7; uses synthetic plate map_ops_sector_echo."

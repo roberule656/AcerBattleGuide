@@ -1,0 +1,55 @@
+exercise_id: "def-02-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.priority_of_work_steps_7_to_13"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-309-003/FT-001 Ch 7 (V-11 cleared by MorganCameron on 2026-11-27: published PoW 7-13, trench stages & CF 947 reporting stand unless DIN PAM later contradicts)."
+prompt_i18n:
+  en: "Order Defensive Priority of Work Steps 7 through 13 per B-GL-309-003/FT-001 Ch 7."
+payload:
+  items:
+    - id: "pow_7_ew"
+      label_i18n:
+        en: "7. Early Warning & Close Protection — trip flares, Claymores (recorded on CF 947), AT mine necklaces"
+    - id: "pow_8_dig34"
+      label_i18n:
+        en: "8. Battle Trenches Stages 3 & 4 — Revet + Elbow Rest (Stage 3), Shelter Bay + OHP (Stage 4)"
+    - id: "pow_9_obs"
+      label_i18n:
+        en: "9. Obstacles — wire outside grenade-throwing range & protective minefields (CF 947), covered by fire"
+    - id: "pow_10_11_comms_alt"
+      label_i18n:
+        en: "10-11. Non-Radio Comms (line/field phones/runners) -> Alternate & Dummy Positions"
+    - id: "pow_12_dig56"
+      label_i18n:
+        en: "12. Battle Trenches Stages 5 & 6 — OHC (Stage 5) & Improvements: grenade/drainage sumps, ammo bays, crawl trenches (Stage 6)"
+    - id: "pow_13_admin"
+      label_i18n:
+        en: "13. Admin Areas (latrines, refuse pits), issue Confirmatory Orders & start 24-hr Defensive Routine"
+grading_rubric:
+  correct_order:
+    - "pow_7_ew"
+    - "pow_8_dig34"
+    - "pow_9_obs"
+    - "pow_10_11_comms_alt"
+    - "pow_12_dig56"
+    - "pow_13_admin"
+  critical_step_ids:
+    - "pow_8_dig34"
+    - "pow_9_obs"
+    - "pow_12_dig56"
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 Ch 7, Shelter Bay + OHP (Stage 4) is built in Priority of Work 8 BEFORE obstacles (9), non-radio comms (10), and alternate positions (11); OHC (Stage 5) and Improvements (Stage 6) follow in Priority of Work 12, concluding with Admin Areas & Confirmatory Orders (13)."
+asset_refs: []
+is_active: true

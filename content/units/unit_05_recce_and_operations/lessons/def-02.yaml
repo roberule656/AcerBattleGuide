@@ -1,0 +1,18 @@
+lesson_id: "def-02"
+node_id: "node-the-defensive"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Priority of Work (Steps 7-13) & 6 Battle Trench Stages"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 7 & Annex A, MVP reconciled): Priority of Work Steps 7-13 continue: 7. Early Warning & Close Protection (trip flares, Claymores recorded on CF 947, AT mine necklaces), 8. Battle Trenches Stages 3 & 4 (Stage 3 Revet + Elbow Rest 0.25 m x 0.45 m; Stage 4 Shelter Bay + OHP with 0.3-0.5 m packed soil), 9. Obstacles (wire outside grenade-throwing range, protective mines on CF 947, covered by fire), 10. Non-Radio Comms, 11. Alternate & Dummy Positions, 12. Battle Trenches Stages 5 & 6 (Stage 5 OHC light removable weather/concealment shield; Stage 6 Improvements: 45 deg grenade sump, drainage sump, ammo bays, crawl trenches), 13. Admin Areas & Confirmatory Orders."
+estimated_minutes: 4
+min_accuracy_pct: 90
+exercise_ids:
+  - "def-02-os-01"
+  - "def-02-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27: published Battle Trench Stages 4-6 dimensions & CF 947 reporting stand unless DIN PAM later contradicts)."

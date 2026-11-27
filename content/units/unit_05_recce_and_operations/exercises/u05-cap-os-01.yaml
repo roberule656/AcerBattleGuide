@@ -1,0 +1,49 @@
+exercise_id: "u05-cap-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit05.capstone_full_operations_cycle_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 4
+skill_tags:
+  - "unit-05-capstone"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-10 cleared by MorganCameron on 2026-11-27: links Unit 5 operations cycle with locked BD2 sequence)."
+prompt_i18n:
+  en: "Order this end-to-end platoon operational sequence from Recce through Assault, Consolidation, and Transition to Defence."
+payload:
+  items:
+    - id: "ops_s1_recce"
+      label_i18n:
+        en: "Conduct Point/Commander's Recce (Cloverleaf from Rel P, S.A.L.U.T.E. & quick debrief) to confirm enemy weakness, routes & FUP/LD"
+    - id: "ops_s2_mount_assault"
+      label_i18n:
+        en: "Complete Mounting (SMESC Orders, rehearsals, marked FUP/LD), cross LD at H-Hour, shift supporting fires on signal, break in below ground & fight through to LOE"
+    - id: "ops_s3_consolidate"
+      label_i18n:
+        en: "Execute Platoon Battle Drill 3 Consolidation (face CATK axis, recall fire base, central Pl HQ, 'POSITION CAPTURED CONSOLIDATING', Pl 2IC runs Battle Admin)"
+    - id: "ops_s4_def_pow"
+      label_i18n:
+        en: "Transition into Defensive Priority of Work (Security -> Site Weapons -> Clear Fields of Fire -> Track Plan -> Range Cards -> Battle Trenches Stages 1-6)"
+grading_rubric:
+  correct_order:
+    - "ops_s1_recce"
+    - "ops_s2_mount_assault"
+    - "ops_s3_consolidate"
+    - "ops_s4_def_pow"
+  critical_step_ids:
+    - "ops_s1_recce"
+    - "ops_s3_consolidate"
+    - "ops_s4_def_pow"
+explanation_i18n:
+  en: "Dismounted platoon operations form a continuous cycle: Reconnaissance feeds Mounting and Assault, which transitions immediately into Consolidation (Platoon BD3) and Defensive Priority of Work to retain Vital Ground against enemy counter-attack."
+asset_refs: []
+is_active: true

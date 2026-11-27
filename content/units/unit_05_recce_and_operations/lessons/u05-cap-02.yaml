@@ -1,0 +1,18 @@
+lesson_id: "u05-cap-02"
+node_id: "node-unit05-capstone"
+order_index: 2
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Unit 5 Capstone (Part 2): Integrated Platoon Operations Check"
+doctrine_card_i18n:
+  en: "Integrated operational mastery check linking Reconnaissance intelligence, Hasty vs Deliberate threshold judgement, redundant lift/shift fire coordination (observing B-GL-385-004/PT-001 safety angles), immediate Platoon Battle Drill 3 Consolidation, and interlocking defensive fire-arc siting on synthetic Sector Echo."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "u05-cap-ssd-01"
+  - "u05-cap-map-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published lift/shift fire coordination discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."

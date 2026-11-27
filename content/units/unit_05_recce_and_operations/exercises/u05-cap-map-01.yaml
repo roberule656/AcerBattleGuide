@@ -1,0 +1,41 @@
+exercise_id: "u05-cap-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "unit05.capstone_map_draw_catk_fire_arc"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 4
+skill_tags:
+  - "unit-05-capstone"
+  - "map-draw-arc-zone"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Draw the interlocking primary fire-arc zone on Sector Echo covering the northern enemy counter-attack avenue from captured Ridge 240 toward the North Logging Track."
+payload:
+  map_asset_id: "map_ops_sector_echo"
+  zone_kind: "fire_arc"
+  zone_label_i18n:
+    en: "Primary Interlocking Fire Arc (North CATK Avenue)"
+  mission_directive_i18n:
+    en: "Your platoon has captured Obj SPRUCE (Ridge 240) and recalled the Fire Base forward during Platoon BD3 Consolidation. Draw the interlocking primary fire-arc sector covering the most likely enemy counter-attack avenue approaching from the North Logging Track."
+grading_rubric:
+  target_polygon:
+    - { x: 0.42, y: 0.28 }
+    - { x: 0.58, y: 0.28 }
+    - { x: 0.72, y: 0.08 }
+    - { x: 0.28, y: 0.08 }
+  min_iou: 0.55
+  model_callout_i18n:
+    en: "Orienting the primary interlocking fire arc north from Ridge 240 across the North Logging Track channels the recalled C6 Fire Base and rifle sections directly onto the enemy's most likely counter-attack approach."
+explanation_i18n:
+  en: "During Stage 3 Consolidation (Platoon BD3), immediately orient interlocking primary arcs and recalled support weapons onto the most likely enemy counter-attack axis, backed by an OP on the CATK route (B-GL-309-003 Ch 5-6)."
+asset_refs:
+  - "map_ops_sector_echo"
+is_active: true

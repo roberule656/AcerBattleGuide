@@ -1,0 +1,39 @@
+exercise_id: "def-04-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.wire_distance_standto_lmg_and_stanag2159"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this defensive routine and obstacle statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "Protective concertina wire should be placed 15 metres in front of trenches so sentries can hear enemy breaching, and both C9 LMGs in a section may be stripped together right after morning Stand-To to finish cleaning faster."
+  rationale_options:
+    - id: "rat_wire_outside_grenade_one_lmg"
+      label_i18n:
+        en: "Wire must be placed OUTSIDE grenade-throwing range (so enemy cannot lob grenades into trenches from the wire), and weapon cleaning must be staggered with ONLY ONE LMG stripped at a time per section."
+    - id: "rat_wire_close_both_lmgs"
+      label_i18n:
+        en: "15 metres keeps wire inside close visual range and stripping both LMGs together cuts maintenance time in half."
+    - id: "rat_no_standto"
+      label_i18n:
+        en: "Morning Stand-To is optional once Stage 2 fire trenches are complete."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_wire_outside_grenade_one_lmg"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Per B-GL-309-003 Ch 7: place wire fences OUTSIDE grenade-throwing range (covered by fire), stagger weapon cleaning so only ONE LMG is stripped at a time per section, hold Routine Stand-To 30 min before to 30 min after first & last light, and change STANAG 2159 passwords daily at 1200 hrs."
+asset_refs: []
+is_active: true

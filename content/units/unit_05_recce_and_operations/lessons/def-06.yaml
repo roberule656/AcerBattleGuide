@@ -1,0 +1,18 @@
+lesson_id: "def-06"
+node_id: "node-the-defensive"
+order_index: 6
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Defensive Crisis & Counter-Penetration Drill"
+doctrine_card_i18n:
+  en: "In limited visibility and electronic warfare, survival depends on Priority of Work discipline executed beforehand: non-radio comms (line/runners), C6 Fixed Lines/FPF, DF indirect targets, pre-planned secondary arcs for depth sections, strict track plans, and staggered weapon maintenance."
+estimated_minutes: 5
+min_accuracy_pct: 80
+exercise_ids:
+  - "def-06-ssd-01"
+  - "def-06-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-309-003/FT-001 Ch 7."

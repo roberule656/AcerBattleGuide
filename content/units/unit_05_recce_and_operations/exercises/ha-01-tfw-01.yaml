@@ -1,0 +1,40 @@
+exercise_id: "ha-01-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.definition_and_bd3_locating_enemy"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 2
+skill_tags:
+  - "hasty-attacks"
+  - "battle-drills"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Hasty Attack and Battle Drill 3 statement and choose the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "A Hasty Attack always includes full-speed walk-through rehearsals prior to crossing the LD, and in Battle Drill 3 (Locating the Enemy) the entire section fires speculative bursts together."
+  rationale_options:
+    - id: "rat_hasty_no_rehearsal_bd3"
+      label_i18n:
+        en: "A Hasty Attack trades preparation time for speed (minimal recce, NO rehearsals), and in BD3 Speculative Fire only 1-2 riflemen fire at likely spots while the rest of the section observes (before escalating to Move to Draw Fire)."
+    - id: "rat_always_rehearse"
+      label_i18n:
+        en: "Every CAF attack requires full-speed rehearsals, and the entire section must fire together during Speculative Fire."
+    - id: "rat_skip_indicate"
+      label_i18n:
+        en: "Battle Drill 3 skips visual indication and goes straight to a section charge."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_hasty_no_rehearsal_bd3"
+  is_safety_critical: false
+explanation_i18n:
+  en: "FALSE. Per B-GL-300-001 para 722.3a, a Hasty Attack trades preparation time for speed (minimal recce, NO rehearsals). In BD3 (Locating the Enemy), escalate Indicate -> Speculative Fire (1-2 riflemen fire while the rest observe) -> Move to Draw Fire."
+asset_refs: []
+is_active: true

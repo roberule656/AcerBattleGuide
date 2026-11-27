@@ -1,0 +1,18 @@
+lesson_id: "rec-01"
+node_id: "node-recce"
+order_index: 1
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Recce Types, Principles & Commander's Recce Plan (BP Step 9)"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 (Ch 5, paras 4 & 7) and B-GL-309-003/FT-001 (Ch 3, paras 26-27): Dismounted infantry conducts three recce patrol types — Point, Area, and Route. Guiding rule: stealth and patience are paramount; fight ONLY to accomplish the mission or in self-defence as a last resort. In Battle Procedure Step 9 (Prepare Recce Plan / Conduct Recce), confirm the exact questions to answer, plan R Gp, timings, security, and CAF 5-Point Contingency Plan, then confirm or adjust the outline plan without compromising security."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "rec-01-fc-01"
+  - "rec-01-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-392-004/FP-001 Ch 5 & B-GL-309-003/FT-001 Ch 3 (V-12 cleared by MorganCameron on 2026-11-27: dismounted infantry teaches Point, Area, and Route only; Zone Recce excluded as out of scope)."

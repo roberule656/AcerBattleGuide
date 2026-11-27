@@ -1,0 +1,39 @@
+exercise_id: "rec-03-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.relp_vp_signals_loa_and_quick_debrief"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "recce-planning-conduct"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this Point Recce security statement and choose the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "During a Point Recce, teams should launch their Cloverleaf loop directly out of the VP after flashing a radio codeword or light signal to confirm the objective is clear."
+  rationale_options:
+    - id: "rat_relp_silent_loa"
+      label_i18n:
+        en: "Recce loops must depart from the covered Rel P (never straight from the VP) using silent hand signals (or quiet voice at night) — never radio codewords or light flashes near the enemy — with a far-side LOA to prevent blue-on-blue."
+    - id: "rat_vp_faster"
+      label_i18n:
+        en: "Launching from the VP saves 50 metres of movement and filtered light flashes are standard right beside an enemy objective."
+    - id: "rat_no_loa"
+      label_i18n:
+        en: "Neither a Rel P nor a far-side LOA is needed when two recce teams circle opposite flanks of the objective."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_relp_silent_loa"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. B-GL-392-004/FP-001 (Ch 5 Note 2, p. 154) warns that stepping out directly from the VP compromises the VP security element, and radio codewords or light flashes near the enemy risk immediate detection. Launch from the Rel P using silent hand signals and enforce a far-side LOA."
+asset_refs: []
+is_active: true

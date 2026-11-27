@@ -1,0 +1,48 @@
+exercise_id: "rec-01-fc-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.types_principles_and_organizations"
+srs_profile: "procedural_sequence"
+exercise_type: "flashcards"
+difficulty: 1
+skill_tags:
+  - "recce-planning-conduct"
+  - "patrolling"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-392-004/FP-001 Ch 5 (V-12 cleared by MorganCameron on 2026-11-27: dismounted infantry teaches Point, Area, and Route only; Zone Recce excluded as out of scope)."
+prompt_i18n:
+  en: "Review the three dismounted infantry recce patrol types, guiding rule, standard organizations, and Commander's Recce planning steps."
+payload:
+  cards:
+    - card_id: "rec-fc-types"
+      front_i18n:
+        en: "Three Dismounted Infantry Recce Patrol Types (B-GL-392-004 Ch 5 para 4)"
+      back_i18n:
+        en: "1. Point Recce (specific location/small area), 2. Area Recce (extended area or series of points), 3. Route Recce (road/trail or tentative cross-country route for a follow-on force)."
+    - card_id: "rec-fc-rule"
+      front_i18n:
+        en: "Guiding Rule of Reconnaissance Patrols (para 7)"
+      back_i18n:
+        en: "Stealth and patience are paramount. A recce patrol fights ONLY to accomplish its mission or in self-defence as a last resort — never seek a firefight."
+    - card_id: "rec-fc-org"
+      front_i18n:
+        en: "Standard 4-Man vs. 8-Man Recce Organizations"
+      back_i18n:
+        en: "4-Man Point Recce: Recce Element (2: Ptl Comd/Nav, Sig) + Security Element (2: Ptl 2IC/Backup Nav, Pacer/C9 Gnr); reduced min = 3. 8-Man Recce: Recce A & B (2 each) + Security A & B (2 each), mirroring section fire-team integrity; reduced min = 6."
+    - card_id: "rec-fc-bp9"
+      front_i18n:
+        en: "Commander's Recce Plan Checklist (Battle Procedure Step 9)"
+      back_i18n:
+        en: "1. Gather all intel & confirm exact questions to answer. 2. Study map/air photos for vantage points, routes, obstacles & danger areas. 3. Plan time allocation, R Gp composition, security/concealment & CAF 5-Point Contingency Plan. 4. Conduct recce without compromising security to confirm/adjust outline plan."
+grading_rubric:
+  min_self_verified_ratio: 1
+explanation_i18n:
+  en: "B-GL-392-004/FP-001 Ch 5 establishes Point, Area, and Route recce for dismounted infantry, governed by stealth, patience, and explicit 4-man/8-man task organizations."
+asset_refs: []
+is_active: true

@@ -1,0 +1,45 @@
+exercise_id: "da-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.capstone_lift_shift_radio_failure_and_catk"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "deliberate-attacks"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: redundant lift/shift signal & consolidation sequence stand; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+prompt_i18n:
+  en: "Your assaulting section reaches the pre-planned lift/shift trigger line on Obj SPRUCE, but your primary radio dies while the Fire Base C6 is still firing rapid bursts. What is your immediate sequence?"
+payload:
+  vignette_i18n:
+    en: "H+12 min: 1 Section is at the western Break-In point of Obj SPRUCE; your platoon radio handset fails mid-transmission. Your SMESC Orders specified a redundant backup visual signal (pre-arranged flare/smoke) to shift C6 fire to the eastern depth trenches. Enemy dismounts are expected to counter-attack down the North Logging Track within minutes of capture."
+  time_limit_sec: 45
+  options:
+    - id: "opt_backup_signal_breakin_consolidate"
+      label_i18n:
+        en: "Immediately fire the pre-arranged backup visual signal to shift C6 fire to depth (observing B-GL-385-004/PT-001 safety angles), break in to get the platoon below ground, clear to LOE, then execute Platoon BD3 Consolidation facing north (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate Battle Admin to Pl 2IC)."
+    - id: "opt_rush_into_c6_fire"
+      label_i18n:
+        en: "Order 1 Section to charge directly through active C6 fire without shifting it so you do not lose momentum."
+    - id: "opt_halt_in_open_fix_radio"
+      label_i18n:
+        en: "Halt both assaulting sections in the open for 10 minutes to troubleshoot the radio battery before resuming."
+    - id: "opt_pursue_past_loe"
+      label_i18n:
+        en: "Once Obj SPRUCE falls, skip recalling the fire base and chase retreating enemy 600 metres past the LOE without higher orders."
+grading_rubric:
+  correct_option_id: "opt_backup_signal_breakin_consolidate"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Redundant lift/shift signals save lives when radios fail: execute the pre-arranged backup cue immediately, secure the Break-In below ground, clear to the LOE (never past without orders), and immediately transition into Platoon BD3 Consolidation facing the northern CATK avenue (always observing official B-GL-385-004/PT-001 safety-angle tables)."
+asset_refs: []
+is_active: true

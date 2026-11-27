@@ -54,13 +54,29 @@ test('Content repository validates cleanly and builds a queryable SQLite content
   const errors = issues.filter((i) => i.severity === 'error');
   assert.equal(errors.length, 0, `Unexpected validation errors: ${JSON.stringify(errors)}`);
   assert.ok(bundle, 'Expected valid bundle');
-  assert.ok(bundle.units.length >= 4, 'Expected Units 1-4');
-  assert.ok(bundle.exercises.length >= 150, 'Expected Units 1-4 exercises');
+  assert.equal(bundle.units.length, 5, 'Expected full Units 1-5');
+  assert.ok(bundle.exercises.length >= 200, 'Expected Units 1-5 exercises');
 
   const exerciseTypes = new Set(bundle.exercises.map((e) => e.exercise_type));
   assert.ok(exerciseTypes.has('map_place_symbol'), 'Expected Phase 2 map_place_symbol exercise');
   assert.ok(exerciseTypes.has('map_trace_draw'), 'Expected Phase 2 map_trace_draw exercise');
   assert.ok(exerciseTypes.has('map_draw_arc_zone'), 'Expected Phase 2 map_draw_arc_zone exercise');
+
+  const unit5Nodes = bundle.skill_nodes.filter(
+    (n) => n.unit_id === 'unit_05_recce_and_operations',
+  );
+  assert.equal(unit5Nodes.length, 5, 'Expected 4 Unit 5 modules + Unit 5 capstone');
+
+  const bd2Exercise = bundle.exercises.find((e) => e.exercise_id === 'ha-01-os-01');
+  assert.ok(bd2Exercise && bd2Exercise.exercise_type === 'order_sequence');
+  assert.deepEqual(bd2Exercise.grading_rubric.correct_order, [
+    'bd2_s1_double_tap',
+    'bd2_s2_dash',
+    'bd2_s3_down',
+    'bd2_s4_crawl',
+    'bd2_s5_observe',
+    'bd2_s6_communicate',
+  ]);
 
   const gateIds = new Set([
     ...bundle.skill_nodes.flatMap((n) => n.verification.gate_ids),
@@ -70,7 +86,7 @@ test('Content repository validates cleanly and builds a queryable SQLite content
   assert.equal(
     gateIds.size,
     0,
-    `Expected all Units 1-4 verification gates cleared, found: ${[...gateIds].join(', ')}`,
+    `Expected all Units 1-5 verification gates cleared, found: ${[...gateIds].join(', ')}`,
   );
 
   const nonConfirmed = [
@@ -83,7 +99,7 @@ test('Content repository validates cleanly and builds a queryable SQLite content
   assert.equal(
     nonConfirmed.length,
     0,
-    `Expected all Units 1-4 items confirmed, found: ${nonConfirmed.join(', ')}`,
+    `Expected all Units 1-5 items confirmed, found: ${nonConfirmed.join(', ')}`,
   );
 
   const tmpOut = mkdtempSync(join(tmpdir(), 'acer-pack-'));

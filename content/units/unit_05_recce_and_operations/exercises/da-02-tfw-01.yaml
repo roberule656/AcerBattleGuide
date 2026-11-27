@@ -1,0 +1,41 @@
+exercise_id: "da-02-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.fup_dwell_time_and_lift_shift_redundancy"
+srs_profile: "procedural_sequence"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: redundant lift/shift signal discipline & minimal FUP dwell time stand; official B-GL-385-004/PT-001 tables govern exact mil figures)."
+prompt_i18n:
+  en: "Evaluate this FUP and fire-support lift/shift statement and choose the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "Assaulting sections should arrive in the FUP 45 minutes before H-Hour to rest together, and a single voice-radio call is sufficient to lift and shift C6 and indirect fire at Break-In."
+  rationale_options:
+    - id: "rat_min_fup_redundant_signals"
+      label_i18n:
+        en: "Time in the FUP must be kept to an absolute minimum (concentrated troops are prime indirect-fire targets), and lift/shift fire cues require redundant primary + backup signals (e.g., radio + pre-arranged visual flare/smoke) respecting B-GL-385-004/PT-001 C6 safety angles."
+    - id: "rat_long_fup_single_radio"
+      label_i18n:
+        en: "Resting 45 minutes in the FUP improves morale, and VHF voice radio never fails during a break-in."
+    - id: "rat_no_lift_shift"
+      label_i18n:
+        en: "Fire bases stop shooting 500 metres before the assault reaches the objective so no lift/shift signal is required."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_min_fup_redundant_signals"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. Minimize dwell time in the FUP (ideally pass smoothly through on marked, secured routes with guides) and ALWAYS establish redundant primary + backup lift/shift fire signals so radio failure never causes fratricide or premature loss of suppression. Always follow official B-GL-385-004/PT-001 tables for exact C6 wartime safety angles (mils) and overhead-fire clearances."
+asset_refs: []
+is_active: true

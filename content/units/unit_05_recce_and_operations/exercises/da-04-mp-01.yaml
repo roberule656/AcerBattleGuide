@@ -1,0 +1,46 @@
+exercise_id: "da-04-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.consolidation_command_and_admin_roles"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "deliberate-attacks"
+  - "consolidation"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Platoon Consolidation role (Platoon Battle Drill 3) to its immediate post-capture duty."
+payload:
+  pairs:
+    - pair_id: "role_plcomd"
+      left_i18n:
+        en: "Platoon Commander"
+      right_i18n:
+        en: "Recalls fire base, sets central Pl HQ, sends 'POSITION CAPTURED CONSOLIDATING', confirms arcs/siting & CATK OP, prepares to defeat CATK"
+    - pair_id: "role_pl2ic"
+      left_i18n:
+        en: "Platoon 2IC"
+      right_i18n:
+        en: "Leads Battle Admin with Sect 2ICs & 1 soldier/section work party: CCP/PW point, compiles & sends ammo/casualty state to Pl Comd & CSM, coordinates resupply/evac"
+    - pair_id: "role_sectcomd"
+      left_i18n:
+        en: "Section Commanders"
+      right_i18n:
+        en: "Site trenches & LMG/SRAAW arcs facing CATK axis, order shell scrapes, search objective, liaise right"
+    - pair_id: "role_firebase"
+      left_i18n:
+        en: "Fire Base (C6 / Support Element)"
+      right_i18n:
+        en: "Moves forward immediately on recall to integrate onto the primary enemy CATK approach"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Clean division of labour during Stage 3 Consolidation keeps the Platoon Commander focused on the enemy counter-attack while Pl 2IC runs CCP/PW/ammo/casualty Battle Admin."
+asset_refs: []
+is_active: true

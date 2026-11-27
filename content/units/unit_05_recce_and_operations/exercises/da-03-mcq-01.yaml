@@ -1,0 +1,39 @@
+exercise_id: "da-03-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.night_attack_six_mandatory_rules"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Which set correctly states mandatory Night Deliberate Attack control rules from B-GL-309-003/FT-001 (6-2-4)?"
+payload:
+  options:
+    - id: "opt_night_rules_correct"
+      label_i18n:
+        en: "Assign limited objectives; NEVER pass one assault group through another (fratricide risk); avoid converging on enemy muzzle flashes; avoid grenades exploding above ground; positively ID friend from foe before firing; plan first-light search & daylight resiting."
+    - id: "opt_pass_through_night"
+      label_i18n:
+        en: "Pass the depth assault section straight through the lead assault section in the dark, and have all sections converge on the brightest enemy muzzle flash."
+    - id: "opt_airburst_grenades"
+      label_i18n:
+        en: "Detonate hand grenades above ground level for maximum illumination, and keep night trench positions unchanged after first light."
+    - id: "opt_unlimited_obj"
+      label_i18n:
+        en: "Assign deep, unlimited exploitation objectives at night and fire on any movement without positive ID."
+grading_rubric:
+  correct_option_id: "opt_night_rules_correct"
+  is_safety_critical: true
+explanation_i18n:
+  en: "B-GL-309-003/FT-001 (6-2-4) specifies six strict Night Deliberate Attack rules to prevent fratricide and disorientation: limited objectives, NEVER pass one assault group through another, avoid converging on enemy muzzle flashes, avoid grenades exploding above ground level, positively ID before firing, and plan first-light search & daylight layout adjustment in orders."
+asset_refs: []
+is_active: true

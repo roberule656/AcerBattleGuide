@@ -1,0 +1,56 @@
+exercise_id: "ha-01-os-01"
+content_version: 2
+change_severity: "doctrine_update"
+concept_key: "hasty.section_battle_drill_2_take_cover_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 2
+skill_tags:
+  - "hasty-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-10 cleared by MorganCameron on 2026-11-27: Section Battle Drill 2 locked to Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate)."
+prompt_i18n:
+  en: "Order Section Battle Drill 2 — Reaction to Effective Enemy Fire (TAKE COVER) in exact CAF sequence."
+payload:
+  items:
+    - id: "bd2_s1_double_tap"
+      label_i18n:
+        en: "Double Tap (return immediate fire toward the enemy)"
+    - id: "bd2_s2_dash"
+      label_i18n:
+        en: "Dash (move rapidly to cover)"
+    - id: "bd2_s3_down"
+      label_i18n:
+        en: "Down (drop/dive into cover)"
+    - id: "bd2_s4_crawl"
+      label_i18n:
+        en: "Crawl (crawl off the down-point to a fire/observation position)"
+    - id: "bd2_s5_observe"
+      label_i18n:
+        en: "Observe (scan for enemy and friendly positions)"
+    - id: "bd2_s6_communicate"
+      label_i18n:
+        en: "Communicate (report enemy location, strength & status)"
+grading_rubric:
+  correct_order:
+    - "bd2_s1_double_tap"
+    - "bd2_s2_dash"
+    - "bd2_s3_down"
+    - "bd2_s4_crawl"
+    - "bd2_s5_observe"
+    - "bd2_s6_communicate"
+  critical_step_ids:
+    - "bd2_s1_double_tap"
+    - "bd2_s2_dash"
+    - "bd2_s3_down"
+    - "bd2_s4_crawl"
+explanation_i18n:
+  en: "Section Battle Drill 2 (Reaction to Effective Enemy Fire / TAKE COVER) follows the exact sequence: Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (never drop flat in the open without dashing and crawling off the enemy's aiming point)."
+asset_refs: []
+is_active: true

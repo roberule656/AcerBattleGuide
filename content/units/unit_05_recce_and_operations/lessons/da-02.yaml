@@ -1,0 +1,18 @@
+lesson_id: "da-02"
+node_id: "node-deliberate-attacks"
+order_index: 2
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "FUP, LD & Fire Support Control Measures"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 6 Sec 2): Routes, the Forming Up Place (FUP / Attack Position), and the Line of Departure (LD) must be marked and secured ahead of time (with guides, especially at night). Keep time spent in the FUP to an absolute minimum to avoid enemy indirect fire. Synchronize Fire Base and indirect-fire lift/shift signals with redundant primary and backup cues (radio + pre-arranged visual signal) to prevent fratricide at break-in, always observing official B-GL-385-004/PT-001 safety angles and overhead-fire clearances."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "da-02-mp-01"
+  - "da-02-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: control-measure and redundant lift/shift discipline stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."

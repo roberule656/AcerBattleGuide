@@ -1,0 +1,49 @@
+exercise_id: "da-03-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.stage2_assault_breakin_and_fighting_through"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Stage 2 (Assault) execution from H-Hour LD crossing through Fighting Through (B-GL-309-003 Ch 6)."
+payload:
+  items:
+    - id: "aslt_s1_ld"
+      label_i18n:
+        en: "Move via marked routes/guides and cross the LD at H-Hour (using flank fixed-line MGs / arty as night nav aids if at night)"
+    - id: "aslt_s2_breach_supp"
+      label_i18n:
+        en: "Breach obstacles under covering fire as Fire Base & indirect fire maximize suppression on the objective"
+    - id: "aslt_s3_lift_shift"
+      label_i18n:
+        en: "Trigger pre-arranged lift/shift signal to move Fire Base & indirect fire to depth as assault closes on Break-In"
+    - id: "aslt_s4_below_ground"
+      label_i18n:
+        en: "Break-In: capture enough trench immediately to get the ENTIRE platoon below ground first"
+    - id: "aslt_s5_fight_through"
+      label_i18n:
+        en: "Fight Through outward/depth via F&M & Trench Clearing while Reserve Section trails one tactical bound behind to mop up, take PWs/WIA, or pass through to depth"
+grading_rubric:
+  correct_order:
+    - "aslt_s1_ld"
+    - "aslt_s2_breach_supp"
+    - "aslt_s3_lift_shift"
+    - "aslt_s4_below_ground"
+    - "aslt_s5_fight_through"
+  critical_step_ids:
+    - "aslt_s3_lift_shift"
+    - "aslt_s4_below_ground"
+explanation_i18n:
+  en: "Per B-GL-309-003 Ch 6, consolidate the Break-In by capturing enough trench to get the entire platoon below ground first (minimizing exposure to enemy defensive fires), then clear outward/depth with the reserve section trailing one tactical bound behind."
+asset_refs: []
+is_active: true

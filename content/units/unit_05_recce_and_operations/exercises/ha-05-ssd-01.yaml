@@ -1,0 +1,43 @@
+exercise_id: "ha-05-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.overmatch_recognition_vs_deliberate"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "hasty-attacks"
+  - "tactical-judgement"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Your lead section draws heavy fire from a dug-in enemy platoon behind wire with interlocking machine guns. What is the doctrinally sound call?"
+payload:
+  vignette_i18n:
+    en: "Advancing on a wooded ridge, 1 Section takes sustained medium machine-gun fire from two mutually supporting flanks behind concertina wire. You observe at least 20+ dug-in enemy soldiers — a full prepared platoon position."
+  time_limit_sec: 45
+  options:
+    - id: "opt_fix_report_deliberate"
+      label_i18n:
+        en: "Do NOT commit to a piecemeal hasty attack; keep 1 Section in cover fixing/observing the enemy, send an accurate Contact Report / S.A.L.U.T.E. to the OC, and set conditions for a coordinated Company/Combat Team Deliberate Attack."
+    - id: "opt_hasty_anyway"
+      label_i18n:
+        en: "Immediately launch a Platoon Hasty Attack into the wire without breaching kit or indirect fire because speed always wins."
+    - id: "opt_team_fm_500m"
+      label_i18n:
+        en: "Start buddy-pair Team F&M from 400 metres out until your platoon reaches the wire."
+    - id: "opt_smoke_own_fb"
+      label_i18n:
+        en: "Throw smoke directly in front of 1 Section's own fire base and push 2 Section forward blind."
+grading_rubric:
+  correct_option_id: "opt_fix_report_deliberate"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001 para 722.3b, a well-prepared, dug-in enemy with interlocking MGs and obstacles requires a Deliberate Attack trading speed for coordinated firepower, breaching, and preparation — never throw a platoon piecemeal into an overmatched hasty assault."
+asset_refs: []
+is_active: true
