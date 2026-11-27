@@ -13,7 +13,6 @@ exercise_ids:
   - "gm-03-fc-01"
   - "gm-03-mp-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-06"
-  notes: "Standard NATO/ABCA & CAF three-axis MG fire classifications; spot-check exact wording against B-GL-385-004/PT-001 (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: standard NATO/ABCA & CAF three-axis MG fire classifications stand unless DIN B-GL-385-004/PT-001 later contradicts)."

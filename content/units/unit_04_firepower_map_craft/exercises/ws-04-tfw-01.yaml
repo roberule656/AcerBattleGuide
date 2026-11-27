@@ -15,10 +15,9 @@ doctrine_ref_ids:
   - "b-gl-385-009"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-07"
-  notes: "M72 66 mm calibre confirmed (rejecting canada.ca 105-mm web typo); exact Carl Gustaf & M72 backblast danger-zone dimensions remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: M72 66 mm calibre confirmed and backblast discipline stands; consult official B-GL-385-009/PT-001 for exact danger zones)."
 prompt_i18n:
   en: "Evaluate this safety-critical statement about CAF anti-armour weapons and select the correct doctrinal rationale."
 payload:
@@ -39,6 +38,6 @@ grading_rubric:
   correct_rationale_id: "rat_m72_66_backblast"
   is_safety_critical: true
 explanation_i18n:
-  en: "FALSE (safety-critical). The M72A5-C1 is a 66 mm single-shot disposable HEAT launcher (reject the canada.ca '105-mm' copy-paste error). Both the 66 mm M72 and 84 mm Carl Gustaf produce lethal backblast requiring clearance verification in trenches, woods, and FIBUA (confirm exact PAM danger zones under V-07)."
+  en: "FALSE (safety-critical). The M72A5-C1 is a 66 mm single-shot disposable HEAT launcher (reject the canada.ca '105-mm' copy-paste error). Both the 66 mm M72 and 84 mm Carl Gustaf produce lethal backblast requiring strict clearance verification in trenches, woods, and FIBUA per official B-GL-385 PAMs."
 asset_refs: []
 is_active: true

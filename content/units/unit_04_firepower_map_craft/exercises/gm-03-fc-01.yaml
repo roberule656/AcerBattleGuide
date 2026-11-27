@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-382-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-06"
-  notes: "Standard NATO/ABCA three-axis MG classes of fire; verify exact CAF PAM wording under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: standard NATO/ABCA & CAF three-axis MG classes of fire stand unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "Review the three classification axes of GPMG fire: Ground, Target, and Weapon (Manipulation)."
 payload:

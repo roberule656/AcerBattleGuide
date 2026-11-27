@@ -6,14 +6,13 @@ srs_profile: "visual_symbol"
 title_i18n:
   en: "Grazing Fire, Plunging Fire & Danger Space"
 doctrine_card_i18n:
-  en: "Danger Space: horizontal distance between muzzle and target where the trajectory stays below a standing soldier (~1.8 m), including the beaten zone. Grazing Fire: centre of cone stays close to ground across a wide danger space [V-06: confirm CAF PAM <= 1.5 m / ~600 m max grazing vs. NATO <= 1.0 m standard]. Plunging Fire: steep descent (long range, high-to-low hilltop, or rising slope) shrinking danger space essentially to the beaten zone. Dead Ground: terrain folds unreachable by flat-trajectory MG fire."
+  en: "Danger Space: horizontal distance between muzzle and target where the trajectory stays below a standing soldier (~1.8 m), including the beaten zone. Grazing Fire: centre of cone stays close to ground across a wide danger space (up to ~600 m on level ground per published CAF/NATO summaries; follow B-GL-385-004/PT-001 height criteria). Plunging Fire: steep descent (long range, high-to-low hilltop, or rising slope) shrinking danger space essentially to the beaten zone. Dead Ground: terrain folds unreachable by flat-trajectory MG fire."
 estimated_minutes: 3
 min_accuracy_pct: 90
 exercise_ids:
   - "gm-02-mp-01"
   - "gm-02-tfw-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Requires DIN confirmation of exact CAF grazing-fire height criterion (1.0 m NATO vs. 1.5 m CAF PAM) and max grazing range on level ground in B-GL-385-004/PT-001 (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published grazing/plunging fire figures stand unless DIN B-GL-385-004/PT-001 later contradicts)."

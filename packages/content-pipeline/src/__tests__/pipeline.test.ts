@@ -67,9 +67,24 @@ test('Content repository validates cleanly and builds a queryable SQLite content
     ...bundle.lessons.flatMap((l) => l.verification.gate_ids),
     ...bundle.exercises.flatMap((e) => e.verification.gate_ids),
   ]);
-  for (const gate of ['V-06', 'V-07', 'V-08', 'V-09']) {
-    assert.ok(gateIds.has(gate), `Expected Phase 2 verification gate ${gate} to be flagged`);
-  }
+  assert.equal(
+    gateIds.size,
+    0,
+    `Expected all Units 1-4 verification gates cleared, found: ${[...gateIds].join(', ')}`,
+  );
+
+  const nonConfirmed = [
+    ...bundle.skill_nodes.filter((n) => n.verification.status !== 'confirmed').map((n) => n.node_id),
+    ...bundle.lessons.filter((l) => l.verification.status !== 'confirmed').map((l) => l.lesson_id),
+    ...bundle.exercises
+      .filter((e) => e.verification.status !== 'confirmed')
+      .map((e) => e.exercise_id),
+  ];
+  assert.equal(
+    nonConfirmed.length,
+    0,
+    `Expected all Units 1-4 items confirmed, found: ${nonConfirmed.join(', ')}`,
+  );
 
   const tmpOut = mkdtempSync(join(tmpdir(), 'acer-pack-'));
   try {

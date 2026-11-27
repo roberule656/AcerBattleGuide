@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Phase 2 map_draw_arc_zone (enfilade_fixed_line) on neutral Sector Charlie; numeric grazing/beaten-zone & FPF safety angle tables remain under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone enfilade fixed-line siting on neutral Sector Charlie accepted)."
 prompt_i18n:
   en: "Draw/select the C6 GPMG(SF) enfilade fixed-line arc on Sector Charlie that aligns the beaten zone along Birch Valley Road."
 payload:

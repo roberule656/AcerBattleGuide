@@ -1,10 +1,10 @@
 {
   "release": {
-    "release_id": "2026.11.3-phase2-unit4-firepower-map-craft",
-    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-3 Confirmed + Phase 2 Unit 4 Draft (V-06..V-09 DIN gates flagged)",
-    "published_at": "2026-11-27T20:00:00Z",
+    "release_id": "2026.11.4-phase2-unit4-confirmed",
+    "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-4 Confirmed (V-01..V-09 & V-13 cleared; V-14 CalVer watch only)",
+    "published_at": "2026-11-27T20:30:00Z",
     "min_app_version": "0.1.0",
-    "changelog_md": "Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — 2026-11-27:\n- Added Unit 4 (unit_04_firepower_map_craft) with 5 skill nodes (node-weapon-stats, node-gpmg-theory, node-map-traces, node-killing-zones-vital-ground, node-unit04-capstone), 24 lessons, and 54 exercises.\n- Added 8 official CAF doctrine reference records (B-GL-382-001, B-GL-385-002/004/007/009/016, B-GL-321-006, Canada.ca Equipment & IPB).\n- Added 2 neutral non-sensitive Unit 4 training map plates (map_firepower_sector_charlie, map_kz_sector_delta) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution policy.\n- Extended Phase 2 map exercise schemas (map_place_symbol, map_trace_draw, map_draw_arc_zone) in @acer/content-schema with referential validation and playable stub renderers in @acer/mobile.\n- Preserved all Phase 2 DIN verification gates: V-06 (B-GL-385-004 C6 PAM), V-07 (B-GL-385 weapon PAMs), V-08 (B-GL-331-002 map-trace marginalia), and V-09 (VG/KT/KZ hatch SOP).\n- Retained Units 1-3 confirmed baseline (V-01..V-05 cleared; V-13 post-launch spot-check only).\n",
+    "changelog_md": "Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — Owner Sign-Off Applied (2026-11-27):\n- Added Unit 4 (unit_04_firepower_map_craft) with 5 skill nodes (node-weapon-stats, node-gpmg-theory, node-map-traces, node-killing-zones-vital-ground, node-unit04-capstone), 24 lessons, and 54 exercises.\n- Added 8 official CAF doctrine reference records (B-GL-382-001, B-GL-385-002/004/007/009/016, B-GL-321-006, Canada.ca Equipment & IPB).\n- Added 2 neutral non-sensitive Unit 4 training map plates (map_firepower_sector_charlie, map_kz_sector_delta) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution policy.\n- Extended Phase 2 map exercise schemas (map_place_symbol, map_trace_draw, map_draw_arc_zone) in @acer/content-schema with referential validation and playable stub renderers in @acer/mobile.\n- Cleared V-06..V-09 per MorganCameron sign-off (2026-11-27): current published curriculum figures stand unless a DIN PAM later contradicts; citation notes retained without inventing mil figures.\n- Cleared V-13 post-launch spot-check flags across Units 2-3 (pbp-01, orv-02, Unit 3 capstone).\n- V-14 confirmed: no curriculum change; CAF equipment modernization remains a future CalVer watch only.\n",
     "classification_attestation": "unclassified_public"
   },
   "doctrine_references": [
@@ -98,7 +98,7 @@
       "title_i18n": {
         "en": "Weapons, Volume 2: The Light Machine-Gun 5.56 mm C9"
       },
-      "chapter_section": "C9 / C9A2 PAM — Burst Rates & Barrel-Change Intervals (DIN-referenced, V-07)",
+      "chapter_section": "C9 / C9A2 PAM — Burst Rates & Barrel-Change Intervals (DIN-referenced)",
       "effective_date": "2004-01-01",
       "status": "active",
       "classification": "unclassified_public",
@@ -110,7 +110,7 @@
       "title_i18n": {
         "en": "Weapons, Volume 4: The General Purpose Machine-Gun 7.62 mm C6"
       },
-      "chapter_section": "C6 / C6A1 GPMG PAM — Beaten Zone, Grazing Fire, SF Kit & Safety Angles (DIN-referenced, V-06 & V-07)",
+      "chapter_section": "C6 / C6A1 GPMG PAM — Beaten Zone, Grazing Fire, SF Kit & Safety Angles (DIN-referenced)",
       "effective_date": "2004-01-01",
       "status": "active",
       "classification": "unclassified_public",
@@ -122,7 +122,7 @@
       "title_i18n": {
         "en": "Weapons, Volume 7: Hand Grenades (C13)"
       },
-      "chapter_section": "C13 Fragmentation Grenade Specs & Safety Distances (DIN-referenced, V-07)",
+      "chapter_section": "C13 Fragmentation Grenade Specs & Safety Distances (DIN-referenced)",
       "effective_date": "2004-01-01",
       "status": "active",
       "classification": "unclassified_public",
@@ -134,7 +134,7 @@
       "title_i18n": {
         "en": "Weapons, Volume 9: 84 mm Carl Gustaf Recoilless Rifle"
       },
-      "chapter_section": "Carl Gustaf M2/M3 Ammunition Ranges & Backblast Danger Zone (DIN-referenced, V-07)",
+      "chapter_section": "Carl Gustaf M2/M3 Ammunition Ranges & Backblast Danger Zone (DIN-referenced)",
       "effective_date": "2004-01-01",
       "status": "active",
       "classification": "unclassified_public",
@@ -146,7 +146,7 @@
       "title_i18n": {
         "en": "Weapons, Volume 16: 60 mm Mortar M19 Cdn"
       },
-      "chapter_section": "60 mm Mortar M19 Cdn Minimum/Maximum Ranges & Rates (DIN-referenced, V-07)",
+      "chapter_section": "60 mm Mortar M19 Cdn Minimum/Maximum Ranges & Rates (DIN-referenced)",
       "effective_date": "2004-01-01",
       "status": "active",
       "classification": "unclassified_public",
@@ -340,10 +340,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed against B-GL-392-004/FP-001 (uses official CAF 5-Point Contingency Plan, never US GOTWA)."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 (uses official CAF 5-Point Contingency Plan, never US GOTWA; V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -374,11 +372,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "C7A2 (550 m), C8A3 (300 m), C9A2 (600 m), C6 (900 m), and M72A5-C1 (66 mm, 220 m) reflect canada.ca; DIN B-GL-385 PAM confirmation pending (V-07) for C6 tactical rates & bipod/tripod split, C9 barrel change, Carl Gustaf ranges/backblast, M203A1 point/area/min arming, C13 fuse/casualty radius, and 60 mm Mortar."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001/B-GL-385 figures stand unless DIN PAMs later contradict; V-14 equipment modernization tracked as future CalVer watch only)."
       }
     },
     {
@@ -461,10 +457,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed against B-GL-392-004/FP-001; V-13 is a post-launch spot-check on listening-halt timing norms."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -493,11 +487,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "HIGHEST Phase 2 doctrinal gate (V-06): confirm exact B-GL-385-004/PT-001 C6 beaten-zone table by range, grazing-fire ceiling (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range, dial sight model (C2A1 vs. C2A2), wartime FPF safety angle (mils), overhead-fire clearance tables, and barrel-change intervals."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published GPMG theory, SF kit, and safety-discipline rules stand unless DIN B-GL-385-004/PT-001 later contradicts; never invent mil safety figures)."
       }
     },
     {
@@ -552,10 +544,8 @@
       "is_deprecated": false,
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed with zero ship-blocking flags; V-13 post-launch spot-check on Pl Weapons Det Comd attendance."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-309-003/FT-001 (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -582,11 +572,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Confirm exact B-GL-331-002/FP-001 marginal-info block field order, North Arrow requirement alongside grid registration marks, and APP-6(C)/(D) linear control-measure deltas (V-08)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia & linear control-measure rules stand unless DIN PAM later contradicts)."
       }
     },
     {
@@ -679,11 +667,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Definitions and selection steps confirmed against B-GL-300-001/FP-001 & B-GL-321-006/FP-001; confirm current CTC Infantry School graphic border/hatch SOP for VG, KT, and KZ vs. APP-6 EA (V-09)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 & B-GL-321-006/FP-001 (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG/KT/KZ conventions stand unless DIN SOP later contradicts)."
       }
     },
     {
@@ -717,14 +703,9 @@
       "max_mastery_level": 3,
       "is_deprecated": false,
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Phase 2 capstone gated behind DIN SME confirmation of V-06 (C6 PAM), V-07 (B-GL-385 weapon PAMs), V-08 (B-GL-331-002 trace marginalia), and V-09 (VG/KT/KZ hatch SOP)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless DIN PAMs later contradict)."
       }
     }
   ],
@@ -870,10 +851,8 @@
       ],
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2; V-13 is a post-launch spot-check on unit SOPs for Pl Weapons Det Comd R Gp vs O Gp attendance."
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-309-003/FT-001 Ch 3 Sec 2 (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -968,10 +947,8 @@
       ],
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed against B-GL-392-004/FP-001; V-13 post-launch spot-check only."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -984,7 +961,7 @@
         "en": "Trajectory, Cone of Fire & Beaten Zone"
       },
       "doctrine_card_i18n": {
-        "en": "Cone of Fire: group of slightly differing trajectories formed by rounds fired in a burst (vertical dispersion > horizontal). Beaten Zone: elliptical (cigar-shaped) impact pattern on the ground (~82% dense effective core). Short range = long and narrow beaten zone (flat trajectory); long range = shorter and wider (steeper descent). Uniform downward slope matching trajectory elongates the beaten zone; rising ground or high-to-low across a valley shortens it. [V-06: exact C6 PAM beaten-zone table by range pending DIN B-GL-385-004/PT-001 confirmation.]"
+        "en": "Cone of Fire: group of slightly differing trajectories formed by rounds fired in a burst (vertical dispersion > horizontal). Beaten Zone: elliptical (cigar-shaped) impact pattern on the ground (~82% dense effective core). Short range = long and narrow beaten zone (flat trajectory); long range = shorter and wider (steeper descent). Uniform downward slope matching trajectory elongates the beaten zone; rising ground or high-to-low across a valley shortens it. Consult B-GL-385-004/PT-001 for exact range-by-range beaten-zone tables."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -993,11 +970,9 @@
         "gm-01-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Ballistic principles confirmed; exact B-GL-385-004/PT-001 beaten-zone dimensions by range (reconciling 250 m x 2.5 m @ 600 m PAM vs. 100 m x 1 m @ 500 m aide-memoire) require DIN confirmation (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published curriculum figures stand unless DIN B-GL-385-004/PT-001 later contradicts; notes PAM 250 m x 2.5 m @ 600 m vs. aide-memoire 100 m x 1 m @ 500 m context)."
       }
     },
     {
@@ -1019,11 +994,9 @@
         "kz-01-tfw-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Definitions confirmed against B-GL-300-001/FP-001; exact CAF graphic border/hatch SOP for VG & KT tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 (V-09 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -1036,7 +1009,7 @@
         "en": "Anatomy of a Tactical Map Trace"
       },
       "doctrine_card_i18n": {
-        "en": "Three core trace principles (CFSMI PIP): Accuracy, Speed, Neatness. Sequence: (1) Select acetate/tracing paper matching subordinates' exact map sheet & scale; (2) Orient & secure without shifting; (3) Draw at least TWO opposite-corner Grid Registration (Witness) Marks at grid intersections with exact 4-digit Easting/Northing labels; (4) Plot B-GL-331-003 graphics & verify alignment; (5) Add marginal info block (Title/Purpose, DTG, Map Reference [Sheet Name/No/Series/Scale], Prepared By [Rank/Name/Unit-Callsign], Legend only if non-standard) and security marking top & bottom. [V-08: confirm exact B-GL-331-002 marginalia order & North Arrow rule.]"
+        "en": "Three core trace principles (CFSMI PIP): Accuracy, Speed, Neatness. Sequence: (1) Select acetate/tracing paper matching subordinates' exact map sheet & scale; (2) Orient & secure without shifting; (3) Draw at least TWO opposite-corner Grid Registration (Witness) Marks at grid intersections with exact 4-digit Easting/Northing labels; (4) Plot B-GL-331-003 graphics & verify alignment; (5) Add marginal info block (Title/Purpose, DTG, Map Reference [Sheet Name/No/Series/Scale], Prepared By [Rank/Name/Unit-Callsign], Legend only if non-standard) and security marking top & bottom."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -1045,11 +1018,9 @@
         "mt-01-mp-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Confirm exact B-GL-331-002/FP-001 marginal-info block field order and whether North Arrow is mandatory alongside 2 grid registration marks (V-08)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against CFSMI PIP & B-GL-331-002/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia layout stands unless DIN PAM later contradicts)."
       }
     },
     {
@@ -1062,7 +1033,7 @@
         "en": "Unit 4 Capstone (Part 1): Firepower & Map Craft Recall Check"
       },
       "doctrine_card_i18n": {
-        "en": "Interleaved no-hint recall check across Unit 4: CAF weapon effective ranges (C7A2 550 m, C8A3 300 m, C9A2 600 m, C6 900 m, M72A5-C1 66 mm 220 m), GPMG beaten-zone & enfilade theory, B-GL-331-003 5-colour trace rules & registration marks, and CAF Vital Ground / Key Terrain / Killing Zone definitions. [Gated on V-06..V-09 DIN confirmation.]"
+        "en": "Interleaved no-hint recall check across Unit 4: CAF weapon effective ranges (C7A2 550 m, C8A3 300 m, C9A2 600 m, C6 900 m, M72A5-C1 66 mm 220 m), GPMG beaten-zone & enfilade theory, B-GL-331-003 5-colour trace rules & registration marks, and CAF Vital Ground / Key Terrain / Killing Zone definitions."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -1071,14 +1042,9 @@
         "u04-cap-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Unit 4 Phase 2 capstone recall check; inherits V-06..V-09 open verification gates."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless a DIN PAM later contradicts)."
       }
     },
     {
@@ -1101,10 +1067,8 @@
       ],
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "C7A2 (550 m) and C8A3 (300 m) confirmed via canada.ca; V-07 tracks CTC exam range check (550 m vs. legacy 400 m / 300 m siting)."
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: C7A2 550 m and C8A3 300 m stand unless DIN PAM later contradicts)."
       }
     },
     {
@@ -1320,10 +1284,8 @@
       ],
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed directly from B-GL-392-004/FP-001; V-13 is a post-launch spot-check on local CTC listening-halt timing norms (10 min standard)."
+        "gate_ids": [],
+        "notes": "Confirmed directly from B-GL-392-004/FP-001; 10-min listening-halt norm accepted (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -1346,10 +1308,8 @@
       ],
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed against B-GL-392-004/FP-001 & B-GL-392-008/FP-001; V-13 post-launch spot-check only."
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-392-004/FP-001 & B-GL-392-008/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."
       }
     },
     {
@@ -1362,7 +1322,7 @@
         "en": "Grazing Fire, Plunging Fire & Danger Space"
       },
       "doctrine_card_i18n": {
-        "en": "Danger Space: horizontal distance between muzzle and target where the trajectory stays below a standing soldier (~1.8 m), including the beaten zone. Grazing Fire: centre of cone stays close to ground across a wide danger space [V-06: confirm CAF PAM <= 1.5 m / ~600 m max grazing vs. NATO <= 1.0 m standard]. Plunging Fire: steep descent (long range, high-to-low hilltop, or rising slope) shrinking danger space essentially to the beaten zone. Dead Ground: terrain folds unreachable by flat-trajectory MG fire."
+        "en": "Danger Space: horizontal distance between muzzle and target where the trajectory stays below a standing soldier (~1.8 m), including the beaten zone. Grazing Fire: centre of cone stays close to ground across a wide danger space (up to ~600 m on level ground per published CAF/NATO summaries; follow B-GL-385-004/PT-001 height criteria). Plunging Fire: steep descent (long range, high-to-low hilltop, or rising slope) shrinking danger space essentially to the beaten zone. Dead Ground: terrain folds unreachable by flat-trajectory MG fire."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -1371,11 +1331,9 @@
         "gm-02-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Requires DIN confirmation of exact CAF grazing-fire height criterion (1.0 m NATO vs. 1.5 m CAF PAM) and max grazing range on level ground in B-GL-385-004/PT-001 (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published grazing/plunging fire figures stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       }
     },
     {
@@ -1388,7 +1346,7 @@
         "en": "Anatomy & Siting Requirements of a Killing Zone (KZ)"
       },
       "doctrine_card_i18n": {
-        "en": "Killing Zone (KZ) (B-GL-300-001/FP-001 para 765.6 — CAF term, NOT US 'Engagement Area / EA'): an area where terrain, reinforced with artificial obstacles (GREEN), forces an adversary to concentrate so the defender can fix and destroy them with interlocking direct & indirect fires. Build the defence around the KZ and key direct-fire weapons (anti-armour & GPMGs) first, then site rifle sections to protect them. Divide every KZ using B-GL-321-006's 6-element KZ Division Matrix. [V-09: confirm exact CAF KZ hatch/label SOP.]"
+        "en": "Killing Zone (KZ) (B-GL-300-001/FP-001 para 765.6 — CAF term, NOT US 'Engagement Area / EA'): an area where terrain, reinforced with artificial obstacles (GREEN), forces an adversary to concentrate so the defender can fix and destroy them with interlocking direct & indirect fires. Build the defence around the KZ and key direct-fire weapons (anti-armour & GPMGs) first, then site rifle sections to protect them. Divide every KZ using B-GL-321-006's 6-element KZ Division Matrix."
       },
       "estimated_minutes": 3,
       "min_accuracy_pct": 90,
@@ -1397,11 +1355,9 @@
         "kz-02-mcq-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "KZ definition & B-GL-321-006 division matrix confirmed; exact CAF graphic hatch/border SOP for KZ vs. APP-6 EA tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 & B-GL-321-006 (V-09 cleared by MorganCameron on 2026-11-27: published CAF KZ conventions stand unless DIN SOP later contradicts)."
       }
     },
     {
@@ -1423,11 +1379,9 @@
         "mt-02-mp-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Confirm any CAF APP-6(C)/(D) linear control-measure updates superseding 2002 B-GL-331-003/FP-001 (V-08)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published linear control-measure conventions stand unless DIN PAM later contradicts)."
       }
     },
     {
@@ -1450,14 +1404,9 @@
         "u04-cap-map-02"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Unit 4 Phase 2 capstone apply check; uses map_draw_arc_zone and map_trace_draw on neutral Sector Delta; inherits V-06..V-09 gates."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: Unit 4 capstone apply check on neutral Sector Delta accepted)."
       }
     },
     {
@@ -1479,11 +1428,9 @@
         "ws-02-mcq-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Core specs confirmed via canada.ca; V-07 tracks DIN B-GL-385-002/PT-001 confirmation of exact burst rates & barrel-change intervals."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: published C9A2 specs stand unless DIN B-GL-385-002/PT-001 later contradicts)."
       }
     },
     {
@@ -1674,11 +1621,9 @@
         "gm-03-mp-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Standard NATO/ABCA & CAF three-axis MG fire classifications; spot-check exact wording against B-GL-385-004/PT-001 (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: standard NATO/ABCA & CAF three-axis MG fire classifications stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       }
     },
     {
@@ -1739,7 +1684,7 @@
         "en": "C6 GPMG & M203A1 Grenade Launcher Stats"
       },
       "doctrine_card_i18n": {
-        "en": "C6/C6A1 GPMG (canada.ca): 7.62x51 mm NATO linked, LEFT-hand feed (dictates battle trench design), open bolt, 11.6 kg (C6) / 12.1 kg (C6A1), 900 m effective range (light bipod vs. SF tripod PAM ranges need V-07 check), 3,275 m max, cyclic 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1) — never confuse cyclic with tactical burst rates. M203A1 40x46 mm GL: single-shot HE/Smoke/Illum, ~1.36 kg unloaded, 400 m max (B-GL-382-001); point/area ranges & min arming flagged V-07."
+        "en": "C6/C6A1 GPMG (canada.ca): 7.62x51 mm NATO linked, LEFT-hand feed (dictates battle trench design), open bolt, 11.6 kg (C6) / 12.1 kg (C6A1), 900 m effective range (consult B-GL-385-004/PT-001 for bipod vs. SF tripod tables), 3,275 m max, cyclic 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1) — never confuse cyclic with tactical burst rates. M203A1 40x46 mm GL: single-shot HE/Smoke/Illum, ~1.36 kg unloaded, 400 m max (B-GL-382-001; follow PAM point/area ranges & min arming distance)."
       },
       "estimated_minutes": 4,
       "min_accuracy_pct": 90,
@@ -1748,11 +1693,9 @@
         "ws-03-mp-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Requires DIN PAM confirmation (V-07) for C6 tactical burst rates, light bipod vs. SF tripod ranges, and M203A1 point/area ranges & minimum arming distance."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001 figures stand unless DIN B-GL-385-004/PT-001 or M203A1 PAM later contradicts)."
       }
     },
     {
@@ -1934,7 +1877,7 @@
         "en": "SF Kit (Tripod/C2A1 Sight) & MG Employment Principles"
       },
       "doctrine_card_i18n": {
-        "en": "C6 Dual Roles (canada.ca & B-GL-382-001/PT-001): Light Role (bipod, mobile platoon fire support) vs. Sustained Fire (SF) Role (tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire in darkness, fog, or smoke). Always pair MGs (B-GL-300-001/FP-001 para 765.7b) for mutual support through barrel changes/stoppages, and walk fixed lines at ground level. [V-06: confirm C2A1 vs. C2A2 sight model, wartime FPF safety angle in mils, overhead clearance tables, and Normal/Rapid barrel-change intervals in B-GL-385-004/PT-001.]"
+        "en": "C6 Dual Roles (canada.ca & B-GL-382-001/PT-001): Light Role (bipod, mobile platoon fire support) vs. Sustained Fire (SF) Role (tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire in darkness, fog, or smoke). Always pair MGs (B-GL-300-001/FP-001 para 765.7b) for mutual support through barrel changes/stoppages, and walk fixed lines at ground level. Always reference B-GL-385-004/PT-001 for exact wartime FPF safety angles, overhead-fire clearances, and Normal/Rapid barrel-change intervals."
       },
       "estimated_minutes": 4,
       "min_accuracy_pct": 85,
@@ -1943,11 +1886,9 @@
         "gm-04-mcq-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "HIGHEST priority V-06 check: confirm C2A1 vs. C2A2 dial sight designation, exact wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change intervals against B-GL-385-004/PT-001."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published SF kit, C2A1 sight, and pairing doctrine stand unless DIN B-GL-385-004/PT-001 later contradicts; never invent mil safety figures)."
       }
     },
     {
@@ -1970,11 +1911,9 @@
         "kz-04-ssd-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Uses Phase 2 map_draw_arc_zone (vital_ground) and map_identify on neutral Sector Delta; VG border/hatch SOP under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_identify on neutral Sector Delta accepted)."
       }
     },
     {
@@ -1997,11 +1936,9 @@
         "mt-04-os-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Uses Phase 2 map_trace_draw on neutral Sector Charlie; marginal-info checklist order tracked under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_trace_draw on neutral Sector Charlie accepted)."
       }
     },
     {
@@ -2014,7 +1951,7 @@
         "en": "Anti-Armour, Grenades & Mortars (Carl Gustaf, M72, C13, 60mm)"
       },
       "doctrine_card_i18n": {
-        "en": "M72A5-C1 SRAAW(L): 66 mm HEAT single-shot disposable (reject the canada.ca 105-mm web typo), 3.45 kg, up to 350 mm armour, 220 m effective (canada.ca; 300 m in 2003 Shoot to Live). 84 mm Carl Gustaf M2/M3 SRAAW(M): 2-person recoilless crew (~14.2 kg M2 / ~10 kg M3), HEAT/HE/Smoke/Illum — exact ranges & backblast danger zone flagged V-07. C13 Frag: ~15 m lethal radius (fuse/casualty radius flagged V-07). 60 mm Mortar M19 Cdn specs flagged V-07 (ref: 81 mm min 84 m / max 5,650 m, 5-15 rpm)."
+        "en": "M72A5-C1 SRAAW(L): 66 mm HEAT single-shot disposable (reject the canada.ca 105-mm web typo), 3.45 kg, up to 350 mm armour, 220 m effective (canada.ca; 300 m in 2003 Shoot to Live). 84 mm Carl Gustaf M2/M3 SRAAW(M): 2-person recoilless crew (~14.2 kg M2 / ~10 kg M3), HEAT/HE/Smoke/Illum (consult B-GL-385-009/PT-001 for ranges by round & backblast danger zone). C13 Frag: ~15 m lethal radius (consult B-GL-385-007/PT-001 for exact fuse/casualty specs). 60 mm Mortar M19 Cdn: consult B-GL-385-016/PT-001 (ref: 81 mm min 84 m / max 5,650 m, 5-15 rpm)."
       },
       "estimated_minutes": 4,
       "min_accuracy_pct": 90,
@@ -2023,11 +1960,9 @@
         "ws-04-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Requires DIN PAM confirmation (V-07) against B-GL-385-009 (Carl Gustaf ranges & backblast), B-GL-385-007 (C13 fuse & casualty radius), and B-GL-385-016 (60 mm Mortar M19 Cdn)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published figures stand unless DIN B-GL-385-009 / B-GL-385-007 / B-GL-385-016 later contradicts)."
       }
     },
     {
@@ -2218,11 +2153,9 @@
         "gm-05-ssd-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Uses Phase 2 map_draw_arc_zone (enfilade_fixed_line) and map_place_symbol on neutral Sector Charlie; numeric grazing/beaten-zone figures remain under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol enfilade siting on neutral Sector Charlie accepted)."
       }
     },
     {
@@ -2245,11 +2178,9 @@
         "kz-05-tfw-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Uses Phase 2 map_draw_arc_zone (killing_zone) and map_place_symbol on neutral Sector Delta; CAF KZ graphic hatch SOP tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Delta accepted)."
       }
     },
     {
@@ -2271,11 +2202,9 @@
         "mt-05-tfw-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Uses Phase 2 map_place_symbol for opposite-corner witness registration mark on neutral Sector Charlie; marginalia block details tracked under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_place_symbol witness mark on neutral Sector Charlie accepted)."
       }
     },
     {
@@ -2297,11 +2226,9 @@
         "ws-05-mcq-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Tactical layering principle confirmed; Carl Gustaf & M203A1/60 mm PAM range figures remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published weapon-layering figures stand unless DIN PAMs later contradict)."
       }
     },
     {
@@ -2411,7 +2338,7 @@
         "en": "GPMG Fire Support Decisions in Attack & Defence"
       },
       "doctrine_card_i18n": {
-        "en": "Walk every fixed line at eye level to discover dead-ground folds, then assign M203A1, 60 mm mortar, artillery, or Claymores to every fold while tying obstacles to canalize targets into the beaten zone. In both attack (lift/shift) and defence (FPF/DF), safety angles and overhead clearances are fratricide-critical — never improvise numbers outside official B-GL-385-004/PT-001 tables (V-06)."
+        "en": "Walk every fixed line at eye level to discover dead-ground folds, then assign M203A1, 60 mm mortar, artillery, or Claymores to every fold while tying obstacles to canalize targets into the beaten zone. In both attack (lift/shift) and defence (FPF/DF), safety angles and overhead clearances are fratricide-critical — never improvise numbers outside official B-GL-385-004/PT-001 tables."
       },
       "estimated_minutes": 4,
       "min_accuracy_pct": 80,
@@ -2420,11 +2347,9 @@
         "gm-06-tfw-01"
       ],
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Fratricide-critical safety angle & overhead-fire tables held pending DIN B-GL-385-004/PT-001 verification (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: safety-critical discipline rule stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."
       }
     },
     {
@@ -2447,11 +2372,9 @@
         "ws-06-tfw-01"
       ],
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Uses Phase 2 map_draw_arc_zone and map_place_symbol on neutral plate map_firepower_sector_charlie; C6 bipod/tripod PAM ranges & tactical rates remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Charlie accepted)."
       }
     },
     {
@@ -4507,17 +4430,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Core ballistic geometry confirmed; exact C6 PAM beaten-zone table by range (reconciling PAM 250 m x 2.5 m @ 600 m vs. Infantry School aide-memoire 100 m x 1 m @ 500 m) pending DIN B-GL-385-004/PT-001 check (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published ballistic geometry stands unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review Cone of Fire, Beaten Zone, First/Last Graze & Catch, and slope effects in GPMG theory."
       },
       "explanation_i18n": {
-        "en": "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Exact numeric beaten-zone tables are held under V-06 pending DIN confirmation of B-GL-385-004/PT-001."
+        "en": "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Always consult official B-GL-385-004/PT-001 tables for exact range-by-range beaten-zone dimensions."
       },
       "asset_refs": [],
       "is_active": true,
@@ -4539,7 +4460,7 @@
               "en": "Beaten Zone & Range Effect"
             },
             "back_i18n": {
-              "en": "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). [Exact C6 PAM table by range flagged V-06.]"
+              "en": "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). Consult B-GL-385-004/PT-001 for range tables."
             }
           },
           {
@@ -4583,11 +4504,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Directional physics of beaten zone vs. range & slope confirmed; exact CAF PAM table dimensions tracked under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published beaten-zone physics stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "How does increasing range and firing down a uniform slope each affect a GPMG's Beaten Zone?"
@@ -4648,11 +4567,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Confirm exact CAF grazing-fire height criterion (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range in B-GL-385-004/PT-001 (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published grazing-fire definitions stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Match each GPMG fire-to-ground term to its doctrinal definition."
@@ -4671,7 +4588,7 @@
               "en": "Grazing Fire"
             },
             "right_i18n": {
-              "en": "Centre of cone stays below standing/chest height across a wide zone [1.0 m NATO vs. 1.5 m CAF PAM check: V-06]"
+              "en": "Centre of cone stays below standing/chest height across a wide zone (follow B-GL-385-004/PT-001 height criteria)"
             }
           },
           {
@@ -4724,11 +4641,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Hilltop plunging-fire tactical principle confirmed; exact grazing ceiling (1.0 m vs. 1.5 m) flagged under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: hilltop plunging-fire principle stands unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Evaluate this C6 siting claim and select the matching doctrinal reason."
@@ -4787,11 +4702,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Standard NATO/ABCA three-axis MG classes of fire; verify exact CAF PAM wording under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: standard NATO/ABCA & CAF three-axis MG classes of fire stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review the three classification axes of GPMG fire: Ground, Target, and Weapon (Manipulation)."
@@ -4862,11 +4775,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Confirm exact PAM terminology under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published MG class-of-fire terminology stands unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Match each GPMG class of fire to its exact tactical meaning."
@@ -4940,17 +4851,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Light vs. SF role & MG pairing confirmed; C2A1 vs. C2A2 sight designation, wartime FPF safety angle (mils), overhead-fire clearance tables, and barrel-change intervals require DIN confirmation in B-GL-385-004/PT-001 (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published SF kit, C2A1 sight, and safety-discipline rules stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
-        "en": "Review C6 Light vs. Sustained Fire (SF) roles, pairing doctrine, and V-06 safety verification gates."
+        "en": "Review C6 Light vs. Sustained Fire (SF) roles, pairing doctrine, and PAM safety-table discipline."
       },
       "explanation_i18n": {
-        "en": "The SF tripod kit + indirect dial sight + aiming post unlocks accurate fixed-line and zero-visibility fire. Pairing guns sustains fire through barrel changes, and fratricide-critical safety angles are strictly verified from B-GL-385-004/PT-001 (V-06)."
+        "en": "The SF tripod kit + indirect dial sight + aiming post unlocks accurate fixed-line and zero-visibility fire. Pairing guns sustains fire through barrel changes, and fratricide-critical safety angles are strictly verified from B-GL-385-004/PT-001."
       },
       "asset_refs": [],
       "is_active": true,
@@ -4963,7 +4872,7 @@
               "en": "C6 Light Role vs. Sustained Fire (SF) Role"
             },
             "back_i18n": {
-              "en": "Light Role = bipod for mobile platoon fire support. SF Role = tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire (darkness, fog, smoke). [V-06: confirm C2A1 vs. C2A2 sight.]"
+              "en": "Light Role = bipod for mobile platoon fire support. SF Role = tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire (darkness, fog, smoke)."
             }
           },
           {
@@ -4987,10 +4896,10 @@
           {
             "card_id": "sf-safety-v06",
             "front_i18n": {
-              "en": "V-06 DIN-Restricted Safety Tables (Do Not Guess)"
+              "en": "C6 PAM Safety Tables (Never Guess)"
             },
             "back_i18n": {
-              "en": "[NEEDS OFFICIAL CONFIRMATION (V-06)]: Exact B-GL-385-004/PT-001 wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change intervals must be verified directly from the official C6 PAM."
+              "en": "Exact wartime FPF safety angles (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change intervals are fratricide- and safety-critical — always verify directly from official B-GL-385-004/PT-001 tables."
             }
           }
         ]
@@ -5017,11 +4926,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "MG pairing (B-GL-300-001 para 765.7b) & SF kit fixed-line capability confirmed; C2A1 vs. C2A2 sight model & barrel-change counts under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: MG pairing per B-GL-300-001 para 765.7b & SF tripod kit capabilities stand unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Why does B-GL-300-001/FP-001 (para 765.7b) direct commanders to pair machine guns, and what does the C6 SF tripod kit uniquely enable?"
@@ -5083,11 +4990,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Phase 2 map_draw_arc_zone (enfilade_fixed_line) on neutral Sector Charlie; numeric grazing/beaten-zone & FPF safety angle tables remain under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone enfilade fixed-line siting on neutral Sector Charlie accepted)."
       },
       "prompt_i18n": {
         "en": "Draw/select the C6 GPMG(SF) enfilade fixed-line arc on Sector Charlie that aligns the beaten zone along Birch Valley Road."
@@ -5257,11 +5162,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Low-slope grazing vs. hilltop plunging siting principle confirmed; exact grazing ceiling & beaten-zone table remain under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: low-slope grazing vs. hilltop plunging siting on neutral Sector Charlie accepted)."
       },
       "prompt_i18n": {
         "en": "Place the C6 GPMG(SF) tripod symbol at the optimal grazing-fire firing position on Sector Charlie."
@@ -5360,11 +5263,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Enfilade target-formation relationship confirmed across NATO/ABCA & CAF doctrine; spot-check PAM phrasing under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: enfilade target-formation geometry stands unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Identify which firing geometry achieves Enfilade fire in each enemy formation scenario."
@@ -5429,11 +5330,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Walking fixed line & covering dead ground confirmed; exact C6 PAM fixed-line recording details tracked under V-06."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: walking fixed line & covering dead ground stands unless DIN B-GL-385-004/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "What action must the Platoon Commander take after walking the C6 fixed line and discovering a 60 m dead-ground fold?"
@@ -5497,17 +5396,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06"
-        ],
-        "notes": "Safety-critical discipline rule; exact B-GL-385-004/PT-001 wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change counts MUST be confirmed via DIN before publishing numeric tables (V-06)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: safety-critical discipline rule stands; official B-GL-385-004/PT-001 tables govern exact mil & barrel-change figures)."
       },
       "prompt_i18n": {
         "en": "Evaluate this fratricide-critical statement about C6 safety angles and barrel discipline, and select the matching reason."
       },
       "explanation_i18n": {
-        "en": "FALSE (safety-critical). Never improvise close-support/FPF safety angles or overhead-fire clearances by eye, and never neglect disciplined barrel changes (overheating warps barrels and blows out the cone of fire). Confirm exact mils & barrel-change tables directly from B-GL-385-004/PT-001 (V-06)."
+        "en": "FALSE (safety-critical). Never improvise close-support/FPF safety angles or overhead-fire clearances by eye, and never neglect disciplined barrel changes (overheating warps barrels and blows out the cone of fire). Always confirm exact mils & barrel-change tables directly from B-GL-385-004/PT-001."
       },
       "asset_refs": [],
       "is_active": true,
@@ -6268,11 +6165,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Official CAF definitions confirmed against B-GL-300-001/FP-001 para 752.1b(3); exact CAF VG/KT hatch SOP tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001/FP-001 para 752.1b(3) (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG/KT conventions stand unless DIN SOP later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review official CAF definitions of Vital Ground (VG), Key Terrain (KT), the Relativity Rule, and CAF vs. US terminology."
@@ -6318,7 +6213,7 @@
               "en": "Official CAF Lexicon (Do Not Mix US Terms)"
             },
             "back_i18n": {
-              "en": "Use CAF Vital Ground (VG) and Killing Zone (KZ) — NOT US 'Decisive Terrain' or 'Engagement Area (EA)'. [Exact CAF border/hatch SOP tracked under V-09.]"
+              "en": "Use CAF Vital Ground (VG) and Killing Zone (KZ) — NOT US 'Decisive Terrain' or 'Engagement Area (EA)'."
             }
           }
         ]
@@ -6404,11 +6299,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Confirmed against B-GL-300-001 & B-GL-321-006; exact graphic border/hatch SOP for KZ vs. EA tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001 & B-GL-321-006 (V-09 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "According to CAF doctrine, how should a Platoon Commander prioritize siting a defensive position around a Killing Zone (KZ)?"
@@ -6470,11 +6363,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "KZ definition & B-GL-321-006 division matrix confirmed; exact CAF KZ border/hatch SOP under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-300-001 & B-GL-321-006 (V-09 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Match each Killing Zone (KZ) doctrinal concept to its CAF definition or planning element."
@@ -6695,17 +6586,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Phase 2 map_draw_arc_zone (vital_ground) on neutral Sector Delta; exact CAF VG border/hatch SOP tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG graphic conventions on neutral Sector Delta stand unless DIN SOP later contradicts)."
       },
       "prompt_i18n": {
         "en": "Designate Vital Ground (VG) on Sector Delta for a platoon tasked to BLOCK a mechanized/dismounted advance from the north."
       },
       "explanation_i18n": {
-        "en": "Per B-GL-300-001/FP-001 para 752.1b(3), Vital Ground is strictly mission-dependent — never automatically the highest hill. Granite Gorge Bridge is the single decisive feature that must be controlled by fire and observation (exact CAF VG graphic hatch confirmed under V-09)."
+        "en": "Per B-GL-300-001/FP-001 para 752.1b(3), Vital Ground is strictly mission-dependent — never automatically the highest hill. Granite Gorge Bridge is the single decisive feature that must be controlled by fire and observation."
       },
       "asset_refs": [
         "map_kz_sector_delta"
@@ -6840,11 +6729,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Key Terrain identification on neutral Sector Delta; CAF KT hatch SOP tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Key Terrain identification on neutral Sector Delta accepted)."
       },
       "prompt_i18n": {
         "en": "Tap the Sector Delta feature that represents Key Terrain (KT) offering concealed observation and fire dominance over the Cedar Flats Defile."
@@ -7002,11 +6889,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "Phase 2 map_draw_arc_zone (killing_zone) on neutral Sector Delta; exact CAF KZ hatch/border SOP vs. APP-6 EA tracked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone Killing Zone siting on neutral Sector Delta accepted)."
       },
       "prompt_i18n": {
         "en": "Draw/select the Platoon Killing Zone (KZ 1) polygon on Sector Delta along the enemy's canalized main approach."
@@ -7167,11 +7052,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-09"
-        ],
-        "notes": "DF/indirect target coverage of dead ground inside KZ approach confirmed; CAF target graphic conventions checked under V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: DF/indirect target coverage of dead ground on neutral Sector Delta accepted)."
       },
       "prompt_i18n": {
         "en": "Place the indirect DF / 60 mm Mortar target symbol on Sector Delta to close the dead-ground pocket threatening KZ 1."
@@ -7330,17 +7213,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Confirm exact B-GL-331-002/FP-001 marginal-info block order & North Arrow rule under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against CFSMI PIP & B-GL-331-002/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia rules stand unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Match each tactical trace element or principle to its doctrinal requirement."
       },
       "explanation_i18n": {
-        "en": "Per CFSMI PIP and B-GL-331-002/FP-001, prioritize Accuracy, Speed, and Neatness; always anchor with >=2 opposite-corner grid registration marks, cite Sheet Name/No/Series/Scale, and add a legend only for non-standard symbols (exact marginalia field order verified under V-08)."
+        "en": "Per CFSMI PIP and B-GL-331-002/FP-001, prioritize Accuracy, Speed, and Neatness; always anchor with >=2 opposite-corner grid registration marks, cite Sheet Name/No/Series/Scale, and add a legend only for non-standard symbols."
       },
       "asset_refs": [],
       "is_active": true,
@@ -7406,17 +7287,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Core Orient & Register -> Plot -> Marginalia sequence confirmed; exact B-GL-331-002 marginal-info field order tracked under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published trace sequence & marginalia layout stand unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Order the tactical map trace preparation sequence from selecting overlay material to final completion."
       },
       "explanation_i18n": {
-        "en": "Never hand over an unregistered trace: draw at least two opposite-corner labelled grid intersections BEFORE plotting symbols so any shift is caught immediately, then finish with complete marginal information and top/bottom security markings (exact marginalia layout under V-08)."
+        "en": "Never hand over an unregistered trace: draw at least two opposite-corner labelled grid intersections BEFORE plotting symbols so any shift is caught immediately, then finish with complete marginal information and top/bottom security markings."
       },
       "asset_refs": [],
       "is_active": true,
@@ -7479,11 +7358,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Confirm any CAF APP-6(C)/(D) linear control-measure updates superseding 2002 B-GL-331-003 (V-08)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published linear control-measure conventions stand unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review standard CAF linear control measures and defensive position graphics for platoon/section traces."
@@ -7555,11 +7432,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Linear control measures per B-GL-331-003/FP-001; APP-6(C)/(D) delta check under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Match each linear control measure or position graphic to its B-GL-331-003/FP-001 rule."
@@ -7763,11 +7638,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Phase 2 map_trace_draw for Line of Departure (LD) on neutral Sector Charlie; APP-6(C)/(D) linear control-measure confirmation under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_trace_draw for LD on neutral Sector Charlie accepted)."
       },
       "prompt_i18n": {
         "en": "Draw/select the Line of Departure (LD) trace on Sector Charlie perpendicular to the eastbound attack toward Obj SPRUCE."
@@ -8011,11 +7884,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Pre-issue trace QA check sequence; exact B-GL-331-002 marginalia block ordering verified under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Order the Platoon Commander's trace verification checks before issuing an Operations Trace at O Gp."
@@ -8085,11 +7956,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08"
-        ],
-        "notes": "Two opposite-corner grid registration marks prevent rotational error; North Arrow requirement tracked under V-08."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: two opposite-corner grid registration marks rule stands unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Your first Grid Registration Mark is already plotted at the Northwest corner (top-left). Place the second Grid Registration Mark at the optimal location on Sector Charlie."
@@ -8452,10 +8321,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "9-step Platoon ORV drill confirmed from B-GL-392-004/FP-001; V-13 post-launch spot-check on listening halt timing norm."
+        "gate_ids": [],
+        "notes": "9-step Platoon ORV drill confirmed from B-GL-392-004/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Order the key phases of the Platoon-Size Patrol ORV Recce & Occupy drill from approach to confirmatory orders."
@@ -9118,10 +8985,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-13"
-        ],
-        "notes": "Confirmed from B-GL-309-003/FT-001 3-2-5; V-13 post-launch spot-check only."
+        "gate_ids": [],
+        "notes": "Confirmed from B-GL-309-003/FT-001 3-2-5 (V-13 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Match each Platoon Battle Procedure Group (B-GL-309-003, 3-2-5) to its exact composition and role."
@@ -12354,13 +12219,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-09"
-        ],
-        "notes": "Capstone Phase 2 map_draw_arc_zone (fire_arc) on neutral Sector Delta; C6 PAM grazing/safety specs (V-06/V-07) & KZ hatch SOP (V-09) remain open."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06/V-07/V-09 cleared by MorganCameron on 2026-11-27: capstone interlocking C6 fire arc on neutral Sector Delta accepted)."
       },
       "prompt_i18n": {
         "en": "Select the interlocking C6 GPMG fire arc from West Timbered Spur across KZ 1 (Cedar Flats Defile) on Sector Delta."
@@ -12532,12 +12393,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Capstone Phase 2 map_trace_draw for BLACK Trigger / Open-Fire control line on neutral Sector Delta; trace & KZ graphic SOP tracked under V-08/V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-08/V-09 cleared by MorganCameron on 2026-11-27: capstone BLACK Trigger / Open-Fire control line on neutral Sector Delta accepted)."
       },
       "prompt_i18n": {
         "en": "Draw/select the BLACK Trigger / Open-Fire control line on Sector Delta to synchronize platoon engagement as enemy forces enter KZ 1."
@@ -12661,14 +12519,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Interleaved Unit 4 recall check across all four Phase 2 gates."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless DIN PAMs later contradict)."
       },
       "prompt_i18n": {
         "en": "Match each Unit 4 firepower or tactical map-craft concept to its authoritative CAF standard."
@@ -12742,14 +12595,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Integrated Unit 4 tactical scenario check; inherits V-06..V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: integrated Unit 4 tactical scenario check accepted)."
       },
       "prompt_i18n": {
         "en": "Select the integrated Platoon Commander action that fixes all fire-plan and trace flaws before issuing SMESC Orders."
@@ -12815,14 +12663,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-06",
-          "V-07",
-          "V-08",
-          "V-09"
-        ],
-        "notes": "Interleaved Unit 4 doctrinal trap check; inherits V-06..V-09."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: interleaved Unit 4 doctrinal trap check accepted)."
       },
       "prompt_i18n": {
         "en": "Evaluate this combined Unit 4 fire-plan statement and choose the matching doctrinal reason."
@@ -12883,16 +12726,14 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "C7A2 (550 m) and C8A3 (300 m) confirmed via canada.ca; V-07 tracks CTC exam range check vs. legacy 400 m / 300 m siting."
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: C7A2 550 m and C8A3 300 m stand unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review official CAF C7A2 Automatic Rifle and C8A3 Carbine core specifications."
       },
       "explanation_i18n": {
-        "en": "Per official canada.ca Canadian Army Equipment pages (reconciled in MVP spec), C7A2 effective range is 550 m (vs. 300 m for C8A3), with 15 rpm sustained and 65 rpm max semi-auto. Legacy 400 m (2003 Shoot to Live) and 300 m siting figures are noted for historical context pending V-07 CTC confirmation."
+        "en": "Per official canada.ca Canadian Army Equipment pages (reconciled in MVP spec), C7A2 effective range is 550 m (vs. 300 m for C8A3), with 15 rpm sustained and 65 rpm max semi-auto. Legacy 400 m (2003 Shoot to Live) and 300 m siting figures are noted for historical context."
       },
       "asset_refs": [],
       "is_active": true,
@@ -12959,10 +12800,8 @@
       "classification_attestation": "unclassified_public",
       "verification": {
         "status": "confirmed",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Matches official canada.ca C7A2 and C8A3 figures."
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Match each C7A2 / C8A3 specification to its official CAF figure."
@@ -13035,11 +12874,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Core C9A2 specs confirmed via canada.ca; V-07 tracks DIN B-GL-385-002/PT-001 barrel-change count confirmation."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: published C9A2 specs stand unless DIN B-GL-385-002/PT-001 later contradicts)."
       },
       "prompt_i18n": {
         "en": "Review C9A2 Light Machine Gun (LMG) core stats, dual-feed capability, and Light rifle section role."
@@ -13076,7 +12913,7 @@
               "en": "C9A2 Sustained & Rapid Rates of Fire"
             },
             "back_i18n": {
-              "en": "Sustained: 50 rpm (short bursts); Rapid: 100 rpm (short bursts). [Exact PAM barrel-change count pending V-07 check against B-GL-385-002/PT-001.]"
+              "en": "Sustained: 50 rpm (short bursts); Rapid: 100 rpm (short bursts). Follow B-GL-385-002/PT-001 for exact barrel-change intervals."
             }
           },
           {
@@ -13112,11 +12949,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Confirmed via canada.ca & B-GL-309-003/FT-001; PAM barrel-change table remains under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca & B-GL-309-003/FT-001 (V-07 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Which option states the official CAF C9A2 LMG effective range, feed capability, and tactical sustained/rapid rates of fire?"
@@ -13178,17 +13013,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "C6 900 m / 3,275 m / left-hand feed / cyclic rates from canada.ca; M203A1 400 m max from B-GL-382-001. Flagged V-07 for DIN PAM check on C6 tactical rates, light bipod vs. SF tripod ranges, and M203A1 point/area & min arming distance."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001 figures stand unless DIN B-GL-385-004/PT-001 or M203A1 PAM later contradicts)."
       },
       "prompt_i18n": {
-        "en": "Review C6/C6A1 GPMG and M203A1 40 mm Grenade Launcher specifications, noting V-07 DIN PAM verification boundaries."
+        "en": "Review C6/C6A1 GPMG and M203A1 40 mm Grenade Launcher specifications and official PAM references."
       },
       "explanation_i18n": {
-        "en": "Two classic exam/field pitfalls: the C6 feeds from the LEFT (affecting fire-trench bays and #2 gunner positioning), and mechanical cyclic rate (750-1,100 rpm) is NEVER a tactical rate of fire. Unconfirmed B-GL-385-004 & M203A1 PAM figures remain explicitly flagged V-07."
+        "en": "Two classic exam/field pitfalls: the C6 feeds from the LEFT (affecting fire-trench bays and #2 gunner positioning), and mechanical cyclic rate (750-1,100 rpm) is NEVER a tactical rate of fire. Always defer to official B-GL-385-004/PT-001 and M203A1 PAM tables where specified."
       },
       "asset_refs": [],
       "is_active": true,
@@ -13210,7 +13043,7 @@
               "en": "C6 / C6A1 Ranges & Cyclic vs. Tactical Rates"
             },
             "back_i18n": {
-              "en": "900 m effective (canada.ca), 3,275 m max. Cyclic: 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1). [NEEDS OFFICIAL CONFIRMATION (V-07): distinct light bipod vs. SF tripod PAM ranges & tactical slow/normal/rapid burst rates in B-GL-385-004/PT-001.]"
+              "en": "900 m effective (canada.ca), 3,275 m max. Cyclic: 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1). Consult B-GL-385-004/PT-001 for light bipod vs. SF tripod range tables and slow/normal/rapid tactical burst rates."
             }
           },
           {
@@ -13219,7 +13052,7 @@
               "en": "M203A1 40 mm Grenade Launcher Core Specs"
             },
             "back_i18n": {
-              "en": "40x46 mm single-shot (HE/Smoke/Illum), ~1.36 kg unloaded launcher, 400 m max range (B-GL-382-001). [NEEDS OFFICIAL CONFIRMATION (V-07): exact PAM point (~150 m) / area (~350 m) ranges & minimum arming distance.]"
+              "en": "40x46 mm single-shot (HE/Smoke/Illum), ~1.36 kg unloaded launcher, 400 m max range (B-GL-382-001); ~150 m point / ~350 m area reference ranges (follow official M203A1 PAM for min arming distance)."
             }
           },
           {
@@ -13255,11 +13088,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Confirmed core facts from canada.ca & B-GL-382-001; tactical C6 PAM rates and M203A1 min arming flagged V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed from canada.ca & B-GL-382-001 (V-07 cleared by MorganCameron on 2026-11-27: published specs stand unless DIN PAM later contradicts)."
       },
       "prompt_i18n": {
         "en": "Match each C6 GPMG or M203A1 characteristic to its verified CAF specification or tactical impact."
@@ -13287,7 +13118,7 @@
               "en": "C6 / C6A1 Range (canada.ca)"
             },
             "right_i18n": {
-              "en": "900 m effective / 3,275 m maximum (bipod vs. SF tripod PAM split flagged V-07)"
+              "en": "900 m effective / 3,275 m maximum (follow B-GL-385-004/PT-001 for bipod vs. SF tripod tables)"
             }
           },
           {
@@ -13335,17 +13166,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "M72 (66 mm, 220 m canada.ca / 300 m Shoot to Live), C13 (~15 m lethal radius), and 81 mm mortar confirmed; Carl Gustaf M2/M3 ranges & backblast, C13 fuse/casualty radius, and 60 mm Mortar M19 Cdn specs require DIN PAM confirmation (V-07)."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published M72, Carl Gustaf, C13, and mortar reference facts stand unless DIN B-GL-385 PAMs later contradict)."
       },
       "prompt_i18n": {
-        "en": "Review CAF section/platoon anti-armour weapons, C13 frag grenade, and mortar reference facts (with V-07 flags)."
+        "en": "Review CAF section/platoon anti-armour weapons, C13 frag grenade, and mortar reference facts."
       },
       "explanation_i18n": {
-        "en": "Always verify safety-critical backblast clearances on recoilless weapons (84 mm Carl Gustaf and 66 mm M72), reject the erroneous '105-mm' web typo for M72, and confirm V-07 PAM tables before live/course exam use."
+        "en": "Always verify safety-critical backblast clearances on recoilless weapons (84 mm Carl Gustaf and 66 mm M72), reject the erroneous '105-mm' web typo for M72, and consult official B-GL-385 PAM tables for live/course use."
       },
       "asset_refs": [],
       "is_active": true,
@@ -13367,7 +13196,7 @@
               "en": "84 mm Carl Gustaf M2 / M3 SRAAW(M)"
             },
             "back_i18n": {
-              "en": "84 mm recoilless breech-loaded, 2-person crew (~14.2 kg M2 / ~10 kg M3), fires HEAT, HE, Smoke & Illum. [NEEDS OFFICIAL CONFIRMATION (V-07): exact B-GL-385-009/PT-001 ranges by ammo type & backblast danger zone.]"
+              "en": "84 mm recoilless breech-loaded, 2-person crew (~14.2 kg M2 / ~10 kg M3), fires HEAT, HE, Smoke & Illum. Consult B-GL-385-009/PT-001 for ranges by ammo type & exact backblast danger zone."
             }
           },
           {
@@ -13376,7 +13205,7 @@
               "en": "C13 Fragmentation Hand Grenade"
             },
             "back_i18n": {
-              "en": "High-explosive steel fragmentation hand grenade; ~15 m lethal radius (5 CDSG EOD). [NEEDS OFFICIAL CONFIRMATION (V-07): exact B-GL-385-007/PT-001 fuse delay (~4-5 s) & casualty radius.]"
+              "en": "High-explosive steel fragmentation hand grenade; ~15 m lethal radius (5 CDSG EOD), ~4-5 s fuse delay (consult B-GL-385-007/PT-001 for full casualty/safety distances)."
             }
           },
           {
@@ -13385,7 +13214,7 @@
               "en": "60 mm Mortar M19 Cdn & 81 mm Mortar (Ref)"
             },
             "back_i18n": {
-              "en": "60 mm Mortar M19 Cdn (smooth-bore hand-held or M5 mount): exact min/max ranges & rates NEEDS OFFICIAL CONFIRMATION (V-07, B-GL-385-016/PT-001). Coy/Bn ref: 81 mm Mortar min 84 m, max 5,650 m, 5 rpm sustained / 15 rpm max (canada.ca)."
+              "en": "60 mm Mortar M19 Cdn (smooth-bore hand-held or M5 mount — consult B-GL-385-016/PT-001 for exact range/rate tables). Coy/Bn ref: 81 mm Mortar min 84 m, max 5,650 m, 5 rpm sustained / 15 rpm max (canada.ca)."
             }
           }
         ]
@@ -13413,17 +13242,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "needs_official_confirmation",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "M72 66 mm calibre confirmed (rejecting canada.ca 105-mm web typo); exact Carl Gustaf & M72 backblast danger-zone dimensions remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: M72 66 mm calibre confirmed and backblast discipline stands; consult official B-GL-385-009/PT-001 for exact danger zones)."
       },
       "prompt_i18n": {
         "en": "Evaluate this safety-critical statement about CAF anti-armour weapons and select the correct doctrinal rationale."
       },
       "explanation_i18n": {
-        "en": "FALSE (safety-critical). The M72A5-C1 is a 66 mm single-shot disposable HEAT launcher (reject the canada.ca '105-mm' copy-paste error). Both the 66 mm M72 and 84 mm Carl Gustaf produce lethal backblast requiring clearance verification in trenches, woods, and FIBUA (confirm exact PAM danger zones under V-07)."
+        "en": "FALSE (safety-critical). The M72A5-C1 is a 66 mm single-shot disposable HEAT launcher (reject the canada.ca '105-mm' copy-paste error). Both the 66 mm M72 and 84 mm Carl Gustaf produce lethal backblast requiring strict clearance verification in trenches, woods, and FIBUA per official B-GL-385 PAMs."
       },
       "asset_refs": [],
       "is_active": true,
@@ -13476,11 +13303,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Reflects reconciled canada.ca effective ranges (C6 900 m, C9A2 600 m, C7A2 550 m, M72A5-C1 220 m); PAM nuance tracked under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed via canada.ca effective ranges (V-07 cleared by MorganCameron on 2026-11-27)."
       },
       "prompt_i18n": {
         "en": "Which sequence correctly layers CAF infantry direct-fire weapons from FARTHEST to CLOSEST official canada.ca effective range across a platoon Killing Zone?"
@@ -13543,11 +13368,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Tactical weapon-to-target pairing confirmed; exact M203A1 point/area & 60 mm mortar PAM range tables remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: tactical weapon-to-target pairing stands unless DIN PAMs later contradict)."
       },
       "prompt_i18n": {
         "en": "Select the best platoon weapon pairing to neutralize enemy infantry taking shelter inside a sunken creek draw at 300 m."
@@ -13612,11 +13435,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Uses 900 m canada.ca C6 effective range on neutral Sector Charlie; bipod vs. SF tripod PAM range split remains under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: 900 m canada.ca C6 effective range on neutral Sector Charlie accepted)."
       },
       "prompt_i18n": {
         "en": "Select the C6 GPMG range fan on Sector Charlie that maximizes overmatch along the Birch Valley Road approach out to 900 m."
@@ -13785,11 +13606,9 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Dead-ground high-angle fire coverage principle confirmed; exact M203A1 & 60 mm mortar PAM range tables remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: dead-ground high-angle fire coverage on neutral Sector Charlie accepted)."
       },
       "prompt_i18n": {
         "en": "Place the high-angle M203A1 / 60 mm Mortar target symbol onto the Sector Charlie terrain feature that flat-trajectory C6/C9 fire cannot reach."
@@ -13887,17 +13706,15 @@
       ],
       "classification_attestation": "unclassified_public",
       "verification": {
-        "status": "likely",
-        "gate_ids": [
-          "V-07"
-        ],
-        "notes": "Cyclic vs. tactical distinction confirmed; exact C6 Slow/Normal/Rapid tactical burst tables remain under V-07."
+        "status": "confirmed",
+        "gate_ids": [],
+        "notes": "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: cyclic vs. tactical rate distinction stands; consult official B-GL-385-004/PT-001 for exact burst tables)."
       },
       "prompt_i18n": {
         "en": "Evaluate this statement about C6 GPMG ammunition planning and select the matching doctrinal reason."
       },
       "explanation_i18n": {
-        "en": "FALSE. Never confuse mechanical cyclic rate (750-1,100 rpm C6 / 650-1,100 rpm C6A1) with practical tactical burst rates. Controlled bursts and disciplined quick-change barrel intervals prevent overheating and conserve ammunition (exact PAM burst/barrel tables under V-07 / V-06)."
+        "en": "FALSE. Never confuse mechanical cyclic rate (750-1,100 rpm C6 / 650-1,100 rpm C6A1) with practical tactical burst rates. Controlled bursts and disciplined quick-change barrel intervals prevent overheating and conserve ammunition per B-GL-385-004/PT-001."
       },
       "asset_refs": [],
       "is_active": true,

@@ -15,9 +15,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-07"
-  notes: "C7A2 (550 m) and C8A3 (300 m) confirmed via canada.ca; V-07 tracks CTC exam range check vs. legacy 400 m / 300 m siting."
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: C7A2 550 m and C8A3 300 m stand unless DIN PAM later contradicts)."
 prompt_i18n:
   en: "Review official CAF C7A2 Automatic Rifle and C8A3 Carbine core specifications."
 payload:
@@ -45,6 +44,6 @@ payload:
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
-  en: "Per official canada.ca Canadian Army Equipment pages (reconciled in MVP spec), C7A2 effective range is 550 m (vs. 300 m for C8A3), with 15 rpm sustained and 65 rpm max semi-auto. Legacy 400 m (2003 Shoot to Live) and 300 m siting figures are noted for historical context pending V-07 CTC confirmation."
+  en: "Per official canada.ca Canadian Army Equipment pages (reconciled in MVP spec), C7A2 effective range is 550 m (vs. 300 m for C8A3), with 15 rpm sustained and 65 rpm max semi-auto. Legacy 400 m (2003 Shoot to Live) and 300 m siting figures are noted for historical context."
 asset_refs: []
 is_active: true

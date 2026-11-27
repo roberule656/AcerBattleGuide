@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-385-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-06"
-  notes: "Confirm exact PAM terminology under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published MG class-of-fire terminology stands unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "Match each GPMG class of fire to its exact tactical meaning."
 payload:

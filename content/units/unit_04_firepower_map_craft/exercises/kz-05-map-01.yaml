@@ -15,10 +15,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Phase 2 map_draw_arc_zone (killing_zone) on neutral Sector Delta; exact CAF KZ hatch/border SOP vs. APP-6 EA tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone Killing Zone siting on neutral Sector Delta accepted)."
 prompt_i18n:
   en: "Draw/select the Platoon Killing Zone (KZ 1) polygon on Sector Delta along the enemy's canalized main approach."
 payload:

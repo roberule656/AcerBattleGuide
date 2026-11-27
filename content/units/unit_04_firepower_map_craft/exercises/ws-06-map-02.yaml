@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-385-016"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Dead-ground high-angle fire coverage principle confirmed; exact M203A1 & 60 mm mortar PAM range tables remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: dead-ground high-angle fire coverage on neutral Sector Charlie accepted)."
 prompt_i18n:
   en: "Place the high-angle M203A1 / 60 mm Mortar target symbol onto the Sector Charlie terrain feature that flat-trajectory C6/C9 fire cannot reach."
 payload:

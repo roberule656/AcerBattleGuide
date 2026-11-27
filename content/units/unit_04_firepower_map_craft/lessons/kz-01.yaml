@@ -13,7 +13,6 @@ exercise_ids:
   - "kz-01-fc-01"
   - "kz-01-tfw-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Definitions confirmed against B-GL-300-001/FP-001; exact CAF graphic border/hatch SOP for VG & KT tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 (V-09 cleared by MorganCameron on 2026-11-27)."

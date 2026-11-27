@@ -17,7 +17,6 @@ xp_reward: 25
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Confirm exact B-GL-331-002/FP-001 marginal-info block field order, North Arrow requirement alongside grid registration marks, and APP-6(C)/(D) linear control-measure deltas (V-08)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia & linear control-measure rules stand unless DIN PAM later contradicts)."

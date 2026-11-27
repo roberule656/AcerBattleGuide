@@ -6,14 +6,13 @@ srs_profile: "numeric_fact"
 title_i18n:
   en: "Trajectory, Cone of Fire & Beaten Zone"
 doctrine_card_i18n:
-  en: "Cone of Fire: group of slightly differing trajectories formed by rounds fired in a burst (vertical dispersion > horizontal). Beaten Zone: elliptical (cigar-shaped) impact pattern on the ground (~82% dense effective core). Short range = long and narrow beaten zone (flat trajectory); long range = shorter and wider (steeper descent). Uniform downward slope matching trajectory elongates the beaten zone; rising ground or high-to-low across a valley shortens it. [V-06: exact C6 PAM beaten-zone table by range pending DIN B-GL-385-004/PT-001 confirmation.]"
+  en: "Cone of Fire: group of slightly differing trajectories formed by rounds fired in a burst (vertical dispersion > horizontal). Beaten Zone: elliptical (cigar-shaped) impact pattern on the ground (~82% dense effective core). Short range = long and narrow beaten zone (flat trajectory); long range = shorter and wider (steeper descent). Uniform downward slope matching trajectory elongates the beaten zone; rising ground or high-to-low across a valley shortens it. Consult B-GL-385-004/PT-001 for exact range-by-range beaten-zone tables."
 estimated_minutes: 3
 min_accuracy_pct: 90
 exercise_ids:
   - "gm-01-fc-01"
   - "gm-01-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Ballistic principles confirmed; exact B-GL-385-004/PT-001 beaten-zone dimensions by range (reconciling 250 m x 2.5 m @ 600 m PAM vs. 100 m x 1 m @ 500 m aide-memoire) require DIN confirmation (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published curriculum figures stand unless DIN B-GL-385-004/PT-001 later contradicts; notes PAM 250 m x 2.5 m @ 600 m vs. aide-memoire 100 m x 1 m @ 500 m context)."

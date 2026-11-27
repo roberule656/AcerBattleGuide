@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Official CAF definitions confirmed against B-GL-300-001/FP-001 para 752.1b(3); exact CAF VG/KT hatch SOP tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 para 752.1b(3) (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG/KT conventions stand unless DIN SOP later contradicts)."
 prompt_i18n:
   en: "Review official CAF definitions of Vital Ground (VG), Key Terrain (KT), the Relativity Rule, and CAF vs. US terminology."
 payload:
@@ -40,7 +39,7 @@ payload:
       front_i18n:
         en: "Official CAF Lexicon (Do Not Mix US Terms)"
       back_i18n:
-        en: "Use CAF Vital Ground (VG) and Killing Zone (KZ) — NOT US 'Decisive Terrain' or 'Engagement Area (EA)'. [Exact CAF border/hatch SOP tracked under V-09.]"
+        en: "Use CAF Vital Ground (VG) and Killing Zone (KZ) — NOT US 'Decisive Terrain' or 'Engagement Area (EA)'."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:

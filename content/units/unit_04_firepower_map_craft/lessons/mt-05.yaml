@@ -13,7 +13,6 @@ exercise_ids:
   - "mt-05-map-01"
   - "mt-05-tfw-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Uses Phase 2 map_place_symbol for opposite-corner witness registration mark on neutral Sector Charlie; marginalia block details tracked under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_place_symbol witness mark on neutral Sector Charlie accepted)."

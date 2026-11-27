@@ -15,10 +15,9 @@ doctrine_ref_ids:
   - "b-gl-385-016"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Tactical weapon-to-target pairing confirmed; exact M203A1 point/area & 60 mm mortar PAM range tables remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: tactical weapon-to-target pairing stands unless DIN PAMs later contradict)."
 prompt_i18n:
   en: "Select the best platoon weapon pairing to neutralize enemy infantry taking shelter inside a sunken creek draw at 300 m."
 payload:

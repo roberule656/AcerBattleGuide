@@ -13,7 +13,6 @@ exercise_ids:
   - "mt-02-fc-01"
   - "mt-02-mp-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Confirm any CAF APP-6(C)/(D) linear control-measure updates superseding 2002 B-GL-331-003/FP-001 (V-08)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published linear control-measure conventions stand unless DIN PAM later contradicts)."

@@ -16,11 +16,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-    - "V-09"
-  notes: "Capstone Phase 2 map_trace_draw for BLACK Trigger / Open-Fire control line on neutral Sector Delta; trace & KZ graphic SOP tracked under V-08/V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08/V-09 cleared by MorganCameron on 2026-11-27: capstone BLACK Trigger / Open-Fire control line on neutral Sector Delta accepted)."
 prompt_i18n:
   en: "Draw/select the BLACK Trigger / Open-Fire control line on Sector Delta to synchronize platoon engagement as enemy forces enter KZ 1."
 payload:

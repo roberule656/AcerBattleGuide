@@ -14,13 +14,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-    - "V-07"
-    - "V-08"
-    - "V-09"
-  notes: "Interleaved Unit 4 doctrinal trap check; inherits V-06..V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: interleaved Unit 4 doctrinal trap check accepted)."
 prompt_i18n:
   en: "Evaluate this combined Unit 4 fire-plan statement and choose the matching doctrinal reason."
 payload:

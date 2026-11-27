@@ -14,7 +14,6 @@ exercise_ids:
   - "kz-04-map-02"
   - "kz-04-ssd-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Uses Phase 2 map_draw_arc_zone (vital_ground) and map_identify on neutral Sector Delta; VG border/hatch SOP under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_identify on neutral Sector Delta accepted)."

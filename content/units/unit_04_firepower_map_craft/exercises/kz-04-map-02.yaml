@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Key Terrain identification on neutral Sector Delta; CAF KT hatch SOP tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Key Terrain identification on neutral Sector Delta accepted)."
 prompt_i18n:
   en: "Tap the Sector Delta feature that represents Key Terrain (KT) offering concealed observation and fire dominance over the Cedar Flats Defile."
 payload:

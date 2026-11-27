@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-382-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Core ballistic geometry confirmed; exact C6 PAM beaten-zone table by range (reconciling PAM 250 m x 2.5 m @ 600 m vs. Infantry School aide-memoire 100 m x 1 m @ 500 m) pending DIN B-GL-385-004/PT-001 check (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published ballistic geometry stands unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "Review Cone of Fire, Beaten Zone, First/Last Graze & Catch, and slope effects in GPMG theory."
 payload:
@@ -30,7 +29,7 @@ payload:
       front_i18n:
         en: "Beaten Zone & Range Effect"
       back_i18n:
-        en: "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). [Exact C6 PAM table by range flagged V-06.]"
+        en: "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). Consult B-GL-385-004/PT-001 for range tables."
     - card_id: "gm-slope"
       front_i18n:
         en: "Effect of Terrain Slope on the Beaten Zone"
@@ -44,6 +43,6 @@ payload:
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
-  en: "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Exact numeric beaten-zone tables are held under V-06 pending DIN confirmation of B-GL-385-004/PT-001."
+  en: "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Always consult official B-GL-385-004/PT-001 tables for exact range-by-range beaten-zone dimensions."
 asset_refs: []
 is_active: true

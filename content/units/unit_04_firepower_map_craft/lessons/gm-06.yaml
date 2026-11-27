@@ -6,14 +6,13 @@ srs_profile: "tactical_scenario"
 title_i18n:
   en: "GPMG Fire Support Decisions in Attack & Defence"
 doctrine_card_i18n:
-  en: "Walk every fixed line at eye level to discover dead-ground folds, then assign M203A1, 60 mm mortar, artillery, or Claymores to every fold while tying obstacles to canalize targets into the beaten zone. In both attack (lift/shift) and defence (FPF/DF), safety angles and overhead clearances are fratricide-critical — never improvise numbers outside official B-GL-385-004/PT-001 tables (V-06)."
+  en: "Walk every fixed line at eye level to discover dead-ground folds, then assign M203A1, 60 mm mortar, artillery, or Claymores to every fold while tying obstacles to canalize targets into the beaten zone. In both attack (lift/shift) and defence (FPF/DF), safety angles and overhead clearances are fratricide-critical — never improvise numbers outside official B-GL-385-004/PT-001 tables."
 estimated_minutes: 4
 min_accuracy_pct: 80
 exercise_ids:
   - "gm-06-ssd-01"
   - "gm-06-tfw-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Fratricide-critical safety angle & overhead-fire tables held pending DIN B-GL-385-004/PT-001 verification (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: safety-critical discipline rule stands; official B-GL-385-004/PT-001 tables govern exact mil figures)."

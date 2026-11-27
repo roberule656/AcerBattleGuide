@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Confirm exact B-GL-331-002/FP-001 marginal-info block order & North Arrow rule under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against CFSMI PIP & B-GL-331-002/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published marginalia rules stand unless DIN PAM later contradicts)."
 prompt_i18n:
   en: "Match each tactical trace element or principle to its doctrinal requirement."
 payload:
@@ -44,6 +43,6 @@ payload:
 grading_rubric:
   require_exact_all: true
 explanation_i18n:
-  en: "Per CFSMI PIP and B-GL-331-002/FP-001, prioritize Accuracy, Speed, and Neatness; always anchor with >=2 opposite-corner grid registration marks, cite Sheet Name/No/Series/Scale, and add a legend only for non-standard symbols (exact marginalia field order verified under V-08)."
+  en: "Per CFSMI PIP and B-GL-331-002/FP-001, prioritize Accuracy, Speed, and Neatness; always anchor with >=2 opposite-corner grid registration marks, cite Sheet Name/No/Series/Scale, and add a legend only for non-standard symbols."
 asset_refs: []
 is_active: true

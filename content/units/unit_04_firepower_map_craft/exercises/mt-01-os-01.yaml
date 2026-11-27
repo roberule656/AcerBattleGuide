@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-002"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Core Orient & Register -> Plot -> Marginalia sequence confirmed; exact B-GL-331-002 marginal-info field order tracked under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27: published trace sequence & marginalia layout stand unless DIN PAM later contradicts)."
 prompt_i18n:
   en: "Order the tactical map trace preparation sequence from selecting overlay material to final completion."
 payload:
@@ -43,6 +42,6 @@ grading_rubric:
     - "mt_s2_register"
     - "mt_s4_marginalia"
 explanation_i18n:
-  en: "Never hand over an unregistered trace: draw at least two opposite-corner labelled grid intersections BEFORE plotting symbols so any shift is caught immediately, then finish with complete marginal information and top/bottom security markings (exact marginalia layout under V-08)."
+  en: "Never hand over an unregistered trace: draw at least two opposite-corner labelled grid intersections BEFORE plotting symbols so any shift is caught immediately, then finish with complete marginal information and top/bottom security markings."
 asset_refs: []
 is_active: true

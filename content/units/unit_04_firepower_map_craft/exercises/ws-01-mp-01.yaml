@@ -14,9 +14,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-07"
-  notes: "Matches official canada.ca C7A2 and C8A3 figures."
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Match each C7A2 / C8A3 specification to its official CAF figure."
 payload:

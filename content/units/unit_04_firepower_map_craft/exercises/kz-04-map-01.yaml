@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Phase 2 map_draw_arc_zone (vital_ground) on neutral Sector Delta; exact CAF VG border/hatch SOP tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG graphic conventions on neutral Sector Delta stand unless DIN SOP later contradicts)."
 prompt_i18n:
   en: "Designate Vital Ground (VG) on Sector Delta for a platoon tasked to BLOCK a mechanized/dismounted advance from the north."
 payload:
@@ -63,7 +62,7 @@ grading_rubric:
   model_callout_i18n:
     en: "Granite Gorge Bridge passes the decisive VG test: losing control of the sole main crossing renders the platoon's BLOCK mission untenable, whereas off-axis Bare Peak 310 is merely high ground."
 explanation_i18n:
-  en: "Per B-GL-300-001/FP-001 para 752.1b(3), Vital Ground is strictly mission-dependent — never automatically the highest hill. Granite Gorge Bridge is the single decisive feature that must be controlled by fire and observation (exact CAF VG graphic hatch confirmed under V-09)."
+  en: "Per B-GL-300-001/FP-001 para 752.1b(3), Vital Ground is strictly mission-dependent — never automatically the highest hill. Granite Gorge Bridge is the single decisive feature that must be controlled by fire and observation."
 asset_refs:
   - "map_kz_sector_delta"
 is_active: true

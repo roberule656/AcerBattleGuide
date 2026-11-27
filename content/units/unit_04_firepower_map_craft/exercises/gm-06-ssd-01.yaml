@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-06"
-  notes: "Walking fixed line & covering dead ground confirmed; exact C6 PAM fixed-line recording details tracked under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: walking fixed line & covering dead ground stands unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "What action must the Platoon Commander take after walking the C6 fixed line and discovering a 60 m dead-ground fold?"
 payload:

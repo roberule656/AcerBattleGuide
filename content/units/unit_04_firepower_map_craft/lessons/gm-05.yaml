@@ -14,7 +14,6 @@ exercise_ids:
   - "gm-05-map-02"
   - "gm-05-ssd-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Uses Phase 2 map_draw_arc_zone (enfilade_fixed_line) and map_place_symbol on neutral Sector Charlie; numeric grazing/beaten-zone figures remain under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol enfilade siting on neutral Sector Charlie accepted)."

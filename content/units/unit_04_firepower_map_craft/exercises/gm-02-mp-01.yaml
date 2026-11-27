@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-382-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Confirm exact CAF grazing-fire height criterion (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range in B-GL-385-004/PT-001 (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published grazing-fire definitions stand unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "Match each GPMG fire-to-ground term to its doctrinal definition."
 payload:
@@ -25,7 +24,7 @@ payload:
       left_i18n:
         en: "Grazing Fire"
       right_i18n:
-        en: "Centre of cone stays below standing/chest height across a wide zone [1.0 m NATO vs. 1.5 m CAF PAM check: V-06]"
+        en: "Centre of cone stays below standing/chest height across a wide zone (follow B-GL-385-004/PT-001 height criteria)"
     - pair_id: "gm-plunging"
       left_i18n:
         en: "Plunging Fire"

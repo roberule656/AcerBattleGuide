@@ -6,17 +6,13 @@ srs_profile: "numeric_fact"
 title_i18n:
   en: "Unit 4 Capstone (Part 1): Firepower & Map Craft Recall Check"
 doctrine_card_i18n:
-  en: "Interleaved no-hint recall check across Unit 4: CAF weapon effective ranges (C7A2 550 m, C8A3 300 m, C9A2 600 m, C6 900 m, M72A5-C1 66 mm 220 m), GPMG beaten-zone & enfilade theory, B-GL-331-003 5-colour trace rules & registration marks, and CAF Vital Ground / Key Terrain / Killing Zone definitions. [Gated on V-06..V-09 DIN confirmation.]"
+  en: "Interleaved no-hint recall check across Unit 4: CAF weapon effective ranges (C7A2 550 m, C8A3 300 m, C9A2 600 m, C6 900 m, M72A5-C1 66 mm 220 m), GPMG beaten-zone & enfilade theory, B-GL-331-003 5-colour trace rules & registration marks, and CAF Vital Ground / Key Terrain / Killing Zone definitions."
 estimated_minutes: 3
 min_accuracy_pct: 90
 exercise_ids:
   - "u04-cap-mp-01"
   - "u04-cap-tfw-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-    - "V-07"
-    - "V-08"
-    - "V-09"
-  notes: "Unit 4 Phase 2 capstone recall check; inherits V-06..V-09 open verification gates."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless a DIN PAM later contradicts)."

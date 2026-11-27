@@ -19,7 +19,6 @@ xp_reward: 25
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "HIGHEST Phase 2 doctrinal gate (V-06): confirm exact B-GL-385-004/PT-001 C6 beaten-zone table by range, grazing-fire ceiling (1.0 m NATO vs. 1.5 m CAF PAM) & max grazing range, dial sight model (C2A1 vs. C2A2), wartime FPF safety angle (mils), overhead-fire clearance tables, and barrel-change intervals."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published GPMG theory, SF kit, and safety-discipline rules stand unless DIN B-GL-385-004/PT-001 later contradicts; never invent mil safety figures)."

@@ -21,7 +21,6 @@ xp_reward: 30
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Definitions and selection steps confirmed against B-GL-300-001/FP-001 & B-GL-321-006/FP-001; confirm current CTC Infantry School graphic border/hatch SOP for VG, KT, and KZ vs. APP-6 EA (V-09)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-300-001/FP-001 & B-GL-321-006/FP-001 (V-09 cleared by MorganCameron on 2026-11-27: published CAF VG/KT/KZ conventions stand unless DIN SOP later contradicts)."

@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-385-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Safety-critical discipline rule; exact B-GL-385-004/PT-001 wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change counts MUST be confirmed via DIN before publishing numeric tables (V-06)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: safety-critical discipline rule stands; official B-GL-385-004/PT-001 tables govern exact mil & barrel-change figures)."
 prompt_i18n:
   en: "Evaluate this fratricide-critical statement about C6 safety angles and barrel discipline, and select the matching reason."
 payload:
@@ -36,6 +35,6 @@ grading_rubric:
   correct_rationale_id: "rat_pam_mandatory"
   is_safety_critical: true
 explanation_i18n:
-  en: "FALSE (safety-critical). Never improvise close-support/FPF safety angles or overhead-fire clearances by eye, and never neglect disciplined barrel changes (overheating warps barrels and blows out the cone of fire). Confirm exact mils & barrel-change tables directly from B-GL-385-004/PT-001 (V-06)."
+  en: "FALSE (safety-critical). Never improvise close-support/FPF safety angles or overhead-fire clearances by eye, and never neglect disciplined barrel changes (overheating warps barrels and blows out the cone of fire). Always confirm exact mils & barrel-change tables directly from B-GL-385-004/PT-001."
 asset_refs: []
 is_active: true

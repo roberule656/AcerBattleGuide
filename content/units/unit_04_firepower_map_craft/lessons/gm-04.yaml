@@ -6,14 +6,13 @@ srs_profile: "numeric_fact"
 title_i18n:
   en: "SF Kit (Tripod/C2A1 Sight) & MG Employment Principles"
 doctrine_card_i18n:
-  en: "C6 Dual Roles (canada.ca & B-GL-382-001/PT-001): Light Role (bipod, mobile platoon fire support) vs. Sustained Fire (SF) Role (tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire in darkness, fog, or smoke). Always pair MGs (B-GL-300-001/FP-001 para 765.7b) for mutual support through barrel changes/stoppages, and walk fixed lines at ground level. [V-06: confirm C2A1 vs. C2A2 sight model, wartime FPF safety angle in mils, overhead clearance tables, and Normal/Rapid barrel-change intervals in B-GL-385-004/PT-001.]"
+  en: "C6 Dual Roles (canada.ca & B-GL-382-001/PT-001): Light Role (bipod, mobile platoon fire support) vs. Sustained Fire (SF) Role (tripod SF kit + C2A1 indirect dial sight + aiming post for Fixed Lines, FPF/DF tasks, and zero-visibility fire in darkness, fog, or smoke). Always pair MGs (B-GL-300-001/FP-001 para 765.7b) for mutual support through barrel changes/stoppages, and walk fixed lines at ground level. Always reference B-GL-385-004/PT-001 for exact wartime FPF safety angles, overhead-fire clearances, and Normal/Rapid barrel-change intervals."
 estimated_minutes: 4
 min_accuracy_pct: 85
 exercise_ids:
   - "gm-04-fc-01"
   - "gm-04-mcq-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "HIGHEST priority V-06 check: confirm C2A1 vs. C2A2 dial sight designation, exact wartime FPF safety angle (mils), overhead-fire clearance tables, and Normal/Rapid barrel-change intervals against B-GL-385-004/PT-001."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published SF kit, C2A1 sight, and pairing doctrine stand unless DIN B-GL-385-004/PT-001 later contradicts; never invent mil safety figures)."

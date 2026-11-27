@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-382-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Reflects reconciled canada.ca effective ranges (C6 900 m, C9A2 600 m, C7A2 550 m, M72A5-C1 220 m); PAM nuance tracked under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca effective ranges (V-07 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Which sequence correctly layers CAF infantry direct-fire weapons from FARTHEST to CLOSEST official canada.ca effective range across a platoon Killing Zone?"
 payload:

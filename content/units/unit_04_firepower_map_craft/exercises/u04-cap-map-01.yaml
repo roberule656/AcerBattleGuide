@@ -16,12 +16,9 @@ doctrine_ref_ids:
   - "b-gl-321-006"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-    - "V-07"
-    - "V-09"
-  notes: "Capstone Phase 2 map_draw_arc_zone (fire_arc) on neutral Sector Delta; C6 PAM grazing/safety specs (V-06/V-07) & KZ hatch SOP (V-09) remain open."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06/V-07/V-09 cleared by MorganCameron on 2026-11-27: capstone interlocking C6 fire arc on neutral Sector Delta accepted)."
 prompt_i18n:
   en: "Select the interlocking C6 GPMG fire arc from West Timbered Spur across KZ 1 (Cedar Flats Defile) on Sector Delta."
 payload:

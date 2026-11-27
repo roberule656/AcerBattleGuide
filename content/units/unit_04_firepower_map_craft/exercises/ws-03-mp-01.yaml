@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-385-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-07"
-  notes: "Confirmed core facts from canada.ca & B-GL-382-001; tactical C6 PAM rates and M203A1 min arming flagged V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from canada.ca & B-GL-382-001 (V-07 cleared by MorganCameron on 2026-11-27: published specs stand unless DIN PAM later contradicts)."
 prompt_i18n:
   en: "Match each C6 GPMG or M203A1 characteristic to its verified CAF specification or tactical impact."
 payload:
@@ -31,7 +30,7 @@ payload:
       left_i18n:
         en: "C6 / C6A1 Range (canada.ca)"
       right_i18n:
-        en: "900 m effective / 3,275 m maximum (bipod vs. SF tripod PAM split flagged V-07)"
+        en: "900 m effective / 3,275 m maximum (follow B-GL-385-004/PT-001 for bipod vs. SF tripod tables)"
     - pair_id: "c6-cyclic"
       left_i18n:
         en: "750-1,100 rpm (C6) / 650-1,100 rpm (C6A1)"

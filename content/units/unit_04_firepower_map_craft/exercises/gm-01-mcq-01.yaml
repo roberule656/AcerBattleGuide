@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-382-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-  notes: "Directional physics of beaten zone vs. range & slope confirmed; exact CAF PAM table dimensions tracked under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: published beaten-zone physics stand unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "How does increasing range and firing down a uniform slope each affect a GPMG's Beaten Zone?"
 payload:

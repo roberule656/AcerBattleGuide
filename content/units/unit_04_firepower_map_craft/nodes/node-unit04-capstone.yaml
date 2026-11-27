@@ -24,10 +24,6 @@ xp_reward: 40
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-    - "V-07"
-    - "V-08"
-    - "V-09"
-  notes: "Phase 2 capstone gated behind DIN SME confirmation of V-06 (C6 PAM), V-07 (B-GL-385 weapon PAMs), V-08 (B-GL-331-002 trace marginalia), and V-09 (VG/KT/KZ hatch SOP)."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless DIN PAMs later contradict)."

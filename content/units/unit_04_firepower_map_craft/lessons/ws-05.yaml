@@ -13,7 +13,6 @@ exercise_ids:
   - "ws-05-ssd-01"
   - "ws-05-mcq-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Tactical layering principle confirmed; Carl Gustaf & M203A1/60 mm PAM range figures remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published weapon-layering figures stand unless DIN PAMs later contradict)."

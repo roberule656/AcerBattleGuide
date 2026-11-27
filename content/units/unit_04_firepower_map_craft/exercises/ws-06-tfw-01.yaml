@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-385-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Cyclic vs. tactical distinction confirmed; exact C6 Slow/Normal/Rapid tactical burst tables remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: cyclic vs. tactical rate distinction stands; consult official B-GL-385-004/PT-001 for exact burst tables)."
 prompt_i18n:
   en: "Evaluate this statement about C6 GPMG ammunition planning and select the matching doctrinal reason."
 payload:
@@ -37,6 +36,6 @@ grading_rubric:
   correct_rationale_id: "rat_cyclic_not_tactical"
   is_safety_critical: false
 explanation_i18n:
-  en: "FALSE. Never confuse mechanical cyclic rate (750-1,100 rpm C6 / 650-1,100 rpm C6A1) with practical tactical burst rates. Controlled bursts and disciplined quick-change barrel intervals prevent overheating and conserve ammunition (exact PAM burst/barrel tables under V-07 / V-06)."
+  en: "FALSE. Never confuse mechanical cyclic rate (750-1,100 rpm C6 / 650-1,100 rpm C6A1) with practical tactical burst rates. Controlled bursts and disciplined quick-change barrel intervals prevent overheating and conserve ammunition per B-GL-385-004/PT-001."
 asset_refs: []
 is_active: true

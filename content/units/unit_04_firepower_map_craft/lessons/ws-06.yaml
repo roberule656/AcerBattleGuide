@@ -14,7 +14,6 @@ exercise_ids:
   - "ws-06-map-02"
   - "ws-06-tfw-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Uses Phase 2 map_draw_arc_zone and map_place_symbol on neutral plate map_firepower_sector_charlie; C6 bipod/tripod PAM ranges & tactical rates remain under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Charlie accepted)."

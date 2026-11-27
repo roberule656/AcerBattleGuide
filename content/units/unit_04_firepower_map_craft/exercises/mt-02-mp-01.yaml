@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-002"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Linear control measures per B-GL-331-003/FP-001; APP-6(C)/(D) delta check under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Match each linear control measure or position graphic to its B-GL-331-003/FP-001 rule."
 payload:

@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-321-006"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "DF/indirect target coverage of dead ground inside KZ approach confirmed; CAF target graphic conventions checked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: DF/indirect target coverage of dead ground on neutral Sector Delta accepted)."
 prompt_i18n:
   en: "Place the indirect DF / 60 mm Mortar target symbol on Sector Delta to close the dead-ground pocket threatening KZ 1."
 payload:

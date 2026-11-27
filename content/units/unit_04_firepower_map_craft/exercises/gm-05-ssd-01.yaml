@@ -12,10 +12,9 @@ doctrine_ref_ids:
   - "b-gl-385-004"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-06"
-  notes: "Enfilade target-formation relationship confirmed across NATO/ABCA & CAF doctrine; spot-check PAM phrasing under V-06."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06 cleared by MorganCameron on 2026-11-27: enfilade target-formation geometry stands unless DIN B-GL-385-004/PT-001 later contradicts)."
 prompt_i18n:
   en: "Identify which firing geometry achieves Enfilade fire in each enemy formation scenario."
 payload:

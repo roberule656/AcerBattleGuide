@@ -13,9 +13,8 @@ doctrine_ref_ids:
 classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-13"
-  notes: "9-step Platoon ORV drill confirmed from B-GL-392-004/FP-001; V-13 post-launch spot-check on listening halt timing norm."
+  gate_ids: []
+  notes: "9-step Platoon ORV drill confirmed from B-GL-392-004/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Order the key phases of the Platoon-Size Patrol ORV Recce & Occupy drill from approach to confirmatory orders."
 payload:

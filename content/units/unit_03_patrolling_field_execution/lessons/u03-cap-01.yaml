@@ -14,6 +14,5 @@ exercise_ids:
   - "u03-cap-mcq-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-13"
-  notes: "Confirmed against B-GL-392-004/FP-001; V-13 post-launch spot-check only."
+  gate_ids: []
+  notes: "Confirmed against B-GL-392-004/FP-001 (V-13 cleared by MorganCameron on 2026-11-27)."

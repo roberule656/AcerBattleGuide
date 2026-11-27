@@ -14,6 +14,5 @@ exercise_ids:
   - "ws-01-mp-01"
 verification:
   status: "confirmed"
-  gate_ids:
-    - "V-07"
-  notes: "C7A2 (550 m) and C8A3 (300 m) confirmed via canada.ca; V-07 tracks CTC exam range check (550 m vs. legacy 400 m / 300 m siting)."
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: C7A2 550 m and C8A3 300 m stand unless DIN PAM later contradicts)."

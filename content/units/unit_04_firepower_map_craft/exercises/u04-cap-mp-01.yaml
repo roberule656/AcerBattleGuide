@@ -18,13 +18,9 @@ doctrine_ref_ids:
   - "b-gl-300-001"
 classification_attestation: "unclassified_public"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-06"
-    - "V-07"
-    - "V-08"
-    - "V-09"
-  notes: "Interleaved Unit 4 recall check across all four Phase 2 gates."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-06..V-09 cleared by MorganCameron on 2026-11-27: published Unit 4 curriculum figures stand unless DIN PAMs later contradict)."
 prompt_i18n:
   en: "Match each Unit 4 firepower or tactical map-craft concept to its authoritative CAF standard."
 payload:

@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Two opposite-corner grid registration marks prevent rotational error; North Arrow requirement tracked under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: two opposite-corner grid registration marks rule stands unless DIN PAM later contradicts)."
 prompt_i18n:
   en: "Your first Grid Registration Mark is already plotted at the Northwest corner (top-left). Place the second Grid Registration Mark at the optimal location on Sector Charlie."
 payload:

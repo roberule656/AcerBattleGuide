@@ -13,7 +13,6 @@ exercise_ids:
   - "ws-02-fc-01"
   - "ws-02-mcq-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Core specs confirmed via canada.ca; V-07 tracks DIN B-GL-385-002/PT-001 confirmation of exact burst rates & barrel-change intervals."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca (V-07 cleared by MorganCameron on 2026-11-27: published C9A2 specs stand unless DIN B-GL-385-002/PT-001 later contradicts)."

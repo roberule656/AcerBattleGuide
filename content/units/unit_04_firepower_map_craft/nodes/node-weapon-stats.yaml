@@ -22,7 +22,6 @@ xp_reward: 25
 max_mastery_level: 3
 is_deprecated: false
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "C7A2 (550 m), C8A3 (300 m), C9A2 (600 m), C6 (900 m), and M72A5-C1 (66 mm, 220 m) reflect canada.ca; DIN B-GL-385 PAM confirmation pending (V-07) for C6 tactical rates & bipod/tripod split, C9 barrel change, Carl Gustaf ranges/backblast, M203A1 point/area/min arming, C13 fuse/casualty radius, and 60 mm Mortar."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001/B-GL-385 figures stand unless DIN PAMs later contradict; V-14 equipment modernization tracked as future CalVer watch only)."

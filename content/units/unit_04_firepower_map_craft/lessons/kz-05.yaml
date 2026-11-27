@@ -14,7 +14,6 @@ exercise_ids:
   - "kz-05-map-02"
   - "kz-05-tfw-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-09"
-  notes: "Uses Phase 2 map_draw_arc_zone (killing_zone) and map_place_symbol on neutral Sector Delta; CAF KZ graphic hatch SOP tracked under V-09."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-09 cleared by MorganCameron on 2026-11-27: Phase 2 map_draw_arc_zone & map_place_symbol on neutral Sector Delta accepted)."

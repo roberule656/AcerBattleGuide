@@ -1,13 +1,14 @@
-release_id: "2026.11.3-phase2-unit4-firepower-map-craft"
-doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-3 Confirmed + Phase 2 Unit 4 Draft (V-06..V-09 DIN gates flagged)"
-published_at: "2026-11-27T20:00:00Z"
+release_id: "2026.11.4-phase2-unit4-confirmed"
+doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-4 Confirmed (V-01..V-09 & V-13 cleared; V-14 CalVer watch only)"
+published_at: "2026-11-27T20:30:00Z"
 min_app_version: "0.1.0"
 classification_attestation: "unclassified_public"
 changelog_md: |
-  Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — 2026-11-27:
+  Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — Owner Sign-Off Applied (2026-11-27):
   - Added Unit 4 (unit_04_firepower_map_craft) with 5 skill nodes (node-weapon-stats, node-gpmg-theory, node-map-traces, node-killing-zones-vital-ground, node-unit04-capstone), 24 lessons, and 54 exercises.
   - Added 8 official CAF doctrine reference records (B-GL-382-001, B-GL-385-002/004/007/009/016, B-GL-321-006, Canada.ca Equipment & IPB).
   - Added 2 neutral non-sensitive Unit 4 training map plates (map_firepower_sector_charlie, map_kz_sector_delta) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution policy.
   - Extended Phase 2 map exercise schemas (map_place_symbol, map_trace_draw, map_draw_arc_zone) in @acer/content-schema with referential validation and playable stub renderers in @acer/mobile.
-  - Preserved all Phase 2 DIN verification gates: V-06 (B-GL-385-004 C6 PAM), V-07 (B-GL-385 weapon PAMs), V-08 (B-GL-331-002 map-trace marginalia), and V-09 (VG/KT/KZ hatch SOP).
-  - Retained Units 1-3 confirmed baseline (V-01..V-05 cleared; V-13 post-launch spot-check only).
+  - Cleared V-06..V-09 per MorganCameron sign-off (2026-11-27): current published curriculum figures stand unless a DIN PAM later contradicts; citation notes retained without inventing mil figures.
+  - Cleared V-13 post-launch spot-check flags across Units 2-3 (pbp-01, orv-02, Unit 3 capstone).
+  - V-14 confirmed: no curriculum change; CAF equipment modernization remains a future CalVer watch only.

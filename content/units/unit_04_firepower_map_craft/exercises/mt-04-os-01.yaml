@@ -13,10 +13,9 @@ doctrine_ref_ids:
   - "b-gl-331-003"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Pre-issue trace QA check sequence; exact B-GL-331-002 marginalia block ordering verified under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-331-002/FP-001 & B-GL-331-003/FP-001 (V-08 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Order the Platoon Commander's trace verification checks before issuing an Operations Trace at O Gp."
 payload:

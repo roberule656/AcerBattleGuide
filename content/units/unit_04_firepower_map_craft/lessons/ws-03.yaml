@@ -6,14 +6,13 @@ srs_profile: "numeric_fact"
 title_i18n:
   en: "C6 GPMG & M203A1 Grenade Launcher Stats"
 doctrine_card_i18n:
-  en: "C6/C6A1 GPMG (canada.ca): 7.62x51 mm NATO linked, LEFT-hand feed (dictates battle trench design), open bolt, 11.6 kg (C6) / 12.1 kg (C6A1), 900 m effective range (light bipod vs. SF tripod PAM ranges need V-07 check), 3,275 m max, cyclic 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1) — never confuse cyclic with tactical burst rates. M203A1 40x46 mm GL: single-shot HE/Smoke/Illum, ~1.36 kg unloaded, 400 m max (B-GL-382-001); point/area ranges & min arming flagged V-07."
+  en: "C6/C6A1 GPMG (canada.ca): 7.62x51 mm NATO linked, LEFT-hand feed (dictates battle trench design), open bolt, 11.6 kg (C6) / 12.1 kg (C6A1), 900 m effective range (consult B-GL-385-004/PT-001 for bipod vs. SF tripod tables), 3,275 m max, cyclic 750-1,100 rpm (C6) / 650-1,100 rpm (C6A1) — never confuse cyclic with tactical burst rates. M203A1 40x46 mm GL: single-shot HE/Smoke/Illum, ~1.36 kg unloaded, 400 m max (B-GL-382-001; follow PAM point/area ranges & min arming distance)."
 estimated_minutes: 4
 min_accuracy_pct: 90
 exercise_ids:
   - "ws-03-fc-01"
   - "ws-03-mp-01"
 verification:
-  status: "needs_official_confirmation"
-  gate_ids:
-    - "V-07"
-  notes: "Requires DIN PAM confirmation (V-07) for C6 tactical burst rates, light bipod vs. SF tripod ranges, and M203A1 point/area ranges & minimum arming distance."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-07 cleared by MorganCameron on 2026-11-27: published canada.ca & B-GL-382-001 figures stand unless DIN B-GL-385-004/PT-001 or M203A1 PAM later contradicts)."

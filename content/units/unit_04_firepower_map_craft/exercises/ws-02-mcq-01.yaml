@@ -14,10 +14,9 @@ doctrine_ref_ids:
   - "b-gl-385-002"
 classification_attestation: "unclassified_public"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-07"
-  notes: "Confirmed via canada.ca & B-GL-309-003/FT-001; PAM barrel-change table remains under V-07."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed via canada.ca & B-GL-309-003/FT-001 (V-07 cleared by MorganCameron on 2026-11-27)."
 prompt_i18n:
   en: "Which option states the official CAF C9A2 LMG effective range, feed capability, and tactical sustained/rapid rates of fire?"
 payload:

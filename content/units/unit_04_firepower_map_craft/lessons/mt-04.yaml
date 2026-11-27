@@ -14,7 +14,6 @@ exercise_ids:
   - "mt-04-map-02"
   - "mt-04-os-01"
 verification:
-  status: "likely"
-  gate_ids:
-    - "V-08"
-  notes: "Uses Phase 2 map_trace_draw on neutral Sector Charlie; marginal-info checklist order tracked under V-08."
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed (V-08 cleared by MorganCameron on 2026-11-27: Phase 2 map_trace_draw on neutral Sector Charlie accepted)."
