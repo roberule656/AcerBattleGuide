@@ -1,0 +1,41 @@
+exercise_id: "ha-04-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.map_trace_covered_flanking_approach"
+srs_profile: "tactical_scenario"
+exercise_type: "map_trace_draw"
+difficulty: 4
+skill_tags:
+  - "hasty-attacks"
+  - "map-trace-draw"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_hasty_sector_delta (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Draw the covered Stage 1 flanking approach route for 2 and 3 Sections from behind the Fire Base Spur to the West Flank Assault Position."
+payload:
+  map_asset_id: "map_hasty_sector_delta"
+  line_type: "flanking_approach_route"
+  line_label_i18n:
+    en: "Covered Flanking Approach (Stage 1 — West Draw)"
+  mission_directive_i18n:
+    en: "Trace the route for the assaulting sections (led by the open-flank section) moving out of enemy observation behind the Fire Base Spur, up the Covered West Draw, and into the West Flank Fold — completely avoiding the exposed Open Meadow."
+grading_rubric:
+  corridor_waypoints:
+    - { x: 0.54, y: 0.80 }
+    - { x: 0.30, y: 0.74 }
+    - { x: 0.22, y: 0.54 }
+    - { x: 0.24, y: 0.34 }
+    - { x: 0.28, y: 0.24 }
+  buffer_radius: 0.12
+  model_callout_i18n:
+    en: "Routing west behind the spur and up the Covered West Draw preserves surprise and avoids both the enemy's frontal killing ground in the Open Meadow and 1 Section's supporting fire line."
+explanation_i18n:
+  en: "In Platoon Battle Drill 2 Stage 1, use dead ground and covered draws to manoeuvre assaulting sections onto the enemy's flank without unmasking into the open frontal field of fire."
+asset_refs:
+  - "map_hasty_sector_delta"
+is_active: true

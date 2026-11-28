@@ -1,0 +1,36 @@
+exercise_id: "ha-04-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.map_place_90deg_assault_position"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "hasty-attacks"
+  - "map-place-symbol"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_hasty_sector_delta (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Place the Assault Position symbol on Sector Delta for your Platoon Hasty Attack while 1 Section fixes the enemy treeline from the south spur."
+payload:
+  map_asset_id: "map_hasty_sector_delta"
+  symbol_id: "assault_position"
+  symbol_label_i18n:
+    en: "Assault Position (Grenade Range — 90 deg Flank)"
+  mission_directive_i18n:
+    en: "1 Section is suppressing the Enemy Treeline from the Fire Base Spur to the south. Place the Assault Position on covered ground at grenade range off the enemy's open flank, roughly 90 degrees to 1 Section's line of supporting fire."
+grading_rubric:
+  target_center: { x: 0.28, y: 0.24 }
+  tolerance_radius: 0.12
+  model_callout_i18n:
+    en: "The West Flank Fold puts the assaulting sections at grenade range 90 degrees off 1 Section's fire-base line, letting supporting fire stay on the treeline until the last safe moment before lifting/shifting."
+explanation_i18n:
+  en: "Siting the assault position at grenade range on a 90-degree flank to the fire base maximizes fire-support effectiveness and avoids crossing directly across your own fire base's beaten zone (B-GL-309-003 Fig 5-3-1)."
+asset_refs:
+  - "map_hasty_sector_delta"
+is_active: true

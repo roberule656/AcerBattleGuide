@@ -1,0 +1,51 @@
+exercise_id: "da-01-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.stage1_mounting_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Stage 1 (Mounting) preparation steps prior to H-Hour in a Deliberate Attack (B-GL-309-003 Ch 6)."
+payload:
+  items:
+    - id: "mnt_s1_bp"
+      label_i18n:
+        en: "Receive Company/Combat Team orders and execute full 16-Step Battle Procedure prioritizing thorough preparation over speed"
+    - id: "mnt_s2_recce"
+      label_i18n:
+        en: "Conduct detailed commander's recce down to section level (enemy dispositions, DF tasks, obstacles, routes, FUP/LD, fire base, weakness)"
+    - id: "mnt_s3_models"
+      label_i18n:
+        en: "Build terrain models/sketches for SMESC O Gp orders and all-ranks briefings by Company and Platoon Commanders"
+    - id: "mnt_s4_rehearse"
+      label_i18n:
+        en: "Conduct progressive rehearsals (talk-through -> walk-through -> full-speed, including night rehearsals if night attack) & deception"
+    - id: "mnt_s5_mark_fup_ld"
+      label_i18n:
+        en: "Mark and secure routes, Forming Up Place (FUP / Attack Posn), and Line of Departure (LD) ahead of time; deploy guides"
+grading_rubric:
+  correct_order:
+    - "mnt_s1_bp"
+    - "mnt_s2_recce"
+    - "mnt_s3_models"
+    - "mnt_s4_rehearse"
+    - "mnt_s5_mark_fup_ld"
+  critical_step_ids:
+    - "mnt_s2_recce"
+    - "mnt_s4_rehearse"
+    - "mnt_s5_mark_fup_ld"
+explanation_i18n:
+  en: "Stage 1 (Mounting) encompasses all preparation before H-Hour: full 16-Step BP, section-level recce, models & all-ranks briefs, talk/walk/full-speed rehearsals, and securing/marking routes, FUP, and LD with guides."
+asset_refs: []
+is_active: true

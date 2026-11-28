@@ -1,0 +1,39 @@
+exercise_id: "ha-03-mcq-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.platoon_bd2_lead_section_and_flank_angle"
+srs_profile: "procedural_sequence"
+exercise_type: "mcq"
+difficulty: 2
+skill_tags:
+  - "hasty-attacks"
+  - "platoon-battle-drills"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "In Platoon Battle Drill 2 (The Hasty Attack), which element leads Stage 1 (Approach), and what is the ideal flanking angle relative to the line of supporting fire?"
+payload:
+  options:
+    - id: "opt_flank_sect_90"
+      label_i18n:
+        en: "The section on the chosen assault flank leads Stage 1 (-> Pl HQ -> remainder), ideally flanking at 90 degrees to the line of supporting fire."
+    - id: "opt_pl_hq_45"
+      label_i18n:
+        en: "Platoon HQ always leads Stage 1 in front of all rifle sections, ideally attacking frontally at 0 degrees along the fire base line."
+    - id: "opt_contact_sect_180"
+      label_i18n:
+        en: "The contact section breaks contact to lead Stage 1, approaching from 180 degrees straight into the fire base's line of fire."
+    - id: "opt_reserve_only"
+      label_i18n:
+        en: "The Platoon 2IC leads Stage 1 with the weapons detachment while all rifle sections remain in depth."
+grading_rubric:
+  correct_option_id: "opt_flank_sect_90"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-309-003/FT-001 Ch 5 Sec 3, the section on the chosen assault flank leads the Stage 1 Approach (-> Pl HQ -> remainder), taking the open flank at the assault position while approaching ideally at 90 degrees to the fire base's line of supporting fire (maximizing fire-support duration while minimizing fratricide risk)."
+asset_refs: []
+is_active: true

@@ -1,0 +1,39 @@
+exercise_id: "ha-05-tfw-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.common_tactical_gotchas"
+srs_profile: "tactical_scenario"
+exercise_type: "true_false_why"
+difficulty: 3
+skill_tags:
+  - "hasty-attacks"
+  - "safety-critical"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Evaluate this section/platoon attack statement and select the correct CAF doctrinal rationale."
+payload:
+  statement_i18n:
+    en: "To maximize protection during an approach from 300 metres out, a section should immediately drop to buddy-pair Team F&M and begin the approach even before winning the firefight."
+  rationale_options:
+    - id: "rat_win_ff_and_delay_team_fm"
+      label_i18n:
+        en: "NEVER begin the Approach (BD5) before Winning the Fire Fight (BD4), and delay dropping down to Group/Team F&M until enemy fire requires it — overusing Team F&M from long range exhausts troops and stalls momentum."
+    - id: "rat_team_fm_always_best"
+      label_i18n:
+        en: "Buddy-pair Team F&M should always begin at 300+ metres regardless of enemy fire volume."
+    - id: "rat_approach_wins_ff"
+      label_i18n:
+        en: "Moving into the open first forces the enemy to stop firing without needing G.R.I.T. suppression."
+grading_rubric:
+  correct_verdict: false
+  correct_rationale_id: "rat_win_ff_and_delay_team_fm"
+  is_safety_critical: true
+explanation_i18n:
+  en: "FALSE. B-GL-309-003 Ch 5 Sec 2 is explicit: win the firefight FIRST (BD4) before moving on the Approach (BD5), check wind before throwing smoke so you never mask your own fire base, and drop down the F&M ladder (Platoon -> Section -> Group -> Team) only as enemy fire requires so troops retain stamina for the assault."
+asset_refs: []
+is_active: true

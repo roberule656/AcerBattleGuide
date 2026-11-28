@@ -1,0 +1,19 @@
+lesson_id: "ha-04"
+node_id: "node-hasty-attacks"
+order_index: 4
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Contact! 60-Second Platoon Quick Attack Drill"
+doctrine_card_i18n:
+  en: "Apply Platoon Battle Drills 1-3 on synthetic Sector Delta: keep the contact section suppressing as the fire base, route assaulting sections via covered ground onto a 90 deg flanking assault position at grenade range (avoiding exposed frontal meadows), issue Quick Dismounted Attack Battle Orders (Terrain -> Enemy -> Mission -> Execution), and execute Platoon BD3 Consolidation immediately on capture."
+estimated_minutes: 5
+min_accuracy_pct: 85
+exercise_ids:
+  - "ha-04-map-01"
+  - "ha-04-map-02"
+  - "ha-04-ssd-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-309-003/FT-001 Ch 3 (3-2-24) & Ch 5 Sec 3; uses synthetic plate map_hasty_sector_delta."

@@ -1,0 +1,18 @@
+lesson_id: "ha-03"
+node_id: "node-hasty-attacks"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Three Dismounted Platoon Offensive Battle Drills"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 5 Sec 3): Platoon BD1 (Reaction to Section Under Effective Enemy Fire: Pl Comd moves forward & sends Contact Report while Pl 2IC brings rear sections forward out of the fight & summons Sect Comds; Pl Comd chooses section alone / section + support / platoon attack) -> Platoon BD2 (The Hasty Attack: Stage 1 Approach led by section on chosen assault flank -> Pl HQ -> remainder; Stage 2 Assault with fire base boosting rate then shifting across front while reserve section trails 1 bound back to mop up/handle PWs & WIA) -> Platoon BD3 (Consolidation: recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP; Pl 2IC runs CCP/PW point & work party)."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "ha-03-os-01"
+  - "ha-03-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 5 Sec 3."

@@ -1,0 +1,47 @@
+exercise_id: "da-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.control_measures_fup_ld_loe_firebase"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 2
+skill_tags:
+  - "deliberate-attacks"
+  - "control-measures"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-331-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Match each Deliberate Attack control measure to its exact tactical purpose."
+payload:
+  pairs:
+    - pair_id: "cm_fup"
+      left_i18n:
+        en: "Forming Up Place (FUP / Attack Position)"
+      right_i18n:
+        en: "Concealed, secured final deployment area short of the LD where assault sections shake into formation — dwell time kept to an absolute minimum"
+    - pair_id: "cm_ld_hhour"
+      left_i18n:
+        en: "Line of Departure (LD) & H-Hour"
+      right_i18n:
+        en: "Clearly identifiable terrain line crossed at H-Hour marking the start of Stage 2 (Assault) and coordinating timing across assaulting elements"
+    - pair_id: "cm_fb"
+      left_i18n:
+        en: "Fire Base & Fixed Lines"
+      right_i18n:
+        en: "Suppresses objective during approach/breach, aids night navigation on flanks, and lifts/shifts to depth on pre-arranged redundant signals"
+    - pair_id: "cm_loe"
+      left_i18n:
+        en: "Limit of Exploitation (LOE)"
+      right_i18n:
+        en: "Far-side control line beyond which assaulting forces must NOT advance without orders, preventing fratricide and overextension into friendly indirect fire"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Clear control measures — FUP, LD/H-Hour, Fire Base/Fixed Lines, and LOE — synchronize movement and supporting fires during a Deliberate Attack (B-GL-309-003 Ch 6)."
+asset_refs: []
+is_active: true

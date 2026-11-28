@@ -1,0 +1,18 @@
+lesson_id: "da-03"
+node_id: "node-deliberate-attacks"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "Break-In, Fighting Through & Trench Clearing"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (6-2-1 & 6-2-4): Stage 2 Assault starts at H-Hour crossing the LD via marked routes, breaching obstacles under covering fire as fire support maximizes suppression and lifts/shifts to depth on signal. At Break-In, capture enough trench to get the ENTIRE platoon below ground first, then fight outward/depth while the reserve section trails one tactical bound behind to mop up, handle PWs/casualties, or pass through to depth. Six mandatory Night Deliberate Attack rules: limited objectives, NEVER pass one assault group through another, avoid converging on enemy muzzle flashes, avoid grenades exploding above ground level, positive ID before firing, and plan first-light search & daylight resiting."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "da-03-os-01"
+  - "da-03-mcq-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 6 Sec 2 (6-2-1 & 6-2-4)."

@@ -1,0 +1,41 @@
+exercise_id: "def-05-map-02"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.map_draw_platoon_killing_zone"
+srs_profile: "tactical_scenario"
+exercise_type: "map_draw_arc_zone"
+difficulty: 4
+skill_tags:
+  - "the-defensive"
+  - "map-draw-arc-zone"
+doctrine_ref_ids:
+  - "b-gl-300-001"
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Draw the Platoon Killing Zone (KZ) polygon on Sector Echo where natural canalizing terrain, wire obstacles, and interlocking fires converge."
+payload:
+  map_asset_id: "map_ops_sector_echo"
+  zone_kind: "killing_zone"
+  zone_label_i18n:
+    en: "KZ 1 — Spruce Valley Floor"
+  mission_directive_i18n:
+    en: "Outline the Platoon Killing Zone (KZ 1) in the canalized Spruce Valley Floor forward of Ridge 240 (Vital Ground) and west of the East Wooded Knoll C6 position, where wire obstacles and converging section/C6 fires fix and destroy the attacking enemy."
+grading_rubric:
+  target_polygon:
+    - { x: 0.36, y: 0.42 }
+    - { x: 0.64, y: 0.42 }
+    - { x: 0.64, y: 0.58 }
+    - { x: 0.36, y: 0.58 }
+  min_iou: 0.55
+  model_callout_i18n:
+    en: "KZ 1 sits in the canalized Spruce Valley Floor — covered by interlocking fires from Ridge 240 sections and enfilading C6 fire from the East Wooded Knoll, reinforced with wire placed outside grenade-throwing range."
+explanation_i18n:
+  en: "Per B-GL-300-001/FP-001 para 765.6, a CAF Killing Zone (KZ — never US 'Engagement Area') exploits canalizing terrain reinforced by obstacles so the defender can fix and destroy concentrated enemy forces under interlocking fires."
+asset_refs:
+  - "map_ops_sector_echo"
+is_active: true

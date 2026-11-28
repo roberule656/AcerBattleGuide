@@ -1,0 +1,45 @@
+exercise_id: "da-04-os-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.stage3_consolidation_sequence"
+srs_profile: "procedural_sequence"
+exercise_type: "order_sequence"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "procedure-sequence"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "Order Stage 3 (Consolidation / Platoon Battle Drill 3) actions upon capturing a deliberate attack objective."
+payload:
+  items:
+    - id: "con_s1_face_recall"
+      label_i18n:
+        en: "Face most likely enemy counter-attack (CATK) axis, immediately recall Fire Base forward, and establish central Pl HQ"
+    - id: "con_s2_sitrep_arcs"
+      label_i18n:
+        en: "Send SITREP ('POSITION CAPTURED CONSOLIDATING'), confirm section siting/interlocking arcs & site C6/84mm on CATK approaches, post OP on CATK route"
+    - id: "con_s3_battle_admin"
+      label_i18n:
+        en: "Pl 2IC + Sect 2ICs + 1 soldier/section work party run Battle Admin (CCP/PW point, ammo/cas state to CSM, redistribute ammo, evacuate WIA/PWs, search enemy dead)"
+    - id: "con_s4_defeat_catk"
+      label_i18n:
+        en: "Prepare for & defeat enemy counter-attack (after night attack: search area carefully at first light & adjust to daylight layout) OR execute Exploitation ONLY if ordered by higher"
+grading_rubric:
+  correct_order:
+    - "con_s1_face_recall"
+    - "con_s2_sitrep_arcs"
+    - "con_s3_battle_admin"
+    - "con_s4_defeat_catk"
+  critical_step_ids:
+    - "con_s1_face_recall"
+    - "con_s2_sitrep_arcs"
+explanation_i18n:
+  en: "Consolidation is when a newly captured platoon is most vulnerable to counter-attack: face the CATK axis, recall the fire base, establish central Pl HQ, send 'POSITION CAPTURED CONSOLIDATING', confirm arcs/CATK OP, and delegate Battle Admin to Pl 2IC."
+asset_refs: []
+is_active: true

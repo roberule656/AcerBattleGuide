@@ -1,0 +1,43 @@
+exercise_id: "def-06-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.crisis_jamming_fog_and_counter_penetration"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 4
+skill_tags:
+  - "the-defensive"
+  - "counter-penetration"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "b-gl-300-001"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "At dawn in thick fog, enemy probes your right flank while jamming jams your platoon VHF net and indirect fire falls on 2 Section. What is your immediate doctrinal response?"
+payload:
+  vignette_i18n:
+    en: "Visibility has dropped below 40 metres in fog. VHF radio is jammed. Your right-flank OP reports dismounted enemy cutting wire on the right approach while 2 Section is pinned under mortar fire."
+  time_limit_sec: 45
+  options:
+    - id: "opt_nonradio_fpf_df_secondary"
+      label_i18n:
+        en: "Switch immediately to pre-laid non-radio comms (line/field phone/runner), trigger the C6 Fixed Line / FPF and pre-planned DF task on the wire breach, and order the depth section onto its pre-sited secondary arcs to contain any penetration."
+    - id: "opt_shout_over_jamming"
+      label_i18n:
+        en: "Keep repeating unencrypted orders at maximum radio power until the jamming stops, holding all C6 fire until fog clears."
+    - id: "opt_abandon_trenches"
+      label_i18n:
+        en: "Order 2 Section out of their OHP trenches into the open during the mortar barrage to counter-charge blind into the fog."
+    - id: "opt_strip_weapons"
+      label_i18n:
+        en: "Wait for morning Stand-To to end before engaging so routine timings stay intact."
+grading_rubric:
+  correct_option_id: "opt_nonradio_fpf_df_secondary"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Defensive preparation pays off in crisis: non-radio comms (Priority of Work 10), tripod-laid C6 Fixed Lines/FPF for zero-visibility fire, pre-registered DF targets, and pre-sited secondary arcs defeat probes in fog even under EW jamming."
+asset_refs: []
+is_active: true

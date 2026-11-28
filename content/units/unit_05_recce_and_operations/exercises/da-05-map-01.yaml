@@ -1,0 +1,36 @@
+exercise_id: "da-05-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "deliberate.map_place_concealed_fup"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "deliberate-attacks"
+  - "map-place-symbol"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_ops_sector_echo (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Place the Forming Up Place (FUP / Attack Position) symbol on Sector Echo for a Platoon Deliberate Attack on Obj SPRUCE (Ridge 240)."
+payload:
+  map_asset_id: "map_ops_sector_echo"
+  symbol_id: "fup_attack_position"
+  symbol_label_i18n:
+    en: "Forming Up Place (FUP / Attack Posn)"
+  mission_directive_i18n:
+    en: "Your platoon is assaulting Obj SPRUCE (Ridge 240) from the south, crossing Alder Creek (LD) at H-Hour. Place the FUP on concealed, defiladed ground short of the LD with covered access to your western break-in flank."
+grading_rubric:
+  target_center: { x: 0.30, y: 0.80 }
+  tolerance_radius: 0.12
+  model_callout_i18n:
+    en: "The South Woodline Defilade provides concealment from Obj SPRUCE observation right behind the western end of Alder Creek (LD), allowing assaulting sections to shake out briefly and cross the LD immediately at H-Hour."
+explanation_i18n:
+  en: "A well-sited FUP lies on concealed, covered ground immediately short of the LD, marked and secured in advance by guides so the platoon minimizes dwell time before crossing the LD at H-Hour (B-GL-309-003 Ch 6)."
+asset_refs:
+  - "map_ops_sector_echo"
+is_active: true

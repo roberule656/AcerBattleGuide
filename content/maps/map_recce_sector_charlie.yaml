@@ -1,0 +1,46 @@
+# P-04 Map Sourcing Policy (Locked 2026-11-27):
+# Production raster topo plates will be exported from T.REX Map Server (https://maps.trex-arms.com/)
+# using neutral non-sensitive public terrain (NEVER real CAF bases or restricted training areas),
+# converted to WebP (<500 KB) with T.REX Map Server & underlying public-domain/open-source margin credits preserved.
+# This interactive vector baseline remains active until T.REX Map Server raster plates are imported.
+map_asset_id: "map_recce_sector_charlie"
+pack_id: "pack_unit_05"
+render_mode: "interactive_vector"
+base_image_path: "synthetic://sector-charlie-recce-plate-v1"
+width_px: 1000
+height_px: 700
+scale_m_per_px: 1.0
+synthetic_terrain_attestation: true
+grid_metadata:
+  scale_label: "1:25,000 (Synthetic Recce Training Plate — P-04 T.REX Map Server Target)"
+  north_deg: 0
+  simulated_grid_prefix: "SIM 18T"
+  source_attribution: "Synthetic vector baseline; production neutral-terrain raster export via T.REX Map Server (https://maps.trex-arms.com/) preserving public-domain/open-source margin credits."
+default_layers:
+  contours: true
+  grid: true
+  features:
+    - id: "feat_obj_birch"
+      label: "Obj BIRCH (Suspected Enemy OP)"
+      kind: "objective"
+      center: { x: 0.50, y: 0.28 }
+    - id: "feat_far_stream_loa"
+      label: "Birch Creek (Far-Side LOA)"
+      kind: "water"
+      center: { x: 0.50, y: 0.12 }
+    - id: "feat_vp_knoll"
+      label: "Concealed Wooded Knoll (Off Skyline — VP)"
+      kind: "woodline"
+      center: { x: 0.36, y: 0.48 }
+    - id: "feat_bare_crest"
+      label: "Bare Crest 220 (Exposed Skyline)"
+      kind: "ridge"
+      center: { x: 0.68, y: 0.44 }
+    - id: "feat_rel_p_saddle"
+      label: "Covered Saddle (Release Point / Rel P)"
+      kind: "woodline"
+      center: { x: 0.50, y: 0.66 }
+    - id: "feat_orv_south_draw"
+      label: "South Draw (Patrol ORV)"
+      kind: "woodline"
+      center: { x: 0.50, y: 0.86 }

@@ -1,0 +1,43 @@
+exercise_id: "ha-04-ssd-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "hasty.quick_battle_orders_and_p3_consolidation"
+srs_profile: "tactical_scenario"
+exercise_type: "short_scenario_drill"
+difficulty: 3
+skill_tags:
+  - "hasty-attacks"
+  - "quick-battle-orders"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+  - "acp-125-g"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+prompt_i18n:
+  en: "1 Section is in contact with an enemy fire team on the treeline. Under a 45-second clock, what is the correct Platoon Commander sequence?"
+payload:
+  vignette_i18n:
+    en: "1 Section has won the firefight from the Fire Base Spur; Pl 2IC has brought 2 & 3 Sections and their commanders forward out of the fight. You confirm a weak enemy position suitable for a Platoon Hasty Attack."
+  time_limit_sec: 45
+  options:
+    - id: "opt_contact_qbo_p3"
+      label_i18n:
+        en: "Send Contact Report & outline plan/support request to OC, issue Quick Battle Orders to the travelling O Gp (Terrain -> Enemy -> Mission -> Execution), execute flanking assault, then trigger Platoon BD3 Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING')."
+    - id: "opt_full_smesc_rehearse"
+      label_i18n:
+        en: "Withdraw 1 Section, build a terrain model, issue full written SMESC Orders, and run a 40-minute walk-through rehearsal."
+    - id: "opt_frontal_charge"
+      label_i18n:
+        en: "Order 2 & 3 Sections to charge straight across the open meadow while 1 Section ceases fire to reload."
+    - id: "opt_leave_firebase"
+      label_i18n:
+        en: "Assault the treeline and leave 1 Section indefinitely at the old Fire Base Spur after capture while Pl Comd personally searches enemy dead."
+grading_rubric:
+  correct_option_id: "opt_contact_qbo_p3"
+  is_safety_critical: true
+explanation_i18n:
+  en: "Per B-GL-309-003 (3-2-24 & Ch 5 Sec 3), report to the OC, deliver Quick Dismounted Attack Battle Orders (Terrain -> Enemy -> Mission -> Execution) to the travelling O Gp, execute BD2, and immediately execute BD3 Consolidation (recall fire base, central Pl HQ, SITREP 'POSITION CAPTURED CONSOLIDATING', delegate battle admin to Pl 2IC)."
+asset_refs: []
+is_active: true

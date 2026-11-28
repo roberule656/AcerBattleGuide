@@ -1,0 +1,18 @@
+lesson_id: "rec-03"
+node_id: "node-recce"
+order_index: 3
+mode: "memorize"
+srs_profile: "procedural_sequence"
+title_i18n:
+  en: "S.A.L.U.T.E. Reporting & Anti-Compromise Discipline"
+doctrine_card_i18n:
+  en: "Per B-GL-392-004/FP-001 (p. 153-154): Record observations using S.A.L.U.T.E. (Size, Activity, Location, Unit, Time, Equipment) plus a sketch and assault/fire-base positions if tasked. Between Rel P and VP use silent hand signals (or quiet verbal exchange at night) — radio codewords and light recognition signals are NOT advisable close to the enemy. Always return to Rel P from the rear under cover, withdraw VP security, and conduct a quick debrief at Rel P/ORV before departing so multiple soldiers carry the intelligence if separated."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "rec-03-mp-01"
+  - "rec-03-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-392-004/FP-001 Ch 5 p. 153-154."

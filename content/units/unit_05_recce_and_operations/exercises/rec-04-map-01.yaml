@@ -1,0 +1,36 @@
+exercise_id: "rec-04-map-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "recce.map_place_concealed_vp"
+srs_profile: "tactical_scenario"
+exercise_type: "map_place_symbol"
+difficulty: 3
+skill_tags:
+  - "recce-planning-conduct"
+  - "map-place-symbol"
+doctrine_ref_ids:
+  - "b-gl-392-004"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Synthetic training plate map_recce_sector_charlie (P-04 T.REX Map Server neutral terrain target)."
+prompt_i18n:
+  en: "Place the Vantage Point (VP) symbol on Sector Charlie to maintain concealed eyes-on Obj BIRCH."
+payload:
+  map_asset_id: "map_recce_sector_charlie"
+  symbol_id: "vp_observation_post"
+  symbol_label_i18n:
+    en: "Vantage Point (VP / Security A)"
+  mission_directive_i18n:
+    en: "Your 8-man Point Recce patrol has secured the South Draw ORV and covered Rel P Saddle. Place the VP where Security A has clear observation of Obj BIRCH without skylining on Bare Crest 220."
+grading_rubric:
+  target_center: { x: 0.36, y: 0.48 }
+  tolerance_radius: 0.12
+  model_callout_i18n:
+    en: "Place the VP on the Concealed Wooded Knoll (off the skyline, west-southwest of Obj BIRCH) so Security A maintains continuous eyes-on while remaining visually separated from the Rel P launch point."
+explanation_i18n:
+  en: "A good VP provides unobstructed observation of the objective from concealed ground off the skyline, separated from the Rel P so the main recce loop never compromises the VP observer (B-GL-392-004 Ch 5)."
+asset_refs:
+  - "map_recce_sector_charlie"
+is_active: true

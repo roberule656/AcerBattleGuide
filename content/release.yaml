@@ -1,14 +1,13 @@
-release_id: "2026.11.4-phase2-unit4-confirmed"
-doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-4 Confirmed (V-01..V-09 & V-13 cleared; V-14 CalVer watch only)"
-published_at: "2026-11-27T20:30:00Z"
+release_id: "2026.11.5-phase2-units-4-5-confirmed"
+doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-5 Confirmed (V-01..V-13 cleared; V-14 CalVer watch only)"
+published_at: "2026-11-27T20:40:00Z"
 min_app_version: "0.1.0"
 classification_attestation: "unclassified_public"
 changelog_md: |
-  Phase 2 Unit 4 (Firepower & Tactical Map Craft) Curriculum Release — Owner Sign-Off Applied (2026-11-27):
-  - Added Unit 4 (unit_04_firepower_map_craft) with 5 skill nodes (node-weapon-stats, node-gpmg-theory, node-map-traces, node-killing-zones-vital-ground, node-unit04-capstone), 24 lessons, and 54 exercises.
-  - Added 8 official CAF doctrine reference records (B-GL-382-001, B-GL-385-002/004/007/009/016, B-GL-321-006, Canada.ca Equipment & IPB).
-  - Added 2 neutral non-sensitive Unit 4 training map plates (map_firepower_sector_charlie, map_kz_sector_delta) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution policy.
-  - Extended Phase 2 map exercise schemas (map_place_symbol, map_trace_draw, map_draw_arc_zone) in @acer/content-schema with referential validation and playable stub renderers in @acer/mobile.
-  - Cleared V-06..V-09 per MorganCameron sign-off (2026-11-27): current published curriculum figures stand unless a DIN PAM later contradicts; citation notes retained without inventing mil figures.
-  - Cleared V-13 post-launch spot-check flags across Units 2-3 (pbp-01, orv-02, Unit 3 capstone).
-  - V-14 confirmed: no curriculum change; CAF equipment modernization remains a future CalVer watch only.
+  Phase 2 Units 4-5 Full Curriculum Release — Owner Sign-Off Applied (2026-11-27):
+  - Stacked Unit 5 (unit_05_recce_and_operations) cleanly onto Unit 4 (unit_04_firepower_map_craft) with temporary Unit 4 DAG stubs removed.
+  - Unit 5 adds 5 skill nodes (node-recce, node-hasty-attacks, node-the-defensive, node-deliberate-attacks, node-unit05-capstone), 24 lessons, 52 exercises, and 3 neutral non-sensitive map plates (map_recce_sector_charlie, map_hasty_sector_delta, map_ops_sector_echo) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution.
+  - Cleared V-06..V-11 per MorganCameron sign-off (2026-11-27): published curriculum figures stand unless a DIN PAM later contradicts; no mil figures invented.
+  - V-10 locked: Section Battle Drill 2 teaches exact CAF sequence Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (updated ha-01, ha-01-os-01, u05-cap-01; DDCOSF-without-Double-Tap excluded).
+  - V-12 locked: Dismounted infantry reconnaissance teaches Point, Area, and Route only; Zone Recce excluded as out of scope.
+  - V-13 cleared across Units 2-3 (pbp-01, orv-02, Unit 3 capstone); V-14 remains a future CalVer watch only.

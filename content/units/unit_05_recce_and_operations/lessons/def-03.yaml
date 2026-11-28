@@ -1,0 +1,18 @@
+lesson_id: "def-03"
+node_id: "node-the-defensive"
+order_index: 3
+mode: "memorize"
+srs_profile: "visual_symbol"
+title_i18n:
+  en: "Arcs of Fire, Fixed Lines & Range Cards"
+doctrine_card_i18n:
+  en: "Per B-GL-309-003/FT-001 (Ch 7 Sec 2): Always verify every weapon's line of fire with your eye at ground level before split-locking trenches. Assign Stand-to positions (weapons pointing centre of arc), Primary and Secondary arcs converging on the Killing Zone (KZ), and C6 Fixed Lines / FPF tasks. Consolidate individual trench Range Cards into Section and Platoon fire plans. Standard dimensions: Section = 4 trenches ~10 m apart; ~150-200 m between sections; Platoon in open country up to ~300 m frontage x ~100 m depth."
+estimated_minutes: 3
+min_accuracy_pct: 90
+exercise_ids:
+  - "def-03-fc-01"
+  - "def-03-mp-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed directly from B-GL-309-003/FT-001 Ch 7 Sec 2."

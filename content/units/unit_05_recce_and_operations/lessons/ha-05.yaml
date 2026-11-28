@@ -1,0 +1,18 @@
+lesson_id: "ha-05"
+node_id: "node-hasty-attacks"
+order_index: 5
+mode: "apply"
+srs_profile: "tactical_scenario"
+title_i18n:
+  en: "Overmatch Recognition: When NOT to Go Hasty"
+doctrine_card_i18n:
+  en: "Speed cannot overcome a well-prepared, dug-in enemy with interlocking machine guns and obstacles. When contact reveals overmatch beyond platoon hasty capability, avoid a piecemeal attack — fix/suppress from cover, report accurate enemy dispositions to the OC, and set conditions for a coordinated Deliberate Attack (B-GL-300-001 para 722.3b)."
+estimated_minutes: 4
+min_accuracy_pct: 80
+exercise_ids:
+  - "ha-05-ssd-01"
+  - "ha-05-tfw-01"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed from B-GL-300-001/FP-001 para 722.3 & B-GL-309-003/FT-001 Ch 5-6."

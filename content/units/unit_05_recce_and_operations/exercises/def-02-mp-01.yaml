@@ -1,0 +1,52 @@
+exercise_id: "def-02-mp-01"
+content_version: 1
+change_severity: "typo"
+concept_key: "defensive.six_battle_trench_stages_reconciled"
+srs_profile: "procedural_sequence"
+exercise_type: "match_pairs"
+difficulty: 3
+skill_tags:
+  - "the-defensive"
+  - "battle-trenches"
+doctrine_ref_ids:
+  - "b-gl-309-003"
+classification_attestation: "unclassified_public"
+verification:
+  status: "confirmed"
+  gate_ids: []
+  notes: "Confirmed against B-GL-309-003/FT-001 Ch 7 Annex A (V-11 cleared by MorganCameron on 2026-11-27: reconciled Stages 4-6 & dimensions stand unless DIN PAM later contradicts)."
+prompt_i18n:
+  en: "Match each Battle Trench stage (B-GL-309-003 Ch 7 Annex A — MVP reconciled) to its exact protective specification."
+payload:
+  pairs:
+    - pair_id: "stg_1_2"
+      left_i18n:
+        en: "Stages 1 & 2 — Shell Scrape -> Fire Trench"
+      right_i18n:
+        en: "Stage 1: 2.0 m x 0.75 m prone depth -> Stage 2: 1.6 m x 0.75 m x 1.4 m deep (or armpit depth)"
+    - pair_id: "stg_3"
+      left_i18n:
+        en: "Stage 3 — Revet Fire Trench + Elbow Rest"
+      right_i18n:
+        en: "Revetment walls plus elbow rest 0.25 m deep x 0.45 m wide"
+    - pair_id: "stg_4_ohp"
+      left_i18n:
+        en: "Stage 4 — Shelter Bay + OHP (Overhead Protection)"
+      right_i18n:
+        en: "2.4 m x 1.2 m deep revetted structural shelter with min 0.3 m (desirable 0.5 m) packed soil against fragments"
+    - pair_id: "stg_5_ohc"
+      left_i18n:
+        en: "Stage 5 — OHC (Overhead Cover)"
+      right_i18n:
+        en: "Light removable concealment, weather, and chemical-droplet shield (NOT structural fragment protection)"
+    - pair_id: "stg_6_imp"
+      left_i18n:
+        en: "Stage 6 — Improvements"
+      right_i18n:
+        en: "Ammo bays, 45 deg grenade sump (0.5 m deep x 0.3 m dia), drainage sump (min 0.3 m cube), crawl trenches"
+grading_rubric:
+  require_exact_all: true
+explanation_i18n:
+  en: "Never invert OHP and OHC: per B-GL-309-003/FT-001 Ch 7 Annex A, Stage 4 is Shelter Bay + OHP (0.3-0.5 m packed soil against artillery/mortar fragments), Stage 5 is OHC (light removable concealment/weather/chemical shield), and Stage 6 is Improvements (45 deg grenade sump, drainage sump, ammo bays, crawl trenches)."
+asset_refs: []
+is_active: true
