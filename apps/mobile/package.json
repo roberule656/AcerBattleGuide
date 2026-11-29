@@ -10,7 +10,7 @@
     "web": "expo start --web",
     "export:web": "expo export --platform web",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test src/srs/__tests__/fsrsEngine.test.ts"
+    "test": "tsx --test src/srs/__tests__/fsrsEngine.test.ts src/db/__tests__/databaseCore.test.ts"
   },
   "dependencies": {
     "@acer/content-schema": "*",
