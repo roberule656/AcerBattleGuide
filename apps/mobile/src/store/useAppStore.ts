@@ -18,19 +18,19 @@ interface AppStoreState {
   tacticalMinimalMode: boolean;
   fieldModeOffline: boolean;
   bootstrap: () => Promise<void>;
-  refreshSnapshot: () => void;
+  refreshSnapshot: () => Promise<void>;
   setThemeMode: (mode: ThemeMode) => void;
   toggleTacticalMinimalMode: () => void;
   toggleFieldModeOffline: () => void;
-  updateDailyGoal: (xpGoal: 15 | 30 | 50) => void;
-  toggleFieldPause: (days?: number) => void;
+  updateDailyGoal: (xpGoal: 15 | 30 | 50) => Promise<void>;
+  toggleFieldPause: (days?: number) => Promise<void>;
   completeSession: (params: {
     lessonId: string;
     nodeId: string;
     startedAtIso: string;
     results: ExerciseAttemptRecord[];
     isReviewSession?: boolean;
-  }) => { xpEarned: number; scorePct: number };
+  }) => Promise<{ xpEarned: number; scorePct: number }>;
 }
 
 export const useAppStore = create<AppStoreState>((set) => ({
@@ -44,7 +44,7 @@ export const useAppStore = create<AppStoreState>((set) => ({
   bootstrap: async () => {
     try {
       await initializeDatabases();
-      const snapshot = loadAppSnapshot();
+      const snapshot = await loadAppSnapshot();
       set({ isReady: true, initError: null, snapshot });
     } catch (err) {
       set({
@@ -54,8 +54,8 @@ export const useAppStore = create<AppStoreState>((set) => ({
     }
   },
 
-  refreshSnapshot: () => {
-    const snapshot = loadAppSnapshot();
+  refreshSnapshot: async () => {
+    const snapshot = await loadAppSnapshot();
     set({ snapshot });
   },
 
@@ -67,19 +67,22 @@ export const useAppStore = create<AppStoreState>((set) => ({
   toggleFieldModeOffline: () =>
     set((state) => ({ fieldModeOffline: !state.fieldModeOffline })),
 
-  updateDailyGoal: (xpGoal) => {
-    setDailyXpGoal(xpGoal);
-    set({ snapshot: loadAppSnapshot() });
+  updateDailyGoal: async (xpGoal) => {
+    await setDailyXpGoal(xpGoal);
+    const snapshot = await loadAppSnapshot();
+    set({ snapshot });
   },
 
-  toggleFieldPause: (days = 7) => {
-    toggleFieldExPause(days);
-    set({ snapshot: loadAppSnapshot() });
+  toggleFieldPause: async (days = 7) => {
+    await toggleFieldExPause(days);
+    const snapshot = await loadAppSnapshot();
+    set({ snapshot });
   },
 
-  completeSession: (params) => {
-    const outcome = recordCompletedSession(params);
-    set({ snapshot: loadAppSnapshot() });
+  completeSession: async (params) => {
+    const outcome = await recordCompletedSession(params);
+    const snapshot = await loadAppSnapshot();
+    set({ snapshot });
     return outcome;
   },
 }));

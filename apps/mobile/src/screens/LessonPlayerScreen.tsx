@@ -1,13 +1,13 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
-  Image,
+  Platform,
   Pressable,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
   View,
 } from 'react-native';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { Exercise } from '@acer/content-schema';
@@ -24,16 +24,20 @@ export function LessonPlayerScreen() {
   const themeMode = useAppStore((s) => s.themeMode);
   const completeSession = useAppStore((s) => s.completeSession);
   const palette = THEME_PALETTES[themeMode];
+  const insets = useSafeAreaInsets();
 
   const [startedAtIso] = useState(() => new Date().toISOString());
   const [itemStartedAt, setItemStartedAt] = useState(() => Date.now());
   const [showDoctrineCard, setShowDoctrineCard] = useState(route.params.mode === 'lesson');
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<ExerciseAttemptRecord[]>([]);
+  const resultsRef = useRef<ExerciseAttemptRecord[]>([]);
   const [submittedFeedback, setSubmittedFeedback] = useState<{
     correct: boolean;
     criticalSequenceError?: boolean;
   } | null>(null);
+  const [isSavingSession, setIsSavingSession] = useState(false);
+  const [sessionSaveError, setSessionSaveError] = useState<string | null>(null);
   const [sessionSummary, setSessionSummary] = useState<{
     xpEarned: number;
     scorePct: number;
@@ -80,8 +84,22 @@ export function LessonPlayerScreen() {
     setOrderedStepIds([]);
     setSelectedRegionId(null);
     setSubmittedFeedback(null);
+    setSessionSaveError(null);
     setItemStartedAt(Date.now());
   };
+
+  const navigateBackToPath = () => {
+    if (navigation.canGoBack()) {
+      navigation.goBack();
+      return;
+    }
+    navigation.navigate('MainTabs');
+  };
+
+  const footerSafeAreaStyle =
+    Platform.OS === 'web'
+      ? ({ paddingBottom: 'max(20px, calc(16px + env(safe-area-inset-bottom, 0px)))' } as any)
+      : { paddingBottom: Math.max(16, insets.bottom + 8) };
 
   if (!snapshot) return null;
 
@@ -102,10 +120,11 @@ export function LessonPlayerScreen() {
             FSRS-5 intervals updated locally and queued in sync_outbox (zero network required).
           </Text>
           <Pressable
+            accessibilityRole="button"
             style={[styles.primaryButton, { backgroundColor: palette.primary }]}
-            onPress={() => navigation.goBack()}
+            onPress={navigateBackToPath}
           >
-            <Text style={[styles.primaryButtonText, { color: palette.primaryText }]}>
+            <Text selectable={false} style={[styles.primaryButtonText, { color: palette.primaryText }]}>
               Back to Path
             </Text>
           </Pressable>
@@ -118,13 +137,15 @@ export function LessonPlayerScreen() {
     return (
       <SafeAreaView style={[styles.container, { backgroundColor: palette.background }]}>
         <View style={styles.topBar}>
-          <Pressable onPress={() => navigation.goBack()}>
-            <Text style={[styles.closeLink, { color: palette.textSecondary }]}>Close</Text>
+          <Pressable accessibilityRole="button" onPress={navigateBackToPath}>
+            <Text selectable={false} style={[styles.closeLink, { color: palette.textSecondary }]}>
+              Close
+            </Text>
           </Pressable>
           <Text style={[styles.progressLabel, { color: palette.textPrimary }]}>Doctrine Card</Text>
           <View style={{ width: 42 }} />
         </View>
-        <ScrollView contentContainerStyle={styles.bodyWrap}>
+        <ScrollView style={styles.scrollArea} contentContainerStyle={styles.bodyWrap}>
           <Text style={[styles.eyebrow, { color: palette.primary }]}>
             {lesson.mode.toUpperCase()} · {lesson.srs_profile}
           </Text>
@@ -148,15 +169,22 @@ export function LessonPlayerScreen() {
             </Text>
           ) : null}
         </ScrollView>
-        <View style={[styles.footer, { borderColor: palette.border }]}>
+        <View
+          style={[
+            styles.footer,
+            footerSafeAreaStyle,
+            { borderColor: palette.border, backgroundColor: palette.background },
+          ]}
+        >
           <Pressable
+            accessibilityRole="button"
             style={[styles.primaryButton, { backgroundColor: palette.primary }]}
             onPress={() => {
               setShowDoctrineCard(false);
               setItemStartedAt(Date.now());
             }}
           >
-            <Text style={[styles.primaryButtonText, { color: palette.primaryText }]}>
+            <Text selectable={false} style={[styles.primaryButtonText, { color: palette.primaryText }]}>
               Begin Recall ({exercises.length} items)
             </Text>
           </Pressable>
@@ -173,10 +201,13 @@ export function LessonPlayerScreen() {
             No exercises authored for this stub yet
           </Text>
           <Pressable
+            accessibilityRole="button"
             style={[styles.primaryButton, { backgroundColor: palette.primary }]}
-            onPress={() => navigation.goBack()}
+            onPress={navigateBackToPath}
           >
-            <Text style={[styles.primaryButtonText, { color: palette.primaryText }]}>Go Back</Text>
+            <Text selectable={false} style={[styles.primaryButtonText, { color: palette.primaryText }]}>
+              Go Back
+            </Text>
           </Pressable>
         </View>
       </SafeAreaView>
@@ -299,38 +330,52 @@ export function LessonPlayerScreen() {
   };
 
   const handleCheck = () => {
+    if (submittedFeedback) return;
     const verdict = evaluateCurrentExercise();
     setSubmittedFeedback(verdict);
+    setSessionSaveError(null);
     const latencyMs = Math.max(250, Date.now() - itemStartedAt);
-    setResults((prev) => [
-      ...prev,
-      {
-        exercise_id: currentExercise.exercise_id,
-        concept_key: currentExercise.concept_key,
-        srs_profile: currentExercise.srs_profile,
-        content_version: currentExercise.content_version,
-        correct: verdict.correct,
-        criticalSequenceError: verdict.criticalSequenceError,
-        latencyMs,
-      },
-    ]);
+    const entry: ExerciseAttemptRecord = {
+      exercise_id: currentExercise.exercise_id,
+      concept_key: currentExercise.concept_key,
+      srs_profile: currentExercise.srs_profile,
+      content_version: currentExercise.content_version,
+      correct: verdict.correct,
+      criticalSequenceError: verdict.criticalSequenceError,
+      latencyMs,
+    };
+    const nextResults = [...resultsRef.current, entry];
+    resultsRef.current = nextResults;
+    setResults(nextResults);
   };
 
-  const handleContinue = () => {
+  const handleContinue = async () => {
     if (index + 1 < exercises.length) {
       setIndex(index + 1);
       resetExerciseInput();
       return;
     }
 
-    const summary = completeSession({
-      lessonId: route.params.mode === 'lesson' ? route.params.lessonId : 'review_batch',
-      nodeId: route.params.mode === 'lesson' ? route.params.nodeId : 'review_batch',
-      startedAtIso,
-      results,
-      isReviewSession: route.params.mode === 'review',
-    });
-    setSessionSummary(summary);
+    if (isSavingSession) return;
+    setIsSavingSession(true);
+    setSessionSaveError(null);
+    try {
+      const attemptResults = resultsRef.current.length > 0 ? resultsRef.current : results;
+      const summary = await completeSession({
+        lessonId: route.params.mode === 'lesson' ? route.params.lessonId : 'review_batch',
+        nodeId: route.params.mode === 'lesson' ? route.params.nodeId : 'review_batch',
+        startedAtIso,
+        results: attemptResults,
+        isReviewSession: route.params.mode === 'review',
+      });
+      setSessionSummary(summary);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      console.error('Failed to complete lesson session:', err);
+      setSessionSaveError(`Could not save session locally: ${message}`);
+    } finally {
+      setIsSavingSession(false);
+    }
   };
 
   const refLabels = currentExercise.doctrine_ref_ids
@@ -340,8 +385,10 @@ export function LessonPlayerScreen() {
   return (
     <SafeAreaView style={[styles.container, { backgroundColor: palette.background }]}>
       <View style={styles.topBar}>
-        <Pressable onPress={() => navigation.goBack()}>
-          <Text style={[styles.closeLink, { color: palette.textSecondary }]}>Exit</Text>
+        <Pressable accessibilityRole="button" onPress={navigateBackToPath}>
+          <Text selectable={false} style={[styles.closeLink, { color: palette.textSecondary }]}>
+            Exit
+          </Text>
         </Pressable>
         <Text style={[styles.progressLabel, { color: palette.textPrimary }]}>
           Item {index + 1} / {exercises.length} · {currentExercise.exercise_type}
@@ -349,7 +396,7 @@ export function LessonPlayerScreen() {
         <Text style={[styles.shieldLabel, { color: palette.primary }]}>No Hearts</Text>
       </View>
 
-      <ScrollView contentContainerStyle={styles.bodyWrap}>
+      <ScrollView style={styles.scrollArea} contentContainerStyle={styles.bodyWrap}>
         <Text style={[styles.exercisePrompt, { color: palette.textPrimary }]}>
           {currentExercise.prompt_i18n.en}
         </Text>
@@ -941,18 +988,49 @@ export function LessonPlayerScreen() {
         ) : null}
       </ScrollView>
 
-      <View style={[styles.footer, { borderColor: palette.border }]}>
+      <View
+        style={[
+          styles.footer,
+          footerSafeAreaStyle,
+          { borderColor: palette.border, backgroundColor: palette.background },
+        ]}
+      >
+        {sessionSaveError ? (
+          <Text style={[styles.errorNotice, { color: palette.danger }]}>{sessionSaveError}</Text>
+        ) : null}
         {submittedFeedback ? (
           <Pressable
-            style={[styles.primaryButton, { backgroundColor: palette.primary }]}
-            onPress={handleContinue}
+            key={index + 1 < exercises.length ? 'continue-action' : 'finish-session-action'}
+            accessibilityRole="button"
+            disabled={isSavingSession}
+            style={[
+              styles.primaryButton,
+              { backgroundColor: isSavingSession ? palette.surfaceMuted : palette.primary },
+            ]}
+            onPress={() => {
+              void handleContinue();
+            }}
           >
-            <Text style={[styles.primaryButtonText, { color: palette.primaryText }]}>
-              {index + 1 < exercises.length ? 'Continue' : 'Finish Session'}
+            <Text
+              selectable={false}
+              style={[
+                styles.primaryButtonText,
+                { color: isSavingSession ? palette.textSecondary : palette.primaryText },
+              ]}
+            >
+              {index + 1 < exercises.length
+                ? 'Continue'
+                : isSavingSession
+                  ? 'Saving Session...'
+                  : sessionSaveError
+                    ? 'Retry Finish Session'
+                    : 'Finish Session'}
             </Text>
           </Pressable>
         ) : (
           <Pressable
+            key="check-answer-action"
+            accessibilityRole="button"
             disabled={!canCheck()}
             style={[
               styles.primaryButton,
@@ -963,6 +1041,7 @@ export function LessonPlayerScreen() {
             onPress={handleCheck}
           >
             <Text
+              selectable={false}
               style={[
                 styles.primaryButtonText,
                 { color: canCheck() ? palette.primaryText : palette.textSecondary },
@@ -979,6 +1058,7 @@ export function LessonPlayerScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
+  scrollArea: { flex: 1 },
   topBar: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -1054,7 +1134,8 @@ const styles = StyleSheet.create({
   mapPinLabel: { fontSize: 11, fontWeight: '700' },
   feedbackCard: { padding: 14, borderRadius: 10, borderWidth: 2, gap: 6 },
   feedbackHeading: { fontSize: 15, fontWeight: '700' },
-  footer: { padding: 16, borderTopWidth: 1 },
+  footer: { padding: 16, borderTopWidth: 1, gap: 8 },
+  errorNotice: { fontSize: 12, fontWeight: '600', textAlign: 'center' },
   primaryButton: { paddingVertical: 14, borderRadius: 10, alignItems: 'center' },
   primaryButtonText: { fontSize: 15, fontWeight: '700' },
   summaryWrap: { flex: 1, justifyContent: 'center', padding: 24, gap: 12 },
