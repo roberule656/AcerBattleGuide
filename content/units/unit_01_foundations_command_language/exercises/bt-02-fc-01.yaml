@@ -24,24 +24,44 @@ payload:
         en: "Phase / Report Line (PL)"
       back_i18n:
         en: "Black line with a code word at both ends. Units report crossing and do NOT halt unless explicitly ordered."
+      back_image:
+        asset_id: "cm_phase_line"
+        alt_i18n:
+          en: "Diagram of a black Phase Line labeled PL MAPLE at both ends with a friendly movement arrow crossing continuously through it."
     - card_id: "cm-ld"
       front_i18n:
         en: "Line of Departure (LD)"
       back_i18n:
         en: "A Phase Line marked 'LD' used to coordinate the departure of attacking elements at H-Hour."
+      back_image:
+        asset_id: "cm_line_of_departure"
+        alt_i18n:
+          en: "Diagram of a black Line of Departure marked LD at both ends with an attacking friendly unit crossing toward the objective at H-Hour."
     - card_id: "cm-bounds"
       front_i18n:
         en: "Lateral Boundaries"
       back_i18n:
         en: "Black lines with echelon size indicator: solid = present boundary; dashed = planned / on-order boundary."
+      back_image:
+        asset_id: "cm_lateral_boundaries"
+        alt_i18n:
+          en: "Diagram comparing a solid black present lateral boundary and a dashed black planned/on-order lateral boundary, both with black platoon echelon dots."
     - card_id: "cm-eny-task"
       front_i18n:
         en: "Enemy Tactical Task Graphics"
       back_i18n:
         en: "Drawn in BLACK like all tactical task graphics, and explicitly annotated 'ENY'."
+      back_image:
+        asset_id: "cm_enemy_task_graphic"
+        alt_i18n:
+          en: "Diagram showing enemy Block and Fix tactical task graphics drawn strictly in black and explicitly annotated ENY."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Classic traps from B-GL-331-003/FP-001: assuming a Phase Line means 'halt', drawing obstacles in red/black instead of GREEN, and forgetting to annotate enemy tactical task graphics 'ENY'."
-asset_refs: []
+asset_refs:
+  - "cm_phase_line"
+  - "cm_line_of_departure"
+  - "cm_lateral_boundaries"
+  - "cm_enemy_task_graphic"
 is_active: true

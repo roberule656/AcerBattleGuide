@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="38" text-anchor="middle" class="title">FRAME COLOUR vs. INTERNAL ICON &amp; TEXT</text>
+
+    <!-- Friendly example -->
+    <rect x="36" y="68" width="346" height="320" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="209" y="102" text-anchor="middle" class="label" fill="#1E64C8">FRIENDLY INFANTRY PLATOON</text>
+    <!-- Platoon dots in BLACK -->
+    <circle cx="191" cy="144" r="5" fill="#1A211E" />
+    <circle cx="209" cy="144" r="5" fill="#1A211E" />
+    <circle cx="227" cy="144" r="5" fill="#1A211E" />
+    <!-- Blue frame -->
+    <rect x="139" y="160" width="140" height="90" fill="#DCEAFF" stroke="#1E64C8" stroke-width="5" />
+    <!-- Black infantry X -->
+    <line x1="142" y1="163" x2="276" y2="247" stroke="#1A211E" stroke-width="3.5" />
+    <line x1="276" y1="163" x2="142" y2="247" stroke="#1A211E" stroke-width="3.5" />
+    <!-- Black designation text -->
+    <text x="292" y="212" class="label">1 PL</text>
+    <!-- Callouts -->
+    <line x1="139" y1="226" x2="88" y2="286" stroke="#1E64C8" stroke-width="2" marker-start="url(#arr-blue)" />
+    <text x="58" y="308" class="small" fill="#1E64C8">Frame = BLUE</text>
+    <line x1="230" y1="224" x2="274" y2="286" stroke="#1A211E" stroke-width="2" marker-start="url(#arr-ink)" />
+    <text x="220" y="308" class="small" fill="#1A211E">Icon &amp; Text = BLACK</text>
+
+    <!-- Hostile example -->
+    <rect x="418" y="68" width="346" height="320" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="591" y="102" text-anchor="middle" class="label" fill="#C82828">HOSTILE INFANTRY SECTION</text>
+    <!-- Section dots in BLACK -->
+    <circle cx="582" cy="132" r="5" fill="#1A211E" />
+    <circle cx="600" cy="132" r="5" fill="#1A211E" />
+    <!-- Red diamond frame -->
+    <polygon points="591,148 665,212 591,276 517,212" fill="#FADADA" stroke="#C82828" stroke-width="5" />
+    <!-- Black infantry X inside diamond -->
+    <line x1="554" y1="180" x2="628" y2="244" stroke="#1A211E" stroke-width="3.5" />
+    <line x1="628" y1="180" x2="554" y2="244" stroke="#1A211E" stroke-width="3.5" />
+    <!-- Black text -->
+    <text x="676" y="218" class="label">ENY</text>
+    <!-- Callouts -->
+    <line x1="544" y1="242" x2="495" y2="294" stroke="#C82828" stroke-width="2" marker-start="url(#arr-red)" />
+    <text x="454" y="314" class="small" fill="#C82828">Frame = RED</text>
+    <line x1="612" y1="238" x2="656" y2="294" stroke="#1A211E" stroke-width="2" marker-start="url(#arr-ink)" />
+    <text x="605" y="314" class="small" fill="#1A211E">Icon &amp; Text = BLACK</text>
+
+    <rect x="36" y="406" width="728" height="48" rx="8" fill="#EFECE3" stroke="#D6D2C4" stroke-width="1.5" />
+    <text x="400" y="435" text-anchor="middle" class="label">Rule: Affiliation colour draws the FRAME only — internal icons &amp; all text stay BLACK.</text>
+  
+</svg>

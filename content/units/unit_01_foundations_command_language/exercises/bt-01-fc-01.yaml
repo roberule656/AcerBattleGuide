@@ -23,24 +23,44 @@ payload:
         en: "Four Affiliation Frame Shapes"
       back_i18n:
         en: "Friendly = BLUE rectangle; Hostile = RED diamond; Neutral = GREEN square; Unknown = YELLOW quatrefoil."
+      back_image:
+        asset_id: "sym_affiliation_frames"
+        alt_i18n:
+          en: "Diagram of the four affiliation frames: blue Friendly rectangle, red Hostile diamond, green Neutral square, and yellow Unknown quatrefoil."
     - card_id: "sym-frame-icon"
       front_i18n:
         en: "Frame vs. Icon Colour Rule"
       back_i18n:
         en: "Affiliation colour draws the FRAME; internal unit icons and all surrounding text are drawn in BLACK."
+      back_image:
+        asset_id: "sym_frame_vs_icon"
+        alt_i18n:
+          en: "Diagram showing Friendly blue frame and Hostile red diamond with internal infantry cross icons, echelon dots, and labels drawn strictly in black."
     - card_id: "sym-solid-dashed"
       front_i18n:
         en: "Solid vs. Dashed Lines"
       back_i18n:
         en: "Solid = present / confirmed; Dashed = planned / on-order (friendly) or suspected / templated (enemy)."
+      back_image:
+        asset_id: "sym_solid_vs_dashed"
+        alt_i18n:
+          en: "Comparison diagram of solid versus dashed blue friendly frames and red hostile diamonds showing present/confirmed versus planned/suspected status."
     - card_id: "sym-def-oval"
       front_i18n:
         en: "Defensive Position Oval"
       back_i18n:
         en: "Oval in affiliation colour with a gap on the side AWAY from the enemy containing the unit size indicator in black."
+      back_image:
+        asset_id: "sym_defensive_oval"
+        alt_i18n:
+          en: "Diagram of a blue friendly defensive position oval with enemy direction above and an open gap at the bottom containing black platoon size dots."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Per B-GL-331-003/FP-001 and CFSMI PIP: frame colour encodes affiliation, internal icons and text stay black, solid means present/confirmed, dashed means planned/suspected, and defensive ovals place the unit-size gap away from the enemy."
-asset_refs: []
+asset_refs:
+  - "sym_affiliation_frames"
+  - "sym_frame_vs_icon"
+  - "sym_solid_vs_dashed"
+  - "sym_defensive_oval"
 is_active: true

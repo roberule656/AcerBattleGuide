@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title">SOLID vs. DASHED LINE CONVENTIONS</text>
+
+    <!-- Solid Friendly -->
+    <rect x="36" y="58" width="352" height="184" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <rect x="142" y="84" width="140" height="82" fill="#DCEAFF" stroke="#1E64C8" stroke-width="5" />
+    <line x1="145" y1="87" x2="279" y2="163" stroke="#1A211E" stroke-width="3" />
+    <line x1="279" y1="87" x2="145" y2="163" stroke="#1A211E" stroke-width="3" />
+    <text x="212" y="196" text-anchor="middle" class="label" fill="#1E64C8">SOLID — PRESENT / CONFIRMED</text>
+    <text x="212" y="220" text-anchor="middle" class="small">Friendly unit currently occupying location</text>
+
+    <!-- Dashed Friendly -->
+    <rect x="412" y="58" width="352" height="184" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <rect x="518" y="84" width="140" height="82" fill="#DCEAFF" fill-opacity="0.45" stroke="#1E64C8" stroke-width="5" stroke-dasharray="14,9" />
+    <line x1="521" y1="87" x2="655" y2="163" stroke="#1A211E" stroke-width="3" />
+    <line x1="655" y1="87" x2="521" y2="163" stroke="#1A211E" stroke-width="3" />
+    <text x="588" y="196" text-anchor="middle" class="label" fill="#1E64C8">DASHED — PLANNED / ON-ORDER</text>
+    <text x="588" y="220" text-anchor="middle" class="small">Anticipated or future friendly position</text>
+
+    <!-- Solid Hostile -->
+    <rect x="36" y="262" width="352" height="188" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <polygon points="212,280 268,332 212,384 156,332" fill="#FADADA" stroke="#C82828" stroke-width="5" />
+    <line x1="184" y1="306" x2="240" y2="358" stroke="#1A211E" stroke-width="3" />
+    <line x1="240" y1="306" x2="184" y2="358" stroke="#1A211E" stroke-width="3" />
+    <text x="212" y="410" text-anchor="middle" class="label" fill="#C82828">SOLID — CONFIRMED ENEMY</text>
+    <text x="212" y="434" text-anchor="middle" class="small">Observed or verified hostile location</text>
+
+    <!-- Dashed Hostile -->
+    <rect x="412" y="262" width="352" height="188" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <polygon points="588,280 644,332 588,384 532,332" fill="#FADADA" fill-opacity="0.45" stroke="#C82828" stroke-width="5" stroke-dasharray="12,8" />
+    <line x1="560" y1="306" x2="616" y2="358" stroke="#1A211E" stroke-width="3" />
+    <line x1="616" y1="306" x2="560" y2="358" stroke="#1A211E" stroke-width="3" />
+    <text x="588" y="410" text-anchor="middle" class="label" fill="#C82828">DASHED — SUSPECTED / TEMPLATED</text>
+    <text x="588" y="434" text-anchor="middle" class="small">Estimated or unconfirmed hostile location</text>
+  
+</svg>

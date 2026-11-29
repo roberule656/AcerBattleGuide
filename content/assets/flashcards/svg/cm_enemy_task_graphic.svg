@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="38" text-anchor="middle" class="title">ENEMY TACTICAL TASK GRAPHICS</text>
+
+    <!-- Example 1: Enemy BLOCK -->
+    <rect x="40" y="68" width="346" height="296" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="213" y="102" text-anchor="middle" class="label">EXAMPLE: ENEMY BLOCK</text>
+    <!-- T-shaped Block graphic in BLACK -->
+    <line x1="118" y1="216" x2="292" y2="216" stroke="#1A211E" stroke-width="5.5" />
+    <line x1="292" y1="152" x2="292" y2="280" stroke="#1A211E" stroke-width="5.5" />
+    <text x="200" y="198" text-anchor="middle" class="label">B</text>
+    <!-- Bold ENY annotation in BLACK -->
+    <rect x="166" y="236" width="76" height="32" rx="6" fill="#EFECE3" stroke="#1A211E" stroke-width="2.5" />
+    <text x="204" y="258" text-anchor="middle" class="title">ENY</text>
+    <text x="213" y="328" text-anchor="middle" class="small">Graphic drawn in BLACK + marked "ENY"</text>
+
+    <!-- Example 2: Enemy FIX -->
+    <rect x="414" y="68" width="346" height="296" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="587" y="102" text-anchor="middle" class="label">EXAMPLE: ENEMY FIX</text>
+    <!-- Jagged Fix arrow in BLACK -->
+    <polyline points="468,216 516,216 530,192 552,240 574,192 596,240 612,216 688,216"
+              fill="none" stroke="#1A211E" stroke-width="5" stroke-linejoin="round" marker-end="url(#arr-ink)" />
+    <text x="578" y="176" text-anchor="middle" class="label">F</text>
+    <!-- Bold ENY annotation in BLACK -->
+    <rect x="540" y="254" width="76" height="32" rx="6" fill="#EFECE3" stroke="#1A211E" stroke-width="2.5" />
+    <text x="578" y="276" text-anchor="middle" class="title">ENY</text>
+    <text x="587" y="328" text-anchor="middle" class="small">Never draw tactical task graphics in red</text>
+
+    <rect x="40" y="384" width="720" height="66" rx="10" fill="#EFECE3" stroke="#D6D2C4" stroke-width="1.5" />
+    <text x="400" y="413" text-anchor="middle" class="label">Rule: ALL tactical task graphics are drawn in BLACK.</text>
+    <text x="400" y="435" text-anchor="middle" class="sub">Enemy tactical tasks are explicitly annotated "ENY" in BLACK (B-GL-331-003).</text>
+  
+</svg>

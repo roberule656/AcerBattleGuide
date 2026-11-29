@@ -115,6 +115,16 @@ const ExerciseBaseSchema = z.object({
   is_active: z.boolean().default(true),
 });
 
+export const FlashcardImageSchema = z.object({
+  asset_id: z
+    .string()
+    .min(1)
+    .regex(/^[a-z0-9_-]+$/, 'asset_id must use lowercase letters, digits, underscores, or hyphens'),
+  alt_i18n: I18nTextSchema,
+  caption_i18n: I18nTextSchema.optional(),
+});
+export type FlashcardImage = z.infer<typeof FlashcardImageSchema>;
+
 export const FlashcardsExerciseSchema = ExerciseBaseSchema.extend({
   exercise_type: z.literal('flashcards'),
   payload: z.object({
@@ -125,6 +135,8 @@ export const FlashcardsExerciseSchema = ExerciseBaseSchema.extend({
           front_i18n: I18nTextSchema,
           back_i18n: I18nTextSchema,
           cue_i18n: I18nTextSchema.optional(),
+          front_image: FlashcardImageSchema.optional(),
+          back_image: FlashcardImageSchema.optional(),
         }),
       )
       .min(1),

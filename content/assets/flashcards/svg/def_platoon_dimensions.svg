@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="34" text-anchor="middle" class="title">SECTION &amp; PLATOON DEFENSIVE DIMENSIONS (OPEN COUNTRY)</text>
+    <rect x="30" y="54" width="740" height="398" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+
+    <!-- Enemy direction -->
+    <text x="285" y="82" text-anchor="middle" class="small" fill="#C82828">ENEMY APPROACH ↓</text>
+
+    <!-- Frontage bracket -->
+    <line x1="68" y1="104" x2="500" y2="104" stroke="#1E64C8" stroke-width="2.5" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)" />
+    <text x="284" y="98" text-anchor="middle" class="label" fill="#1E64C8">PLATOON FRONTAGE: up to ~300 m</text>
+
+    <!-- Depth bracket -->
+    <line x1="56" y1="128" x2="56" y2="386" stroke="#1E64C8" stroke-width="2.5" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)" />
+    <text x="44" y="257" text-anchor="middle" class="label" fill="#1E64C8" transform="rotate(-90 44 257)">DEPTH: ~100 m</text>
+
+    <!-- Section 1 (Left forward) -->
+    <ellipse cx="160" cy="178" rx="72" ry="38" fill="#DCEAFF" fill-opacity="0.5" stroke="#1E64C8" stroke-width="3" />
+    <rect x="116" y="170" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="140" y="164" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="164" y="164" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="188" y="170" width="16" height="10" rx="2" fill="#1E64C8" />
+    <text x="160" y="202" text-anchor="middle" class="small" fill="#1E64C8">1 SECT</text>
+
+    <!-- Section 2 (Right forward) -->
+    <ellipse cx="412" cy="178" rx="72" ry="38" fill="#DCEAFF" fill-opacity="0.5" stroke="#1E64C8" stroke-width="3" />
+    <rect x="368" y="170" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="392" y="164" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="416" y="164" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="440" y="170" width="16" height="10" rx="2" fill="#1E64C8" />
+    <text x="412" y="202" text-anchor="middle" class="small" fill="#1E64C8">2 SECT</text>
+
+    <!-- Spacing between sections -->
+    <line x1="238" y1="178" x2="334" y2="178" stroke="#2E5A3E" stroke-width="2.5" marker-start="url(#arr-olive)" marker-end="url(#arr-olive)" />
+    <text x="286" y="168" text-anchor="middle" class="small" fill="#2E5A3E">~150–200 m</text>
+    <text x="286" y="196" text-anchor="middle" class="small" fill="#2E5A3E">between sects</text>
+
+    <!-- Section 3 (Depth) -->
+    <ellipse cx="286" cy="342" rx="72" ry="38" fill="#DCEAFF" fill-opacity="0.5" stroke="#1E64C8" stroke-width="3" />
+    <rect x="242" y="334" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="266" y="328" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="290" y="328" width="16" height="10" rx="2" fill="#1E64C8" />
+    <rect x="314" y="334" width="16" height="10" rx="2" fill="#1E64C8" />
+    <text x="286" y="366" text-anchor="middle" class="small" fill="#1E64C8">3 SECT (DEPTH)</text>
+
+    <!-- PL HQ -->
+    <rect x="264" y="246" width="44" height="24" rx="4" fill="#EFECE3" stroke="#1A211E" stroke-width="2" />
+    <text x="286" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#1A211E">PL HQ</text>
+
+    <!-- Inset box on right: Section trench spacing -->
+    <rect x="526" y="96" width="222" height="316" rx="10" fill="#EFECE3" stroke="#2E5A3E" stroke-width="2" />
+    <text x="637" y="124" text-anchor="middle" class="label" fill="#2E5A3E">SINGLE SECTION DETAIL</text>
+    <text x="637" y="146" text-anchor="middle" class="small">4 Trenches · ~10 m apart</text>
+
+    <rect x="556" y="182" width="28" height="18" rx="3" fill="#DCEAFF" stroke="#1E64C8" stroke-width="2.5" />
+    <rect x="600" y="182" width="28" height="18" rx="3" fill="#DCEAFF" stroke="#1E64C8" stroke-width="2.5" />
+    <rect x="644" y="182" width="28" height="18" rx="3" fill="#DCEAFF" stroke="#1E64C8" stroke-width="2.5" />
+    <rect x="688" y="182" width="28" height="18" rx="3" fill="#DCEAFF" stroke="#1E64C8" stroke-width="2.5" />
+
+    <line x1="584" y1="214" x2="600" y2="214" stroke="#1A211E" stroke-width="2" />
+    <text x="592" y="232" text-anchor="middle" class="small">~10 m</text>
+    <line x1="628" y1="214" x2="644" y2="214" stroke="#1A211E" stroke-width="2" />
+    <text x="636" y="232" text-anchor="middle" class="small">~10 m</text>
+    <line x1="672" y1="214" x2="688" y2="214" stroke="#1A211E" stroke-width="2" />
+    <text x="680" y="232" text-anchor="middle" class="small">~10 m</text>
+
+    <text x="637" y="284" text-anchor="middle" class="small">• 4 two-soldier trenches</text>
+    <text x="637" y="308" text-anchor="middle" class="small">• ~10 m between trenches</text>
+    <text x="637" y="332" text-anchor="middle" class="small">• ~150–200 m between sects</text>
+    <text x="637" y="356" text-anchor="middle" class="small">• ~300 m × ~100 m platoon</text>
+    <text x="637" y="380" text-anchor="middle" class="small">  (open country, 7-2-3)</text>
+  
+</svg>

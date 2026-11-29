@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import initSqlJs from 'sql.js';
 import {
   scanTextForOpsecViolations,
+  validateReferentialIntegrity,
   validateSkillTreeDag,
   type SkillNode,
 } from '@acer/content-schema';
@@ -121,10 +122,62 @@ test('Content repository validates cleanly and builds a queryable SQLite content
 
       const nodeCount = db.exec('SELECT COUNT(*) FROM skill_node');
       assert.equal(nodeCount[0]?.values[0]?.[0], bundle.skill_nodes.length);
+
+      const hsRow = db.exec(
+        "SELECT payload_json, asset_refs FROM exercise WHERE exercise_id = 'hs-01-fc-01'",
+      );
+      const hsPayload = JSON.parse(String(hsRow[0]?.values[0]?.[0] ?? '{}'));
+      const hsRefs = JSON.parse(String(hsRow[0]?.values[0]?.[1] ?? '[]')) as string[];
+      assert.equal(hsPayload.cards[0]?.back_image?.asset_id, 'hs_acknowledge');
+      assert.ok(hsPayload.cards[0]?.back_image?.alt_i18n?.en?.length > 0);
+      assert.ok(hsRefs.includes('hs_acknowledge'));
     } finally {
       db.close();
     }
   } finally {
     rmSync(tmpOut, { recursive: true, force: true });
   }
+});
+
+test('Flashcard visual assets resolve in mobile bundle and validator enforces asset_refs parity', () => {
+  const { bundle, issues } = loadAndValidateContent(contentRoot);
+  assert.equal(issues.filter((i) => i.severity === 'error').length, 0);
+  assert.ok(bundle);
+
+  const flashcardsAssetsDir = resolve(repoRoot, 'apps/mobile/assets/flashcards');
+  const registrySource = readFileSync(
+    resolve(repoRoot, 'apps/mobile/src/assets/flashcardAssets.ts'),
+    'utf8',
+  );
+
+  const referencedIds = new Set<string>();
+  for (const ex of bundle.exercises) {
+    if (ex.exercise_type !== 'flashcards') continue;
+    for (const card of ex.payload.cards) {
+      for (const img of [card.front_image, card.back_image]) {
+        if (!img) continue;
+        referencedIds.add(img.asset_id);
+        const hasAssetFile =
+          existsSync(join(flashcardsAssetsDir, `${img.asset_id}.jpg`)) ||
+          existsSync(join(flashcardsAssetsDir, `${img.asset_id}.png`));
+        assert.ok(
+          hasAssetFile,
+          `Missing raster asset for flashcard image "${img.asset_id}" in apps/mobile/assets/flashcards/`,
+        );
+        assert.ok(
+          registrySource.includes(`${img.asset_id}:`),
+          `Flashcard image "${img.asset_id}" is not registered in flashcardAssets.ts`,
+        );
+      }
+    }
+  }
+  assert.ok(referencedIds.size >= 30, `Expected >= 30 flashcard visual assets, got ${referencedIds.size}`);
+
+  // Verify missing asset_refs is caught by referential integrity validator
+  const brokenBundle = structuredClone(bundle);
+  const hsExercise = brokenBundle.exercises.find((e) => e.exercise_id === 'hs-01-fc-01');
+  assert.ok(hsExercise && hsExercise.exercise_type === 'flashcards');
+  hsExercise.asset_refs = [];
+  const brokenIssues = validateReferentialIntegrity(brokenBundle);
+  assert.ok(brokenIssues.some((i) => i.code === 'FLASHCARD_IMAGE_MISSING_ASSET_REF'));
 });

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="34" text-anchor="middle" class="title">CLASSES OF FIRE — WITH RESPECT TO GROUND</text>
+
+    <!-- Grazing -->
+    <rect x="34" y="56" width="732" height="186" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="58" y="84" class="label" fill="#1E824C">1. GRAZING FIRE — Low Cone, Wide Continuous Danger Space</text>
+    <line x1="64" y1="204" x2="726" y2="204" stroke="#1A211E" stroke-width="2.5" />
+    <line x1="64" y1="156" x2="726" y2="156" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="6,5" />
+    <text x="720" y="148" text-anchor="end" class="small">Standing Height</text>
+    <rect x="70" y="186" width="32" height="10" rx="2" fill="#2E5A3E" />
+    <path d="M 102 190 Q 390 156, 695 204 L 535 204 Q 340 174, 102 190 Z" fill="#D9F2E4" stroke="#1E824C" stroke-width="2.5" />
+    <!-- Wide danger space bar -->
+    <line x1="120" y1="220" x2="695" y2="220" stroke="#1E824C" stroke-width="3" marker-start="url(#arr-olive)" marker-end="url(#arr-olive)" />
+    <text x="408" y="236" text-anchor="middle" class="small" fill="#1E824C">WIDE DANGER SPACE (cone never rises above standing height)</text>
+
+    <!-- Plunging -->
+    <rect x="34" y="262" width="732" height="188" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="58" y="290" class="label" fill="#C82828">2. PLUNGING FIRE — Steep Descent, Danger Space Confined to Beaten Zone</text>
+    <line x1="64" y1="410" x2="726" y2="410" stroke="#1A211E" stroke-width="2.5" />
+    <line x1="64" y1="364" x2="726" y2="364" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="6,5" />
+    <text x="720" y="356" text-anchor="end" class="small">Standing Height</text>
+    <rect x="70" y="392" width="32" height="10" rx="2" fill="#2E5A3E" />
+    <path d="M 102 396 Q 380 250, 622 410 L 542 410 Q 345 288, 102 396 Z" fill="#FADADA" stroke="#C82828" stroke-width="2.5" />
+    <line x1="518" y1="426" x2="622" y2="426" stroke="#C82828" stroke-width="3" marker-start="url(#arr-red)" marker-end="url(#arr-red)" />
+    <text x="570" y="444" text-anchor="middle" class="small" fill="#C82828">Confined Danger Space</text>
+    <text x="330" y="346" text-anchor="middle" class="small">Safe overhead arc</text>
+  
+</svg>

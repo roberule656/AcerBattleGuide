@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title" fill="#1E824C">GREEN ON A MAP TRACE = NEUTRAL + ALL OBSTACLES</text>
+
+    <!-- Left: Neutral -->
+    <rect x="36" y="64" width="232" height="314" rx="12" fill="#FFFFFF" stroke="#1E824C" stroke-width="2.5" />
+    <text x="152" y="102" text-anchor="middle" class="label" fill="#1E824C">NEUTRAL FORCES</text>
+    <rect x="102" y="150" width="100" height="100" fill="#D9F2E4" stroke="#1E824C" stroke-width="5" />
+    <text x="152" y="294" text-anchor="middle" class="sub">Neutral affiliation</text>
+    <text x="152" y="316" text-anchor="middle" class="sub">frame (square)</text>
+
+    <!-- Right: Obstacles -->
+    <rect x="292" y="64" width="472" height="314" rx="12" fill="#FFFFFF" stroke="#1E824C" stroke-width="2.5" />
+    <text x="528" y="102" text-anchor="middle" class="label" fill="#1E824C">ALL OBSTACLES (FRIENDLY OR ENEMY)</text>
+
+    <!-- Minefield -->
+    <rect x="328" y="132" width="176" height="82" fill="#D9F2E4" stroke="#1E824C" stroke-width="3.5" />
+    <circle cx="366" cy="173" r="10" fill="#1E824C" />
+    <circle cx="416" cy="173" r="10" fill="#1E824C" />
+    <circle cx="466" cy="173" r="10" fill="#1E824C" />
+    <text x="416" y="236" text-anchor="middle" class="small" fill="#1E824C">Minefield</text>
+
+    <!-- Wire obstacle -->
+    <text x="646" y="182" text-anchor="middle" font-size="30" font-weight="800" fill="#1E824C" letter-spacing="4">X-X-X-X</text>
+    <text x="646" y="236" text-anchor="middle" class="small" fill="#1E824C">Wire Obstacle</text>
+
+    <!-- Roadblock / Crater -->
+    <line x1="358" y1="306" x2="474" y2="306" stroke="#1A211E" stroke-width="2" stroke-dasharray="5,5" />
+    <line x1="398" y1="278" x2="434" y2="334" stroke="#1E824C" stroke-width="5" />
+    <line x1="434" y1="278" x2="398" y2="334" stroke="#1E824C" stroke-width="5" />
+    <text x="416" y="358" text-anchor="middle" class="small" fill="#1E824C">Roadblock</text>
+
+    <polygon points="646,276 680,332 612,332" fill="#D9F2E4" stroke="#1E824C" stroke-width="4" />
+    <text x="646" y="358" text-anchor="middle" class="small" fill="#1E824C">Crater / Demolition</text>
+
+    <rect x="36" y="396" width="728" height="54" rx="8" fill="#D9F2E4" stroke="#1E824C" stroke-width="1.5" />
+    <text x="400" y="428" text-anchor="middle" class="label" fill="#1E824C">Never draw obstacles in red or black — ALL obstacles are GREEN (B-GL-331-003).</text>
+  
+</svg>

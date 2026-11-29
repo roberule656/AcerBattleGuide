@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="38" text-anchor="middle" class="title">AFFILIATION FRAME SHAPES &amp; COLOURS (B-GL-331-003)</text>
+
+    <!-- Friendly -->
+    <rect x="28" y="64" width="174" height="360" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <rect x="55" y="160" width="120" height="80" fill="#DCEAFF" stroke="#1E64C8" stroke-width="5" />
+    <text x="115" y="295" text-anchor="middle" class="label" fill="#1E64C8">FRIENDLY</text>
+    <text x="115" y="320" text-anchor="middle" class="sub">BLUE Rectangle</text>
+
+    <!-- Hostile -->
+    <rect x="218" y="64" width="174" height="360" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <polygon points="305,134 371,200 305,266 239,200" fill="#FADADA" stroke="#C82828" stroke-width="5" />
+    <text x="305" y="295" text-anchor="middle" class="label" fill="#C82828">HOSTILE</text>
+    <text x="305" y="320" text-anchor="middle" class="sub">RED Diamond</text>
+
+    <!-- Neutral -->
+    <rect x="408" y="64" width="174" height="360" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <rect x="447" y="152" width="96" height="96" fill="#D9F2E4" stroke="#1E824C" stroke-width="5" />
+    <text x="495" y="295" text-anchor="middle" class="label" fill="#1E824C">NEUTRAL</text>
+    <text x="495" y="320" text-anchor="middle" class="sub">GREEN Square</text>
+
+    <!-- Unknown -->
+    <rect x="598" y="64" width="174" height="360" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <path d="M 660 162 C 660 132, 710 132, 710 162 C 740 162, 740 212, 710 212 C 710 242, 660 242, 660 212 C 630 212, 630 162, 660 162 Z"
+          fill="#FFF3B0" stroke="#B8860B" stroke-width="5" />
+    <text x="685" y="295" text-anchor="middle" class="label" fill="#B8860B">UNKNOWN</text>
+    <text x="685" y="320" text-anchor="middle" class="sub">YELLOW Quatrefoil</text>
+  
+</svg>

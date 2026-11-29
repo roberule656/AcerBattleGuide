@@ -1,10 +1,10 @@
 {
   "release": {
-    "release_id": "2026.11.5-phase2-units-4-5-confirmed",
+    "release_id": "2026.11.6-flashcard-visuals",
     "doctrine_baseline": "CAF Unclassified Study Curriculum — Units 1-5 Confirmed (V-01..V-13 cleared; V-14 CalVer watch only)",
-    "published_at": "2026-11-27T20:40:00Z",
+    "published_at": "2026-11-29T15:20:00Z",
     "min_app_version": "0.1.0",
-    "changelog_md": "Phase 2 Units 4-5 Full Curriculum Release — Owner Sign-Off Applied (2026-11-27):\n- Stacked Unit 5 (unit_05_recce_and_operations) cleanly onto Unit 4 (unit_04_firepower_map_craft) with temporary Unit 4 DAG stubs removed.\n- Unit 5 adds 5 skill nodes (node-recce, node-hasty-attacks, node-the-defensive, node-deliberate-attacks, node-unit05-capstone), 24 lessons, 52 exercises, and 3 neutral non-sensitive map plates (map_recce_sector_charlie, map_hasty_sector_delta, map_ops_sector_echo) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution.\n- Cleared V-06..V-11 per MorganCameron sign-off (2026-11-27): published curriculum figures stand unless a DIN PAM later contradicts; no mil figures invented.\n- V-10 locked: Section Battle Drill 2 teaches exact CAF sequence Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (updated ha-01, ha-01-os-01, u05-cap-01; DDCOSF-without-Double-Tap excluded).\n- V-12 locked: Dismounted infantry reconnaissance teaches Point, Area, and Route only; Zone Recce excluded as out of scope.\n- V-13 cleared across Units 2-3 (pbp-01, orv-02, Unit 3 capstone); V-14 remains a future CalVer watch only.\n",
+    "changelog_md": "Flashcard Visual Recall Release (2026-11-29):\n- Added unclassified instructional illustrations for Unit 1 hand-signal flashcards (hs-01, hs-02, hs-03) with zero CAF crests, rank insignia, patches, or CADPAT.\n- Added crisp tactical/technical diagram plates for visual-heavy flashcard decks across Units 1, 3, 4, and 5 (map symbols/control measures, ORV formations, GPMG ballistics/classes of fire, and defensive siting/dimensions).\n- Kept text/proword/numeric/procedural flashcard decks clean without unnecessary imagery.\n\nPhase 2 Units 4-5 Full Curriculum Release — Owner Sign-Off Applied (2026-11-27):\n- Stacked Unit 5 (unit_05_recce_and_operations) cleanly onto Unit 4 (unit_04_firepower_map_craft) with temporary Unit 4 DAG stubs removed.\n- Unit 5 adds 5 skill nodes (node-recce, node-hasty-attacks, node-the-defensive, node-deliberate-attacks, node-unit05-capstone), 24 lessons, 52 exercises, and 3 neutral non-sensitive map plates (map_recce_sector_charlie, map_hasty_sector_delta, map_ops_sector_echo) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution.\n- Cleared V-06..V-11 per MorganCameron sign-off (2026-11-27): published curriculum figures stand unless a DIN PAM later contradicts; no mil figures invented.\n- V-10 locked: Section Battle Drill 2 teaches exact CAF sequence Double Tap -> Dash -> Down -> Crawl -> Observe -> Communicate (updated ha-01, ha-01-os-01, u05-cap-01; DDCOSF-without-Double-Tap excluded).\n- V-12 locked: Dismounted infantry reconnaissance teaches Point, Area, and Route only; Zone Recce excluded as out of scope.\n- V-13 cleared across Units 2-3 (pbp-01, orv-02, Unit 3 capstone); V-14 remains a future CalVer watch only.\n",
     "classification_attestation": "unclassified_public"
   },
   "doctrine_references": [
@@ -4164,7 +4164,12 @@
       "explanation_i18n": {
         "en": "Per B-GL-331-003/FP-001 and CFSMI PIP: frame colour encodes affiliation, internal icons and text stay black, solid means present/confirmed, dashed means planned/suspected, and defensive ovals place the unit-size gap away from the enemy."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "sym_affiliation_frames",
+        "sym_frame_vs_icon",
+        "sym_solid_vs_dashed",
+        "sym_defensive_oval"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -4176,6 +4181,12 @@
             },
             "back_i18n": {
               "en": "Friendly = BLUE rectangle; Hostile = RED diamond; Neutral = GREEN square; Unknown = YELLOW quatrefoil."
+            },
+            "back_image": {
+              "asset_id": "sym_affiliation_frames",
+              "alt_i18n": {
+                "en": "Diagram of the four affiliation frames: blue Friendly rectangle, red Hostile diamond, green Neutral square, and yellow Unknown quatrefoil."
+              }
             }
           },
           {
@@ -4185,6 +4196,12 @@
             },
             "back_i18n": {
               "en": "Affiliation colour draws the FRAME; internal unit icons and all surrounding text are drawn in BLACK."
+            },
+            "back_image": {
+              "asset_id": "sym_frame_vs_icon",
+              "alt_i18n": {
+                "en": "Diagram showing Friendly blue frame and Hostile red diamond with internal infantry cross icons, echelon dots, and labels drawn strictly in black."
+              }
             }
           },
           {
@@ -4194,6 +4211,12 @@
             },
             "back_i18n": {
               "en": "Solid = present / confirmed; Dashed = planned / on-order (friendly) or suspected / templated (enemy)."
+            },
+            "back_image": {
+              "asset_id": "sym_solid_vs_dashed",
+              "alt_i18n": {
+                "en": "Comparison diagram of solid versus dashed blue friendly frames and red hostile diamonds showing present/confirmed versus planned/suspected status."
+              }
             }
           },
           {
@@ -4203,6 +4226,12 @@
             },
             "back_i18n": {
               "en": "Oval in affiliation colour with a gap on the side AWAY from the enemy containing the unit size indicator in black."
+            },
+            "back_image": {
+              "asset_id": "sym_defensive_oval",
+              "alt_i18n": {
+                "en": "Diagram of a blue friendly defensive position oval with enemy direction above and an open gap at the bottom containing black platoon size dots."
+              }
             }
           }
         ]
@@ -4309,7 +4338,12 @@
       "explanation_i18n": {
         "en": "Classic traps from B-GL-331-003/FP-001: assuming a Phase Line means 'halt', drawing obstacles in red/black instead of GREEN, and forgetting to annotate enemy tactical task graphics 'ENY'."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "cm_phase_line",
+        "cm_line_of_departure",
+        "cm_lateral_boundaries",
+        "cm_enemy_task_graphic"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -4321,6 +4355,12 @@
             },
             "back_i18n": {
               "en": "Black line with a code word at both ends. Units report crossing and do NOT halt unless explicitly ordered."
+            },
+            "back_image": {
+              "asset_id": "cm_phase_line",
+              "alt_i18n": {
+                "en": "Diagram of a black Phase Line labeled PL MAPLE at both ends with a friendly movement arrow crossing continuously through it."
+              }
             }
           },
           {
@@ -4330,6 +4370,12 @@
             },
             "back_i18n": {
               "en": "A Phase Line marked 'LD' used to coordinate the departure of attacking elements at H-Hour."
+            },
+            "back_image": {
+              "asset_id": "cm_line_of_departure",
+              "alt_i18n": {
+                "en": "Diagram of a black Line of Departure marked LD at both ends with an attacking friendly unit crossing toward the objective at H-Hour."
+              }
             }
           },
           {
@@ -4339,6 +4385,12 @@
             },
             "back_i18n": {
               "en": "Black lines with echelon size indicator: solid = present boundary; dashed = planned / on-order boundary."
+            },
+            "back_image": {
+              "asset_id": "cm_lateral_boundaries",
+              "alt_i18n": {
+                "en": "Diagram comparing a solid black present lateral boundary and a dashed black planned/on-order lateral boundary, both with black platoon echelon dots."
+              }
             }
           },
           {
@@ -4348,6 +4400,12 @@
             },
             "back_i18n": {
               "en": "Drawn in BLACK like all tactical task graphics, and explicitly annotated 'ENY'."
+            },
+            "back_image": {
+              "asset_id": "cm_enemy_task_graphic",
+              "alt_i18n": {
+                "en": "Diagram showing enemy Block and Fix tactical task graphics drawn strictly in black and explicitly annotated ENY."
+              }
             }
           }
         ]
@@ -6404,7 +6462,10 @@
       "explanation_i18n": {
         "en": "Checking arcs at eye/ground level before digging, marking split-locks, and consolidating range cards upward prevent dead-ground gaps across the Killing Zone."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "def_standto_arcs",
+        "def_platoon_dimensions"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -6425,6 +6486,12 @@
             },
             "back_i18n": {
               "en": "Each weapon is laid pointing along the centre of its primary arc of fire during Stand-To, with Primary & Secondary arcs converging on the assigned Killing Zone (KZ)."
+            },
+            "back_image": {
+              "asset_id": "def_standto_arcs",
+              "alt_i18n": {
+                "en": "Top-down defensive trench diagram showing weapons laid along the centre of their Primary Arcs with Primary and Secondary arcs converging on the Killing Zone."
+              }
             }
           },
           {
@@ -6434,6 +6501,12 @@
             },
             "back_i18n": {
               "en": "Section = 4 trenches ~10 m apart; ~150-200 m between sections; Platoon in open country = up to ~300 m frontage x ~100 m depth."
+            },
+            "back_image": {
+              "asset_id": "def_platoon_dimensions",
+              "alt_i18n": {
+                "en": "Top-down schematic of platoon defensive dimensions in open country: up to 300 m frontage by 100 m depth, 150-200 m between sections, and 4 trenches 10 m apart per section."
+              }
             }
           },
           {
@@ -6985,7 +7058,12 @@
       "explanation_i18n": {
         "en": "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Always consult official B-GL-385-004/PT-001 tables for exact range-by-range beaten-zone dimensions."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "gm_cone_of_fire",
+        "gm_beaten_zone_range",
+        "gm_beaten_zone_slope",
+        "gm_graze_vs_catch"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -6997,6 +7075,12 @@
             },
             "back_i18n": {
               "en": "Group of slightly differing trajectories formed by rounds fired in a burst (due to vibration, ammo variation & atmosphere); vertical dispersion exceeds horizontal dispersion."
+            },
+            "back_image": {
+              "asset_id": "gm_cone_of_fire",
+              "alt_i18n": {
+                "en": "Ballistic diagram of the Cone of Fire in side profile and cross-section showing vertical dispersion exceeding horizontal dispersion."
+              }
             }
           },
           {
@@ -7006,6 +7090,12 @@
             },
             "back_i18n": {
               "en": "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). Consult B-GL-385-004/PT-001 for range tables."
+            },
+            "back_image": {
+              "asset_id": "gm_beaten_zone_range",
+              "alt_i18n": {
+                "en": "Diagram comparing short-range flat trajectory (long, narrow beaten zone) with long-range steeper descent (shorter, wider beaten zone)."
+              }
             }
           },
           {
@@ -7015,6 +7105,12 @@
             },
             "back_i18n": {
               "en": "Firing down a uniform slope matching trajectory ELONGATES the beaten zone (ideal); firing into rising ground or high-to-low across a valley SHORTENS the beaten zone."
+            },
+            "back_image": {
+              "asset_id": "gm_beaten_zone_slope",
+              "alt_i18n": {
+                "en": "Diagram comparing a uniform down-slope elongating the beaten zone with rising ground compressing and shortening the beaten zone."
+              }
             }
           },
           {
@@ -7024,6 +7120,12 @@
             },
             "back_i18n": {
               "en": "First/Last Graze = nearest and farthest ground impacts; First/Last Catch = nearest and farthest impacts against a standing target."
+            },
+            "back_image": {
+              "asset_id": "gm_graze_vs_catch",
+              "alt_i18n": {
+                "en": "Side-profile ballistic diagram illustrating First Catch and Last Catch against standing target silhouettes versus First Graze and Last Graze on the ground."
+              }
             }
           }
         ]
@@ -7257,7 +7359,12 @@
       "explanation_i18n": {
         "en": "Enfilade fire is the gold standard of machine gun employment because it aligns the long axis of the beaten zone directly along the long axis of the enemy formation, maximizing hits per burst."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "gm_classes_ground",
+        "gm_classes_target",
+        "gm_enfilade_rule",
+        "gm_classes_weapon"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -7269,6 +7376,12 @@
             },
             "back_i18n": {
               "en": "1. Grazing Fire (cone stays low over wide danger space)  |  2. Plunging Fire (steep descent confining danger space to beaten zone)."
+            },
+            "back_image": {
+              "asset_id": "gm_classes_ground",
+              "alt_i18n": {
+                "en": "Side-profile diagram comparing Grazing Fire (low cone with wide danger space) against Plunging Fire (steep descent with confined danger space)."
+              }
             }
           },
           {
@@ -7278,6 +7391,12 @@
             },
             "back_i18n": {
               "en": "1. Enfilade (MOST DESIRABLE: long axis of beaten zone matches long axis of target), 2. Frontal (90 deg to target front), 3. Flanking (against target flank), 4. Oblique (angle other than 90 deg)."
+            },
+            "back_image": {
+              "asset_id": "gm_classes_target",
+              "alt_i18n": {
+                "en": "Four-panel top-down diagram illustrating Enfilade, Frontal, Flanking, and Oblique fire relative to an enemy target."
+              }
             }
           },
           {
@@ -7287,6 +7406,12 @@
             },
             "back_i18n": {
               "en": "Enfilade depends on target formation: FRONTAL fire on an enemy COLUMN is enfilade, AND FLANKING fire on an enemy LINE is enfilade."
+            },
+            "back_image": {
+              "asset_id": "gm_enfilade_rule",
+              "alt_i18n": {
+                "en": "Two-panel top-down diagram showing Frontal fire on an enemy column and Flanking fire on an enemy extended line both achieving Enfilade."
+              }
             }
           },
           {
@@ -7296,6 +7421,12 @@
             },
             "back_i18n": {
               "en": "1. Fixed (point), 2. Traversing (wide — change direction, constant elevation), 3. Searching (deep — change elevation, constant direction), 4. Traversing & Searching (wide & deep/oblique), 5. Swinging Traverse / Free Gun (moving targets)."
+            },
+            "back_image": {
+              "asset_id": "gm_classes_weapon",
+              "alt_i18n": {
+                "en": "Top-down diagram of the five weapon manipulation classes: Fixed, Traversing, Searching, Traversing and Searching, and Swinging Traverse."
+              }
             }
           }
         ]
@@ -8739,7 +8870,7 @@
       "verification": {
         "status": "confirmed",
         "gate_ids": [],
-        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+        "notes": "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
       },
       "prompt_i18n": {
         "en": "Review these core patrol control & alert hand signals, then confirm recall."
@@ -8747,7 +8878,12 @@
       "explanation_i18n": {
         "en": "Every dismounted hand signal is acknowledged with a thumbs-up and relayed down the patrol. Distinguish RV (waist + point) from ORV (shoulder, no point)."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "hs_acknowledge",
+        "hs_halt_freeze",
+        "hs_enemy",
+        "hs_rv_vs_orv"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -8762,6 +8898,12 @@
             },
             "cue_i18n": {
               "en": "B-GL-392-004/FP-001 para 73"
+            },
+            "back_image": {
+              "asset_id": "hs_acknowledge",
+              "alt_i18n": {
+                "en": "Instructional illustration of the ACKNOWLEDGE hand signal: right hand raised giving a thumbs-up."
+              }
             }
           },
           {
@@ -8771,6 +8913,12 @@
             },
             "back_i18n": {
               "en": "Hand held up, fingers together, open palm."
+            },
+            "back_image": {
+              "asset_id": "hs_halt_freeze",
+              "alt_i18n": {
+                "en": "Instructional illustration of the HALT / FREEZE hand signal: hand held up with fingers together and open palm facing forward."
+              }
             }
           },
           {
@@ -8780,6 +8928,12 @@
             },
             "back_i18n": {
               "en": "Thumb down."
+            },
+            "back_image": {
+              "asset_id": "hs_enemy",
+              "alt_i18n": {
+                "en": "Instructional illustration of the ENEMY hand signal: arm extended with fist closed and thumb pointing straight down."
+              }
             }
           },
           {
@@ -8789,6 +8943,12 @@
             },
             "back_i18n": {
               "en": "RV: hand circled waist-high, then point to RV. ORV: same circling signal shoulder-high without the point."
+            },
+            "back_image": {
+              "asset_id": "hs_rv_vs_orv",
+              "alt_i18n": {
+                "en": "Two-panel instructional illustration comparing RV (hand circled waist-high then pointing) with ORV (hand circled shoulder-high without pointing)."
+              }
             }
           }
         ]
@@ -8889,7 +9049,7 @@
       "verification": {
         "status": "confirmed",
         "gate_ids": [],
-        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+        "notes": "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
       },
       "prompt_i18n": {
         "en": "Review these CAF dismounted formation and pace hand signals, then confirm recall."
@@ -8897,7 +9057,13 @@
       "explanation_i18n": {
         "en": "Formation and pace signals come from B-GL-392-004/FP-001 Fig 4-13. Rehearse only the signals needed for the patrol and look both forward and backward to relay every signal."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "hs_single_file",
+        "hs_extended_line",
+        "hs_arrowhead_spearhead",
+        "hs_diamond",
+        "hs_hurry_slow"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -8909,6 +9075,12 @@
             },
             "back_i18n": {
               "en": "Open hand, one arm swinging front-to-back."
+            },
+            "back_image": {
+              "asset_id": "hs_single_file",
+              "alt_i18n": {
+                "en": "Instructional illustration of the SINGLE FILE hand signal: open hand on one arm swinging front-to-back along the side."
+              }
             }
           },
           {
@@ -8918,6 +9090,12 @@
             },
             "back_i18n": {
               "en": "Both arms raised horizontally to the sides."
+            },
+            "back_image": {
+              "asset_id": "hs_extended_line",
+              "alt_i18n": {
+                "en": "Instructional illustration of the EXTENDED LINE hand signal: both arms raised horizontally to the sides at shoulder height."
+              }
             }
           },
           {
@@ -8927,6 +9105,12 @@
             },
             "back_i18n": {
               "en": "ARROWHEAD: both arms held backwards or forwards at 45 degrees. SPEARHEAD: Arrowhead plus indicating gun group to move in at the rear."
+            },
+            "back_image": {
+              "asset_id": "hs_arrowhead_spearhead",
+              "alt_i18n": {
+                "en": "Instructional illustration of the ARROWHEAD hand signal: both arms held straight outward at 45 degrees from the torso."
+              }
             }
           },
           {
@@ -8936,6 +9120,12 @@
             },
             "back_i18n": {
               "en": "Arms raised slightly, bent above head forming a diamond."
+            },
+            "back_image": {
+              "asset_id": "hs_diamond",
+              "alt_i18n": {
+                "en": "Instructional illustration of the DIAMOND formation hand signal: both arms raised and bent overhead with fingertips meeting to form a diamond."
+              }
             }
           },
           {
@@ -8945,6 +9135,12 @@
             },
             "back_i18n": {
               "en": "HURRY UP: clenched fist moved up and down quickly. SLOW DOWN: open palm moved slowly up and down."
+            },
+            "back_image": {
+              "asset_id": "hs_hurry_slow",
+              "alt_i18n": {
+                "en": "Two-panel instructional illustration comparing HURRY UP (clenched fist pumping vertically) with SLOW DOWN (open palm facing down moving slowly up and down)."
+              }
             }
           }
         ]
@@ -9045,7 +9241,7 @@
       "verification": {
         "status": "confirmed",
         "gate_ids": [],
-        "notes": "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+        "notes": "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
       },
       "prompt_i18n": {
         "en": "Review patrol group, obstacle, and night/silent-count signals, then confirm recall."
@@ -9053,7 +9249,11 @@
       "explanation_i18n": {
         "en": "Distinguish OBSTACLE ('X' with weapon) from MINES (open flower palm down), and Pl WO (3 fingers against arm) from Pl/Ptl Comd (2 fingers on shoulder) and Sect Comd (2 fingers against arm)."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "hs_patrol_groups",
+        "hs_ogp_recce",
+        "hs_obstacle_mines_ambush"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -9065,6 +9265,12 @@
             },
             "back_i18n": {
               "en": "RECCE GROUP: clenched fist, forefinger upright. ASSAULT GROUP: clenched fist. SUPPORT / GUN GROUP: fingers forming a 'V'."
+            },
+            "back_image": {
+              "asset_id": "hs_patrol_groups",
+              "alt_i18n": {
+                "en": "Three-panel instructional illustration of patrol group hand signals: Recce Group (clenched fist with upright index finger), Assault Group (clenched fist), and Support/Gun Group (two fingers forming a V)."
+              }
             }
           },
           {
@@ -9074,6 +9280,12 @@
             },
             "back_i18n": {
               "en": "O GROUP: hand open/closed in a 'talking' motion. RECCE: hand held up to eye like a monocle."
+            },
+            "back_image": {
+              "asset_id": "hs_ogp_recce",
+              "alt_i18n": {
+                "en": "Two-panel instructional illustration comparing O GROUP (hand opening and closing in a talking motion) with RECCE (curled hand held to the eye like a monocle)."
+              }
             }
           },
           {
@@ -9083,6 +9295,12 @@
             },
             "back_i18n": {
               "en": "OBSTACLE: arm crossed with weapon forming an 'X'. MINES: open flower, fingers open, palm down. AMBUSH: hand held to chin, palm in, fingers open (ENEMY AMBUSH = preceded by ENEMY thumb-down)."
+            },
+            "back_image": {
+              "asset_id": "hs_obstacle_mines_ambush",
+              "alt_i18n": {
+                "en": "Three-panel instructional illustration comparing OBSTACLE (forearm crossed with rifle forming an X), MINES (hand palm down with fingers spread like an open flower), and AMBUSH (open hand held to chin, palm inward)."
+              }
             }
           },
           {
@@ -10649,7 +10867,12 @@
       "explanation_i18n": {
         "en": "Two high-frequency mistakes to avoid: Phase Lines never imply an automatic halt (report crossing only unless ordered), and a Defensive Position oval puts the unit-size gap on the side AWAY from the enemy."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "cm_flot_vs_feba",
+        "cm_pl_and_ld",
+        "cm_lateral_boundaries",
+        "sym_defensive_oval"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -10661,6 +10884,12 @@
             },
             "back_i18n": {
               "en": "FLOT (Forward Line of Own Troops) is drawn in BLUE. FEBA (Forward Edge of the Battle Area) is drawn in BLACK (RED for enemy FEBA)."
+            },
+            "back_image": {
+              "asset_id": "cm_flot_vs_feba",
+              "alt_i18n": {
+                "en": "Diagram contrasting blue FLOT, black friendly FEBA, and red enemy FEBA overlay lines."
+              }
             }
           },
           {
@@ -10670,6 +10899,12 @@
             },
             "back_i18n": {
               "en": "PL = BLACK line with code word at BOTH ends; units report crossing and do NOT halt unless ordered. LD = a Phase Line marked 'LD'."
+            },
+            "back_image": {
+              "asset_id": "cm_pl_and_ld",
+              "alt_i18n": {
+                "en": "Diagram showing a black Line of Departure (LD) and Phase Line (PL OAK) labeled at both ends with a friendly movement arrow crossing both."
+              }
             }
           },
           {
@@ -10679,6 +10914,12 @@
             },
             "back_i18n": {
               "en": "Drawn in BLACK with the echelon size indicator along the line. Solid = present boundary; Dashed = planned or on-order boundary."
+            },
+            "back_image": {
+              "asset_id": "cm_lateral_boundaries",
+              "alt_i18n": {
+                "en": "Diagram comparing solid black present lateral boundaries and dashed black planned/on-order lateral boundaries with echelon size indicators."
+              }
             }
           },
           {
@@ -10688,6 +10929,12 @@
             },
             "back_i18n": {
               "en": "Drawn in affiliation colour with a gap on the side AWAY from the enemy containing the unit size indicator in BLACK."
+            },
+            "back_image": {
+              "asset_id": "sym_defensive_oval",
+              "alt_i18n": {
+                "en": "Diagram of a blue friendly defensive position oval with enemy direction above and an open gap at the bottom containing black platoon size dots."
+              }
             }
           }
         ]
@@ -10795,7 +11042,11 @@
       "explanation_i18n": {
         "en": "Per B-GL-331-003/FP-001, ALL obstacles are GREEN, CBRN is YELLOW, tactical task graphics are BLACK (with 'ENY' for enemy tasks), and dense overlays are split by function (Ops, Fire Plan, Intel, Route) to avoid clutter."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "col_green_obstacles",
+        "cm_enemy_task_graphic",
+        "col_yellow_cbrn"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -10807,6 +11058,12 @@
             },
             "back_i18n": {
               "en": "Neutral forces AND ALL OBSTACLES (minefields, wire, roadblocks, craters) — whether friendly or enemy."
+            },
+            "back_image": {
+              "asset_id": "col_green_obstacles",
+              "alt_i18n": {
+                "en": "Diagram showing green used for neutral forces and all obstacles including minefields, wire, roadblocks, and craters."
+              }
             }
           },
           {
@@ -10816,6 +11073,12 @@
             },
             "back_i18n": {
               "en": "Tactical task graphics and control measures are drawn in BLACK; enemy task graphics are annotated 'ENY' in black."
+            },
+            "back_image": {
+              "asset_id": "cm_enemy_task_graphic",
+              "alt_i18n": {
+                "en": "Diagram showing enemy Block and Fix tactical task graphics drawn strictly in black and explicitly annotated ENY."
+              }
             }
           },
           {
@@ -10825,6 +11088,12 @@
             },
             "back_i18n": {
               "en": "Unknown affiliation frames AND all CBRN/NBC contaminated areas or events."
+            },
+            "back_image": {
+              "asset_id": "col_yellow_cbrn",
+              "alt_i18n": {
+                "en": "Diagram showing yellow used for unknown affiliation quatrefoil frames and CBRN/NBC contaminated hazard areas."
+              }
             }
           },
           {
@@ -11405,7 +11674,9 @@
       "explanation_i18n": {
         "en": "CAF patrolling doctrine (B-GL-392-004/FP-001 para 82) uses the Five-Point Contingency Plan closing with 'Confirm what I've just said' whenever any element separates from the main body."
       },
-      "asset_refs": [],
+      "asset_refs": [
+        "orv_four_formations"
+      ],
       "is_active": true,
       "exercise_type": "flashcards",
       "payload": {
@@ -11426,6 +11697,12 @@
             },
             "back_i18n": {
               "en": "Circle, Box, Triangle, and Long Halt (Cigar) — with the support element placed at or near 12 o'clock (direction of objective / most likely contact)."
+            },
+            "back_image": {
+              "asset_id": "orv_four_formations",
+              "alt_i18n": {
+                "en": "Schematic of the four platoon ORV formations — Circle, Box, Triangle, and Long Halt (Cigar) — each showing the Support Element positioned at 12 o'clock toward the objective."
+              }
             }
           },
           {

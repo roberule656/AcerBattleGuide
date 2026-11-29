@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="34" text-anchor="middle" class="title">FOUR ACCEPTABLE PLATOON ORV FORMATIONS (B-GL-392-004)</text>
+
+    <!-- Circle -->
+    <rect x="28" y="54" width="174" height="330" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="115" y="80" text-anchor="middle" class="label">1. CIRCLE</text>
+    <line x1="115" y1="120" x2="115" y2="94" stroke="#C82828" stroke-width="2.5" marker-end="url(#arr-red)" />
+    <text x="115" y="136" text-anchor="middle" class="small" fill="#C82828">12:00 OBJ</text>
+    <circle cx="115" cy="235" r="56" fill="#D9F2E4" fill-opacity="0.55" stroke="#2E5A3E" stroke-width="3.5" />
+    <rect x="92" y="166" width="46" height="22" rx="5" fill="#2E5A3E" />
+    <text x="115" y="181" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">SUP</text>
+    <text x="115" y="240" text-anchor="middle" class="small">HQ</text>
+    <text x="115" y="330" text-anchor="middle" class="small">All-round</text>
+    <text x="115" y="348" text-anchor="middle" class="small">360° perimeter</text>
+
+    <!-- Box -->
+    <rect x="218" y="54" width="174" height="330" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="305" y="80" text-anchor="middle" class="label">2. BOX</text>
+    <line x1="305" y1="120" x2="305" y2="94" stroke="#C82828" stroke-width="2.5" marker-end="url(#arr-red)" />
+    <text x="305" y="136" text-anchor="middle" class="small" fill="#C82828">12:00 OBJ</text>
+    <rect x="255" y="180" width="100" height="108" rx="6" fill="#D9F2E4" fill-opacity="0.55" stroke="#2E5A3E" stroke-width="3.5" />
+    <rect x="282" y="168" width="46" height="22" rx="5" fill="#2E5A3E" />
+    <text x="305" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">SUP</text>
+    <text x="305" y="239" text-anchor="middle" class="small">HQ</text>
+    <text x="305" y="330" text-anchor="middle" class="small">4 defined sides /</text>
+    <text x="305" y="348" text-anchor="middle" class="small">clear corners</text>
+
+    <!-- Triangle -->
+    <rect x="408" y="54" width="174" height="330" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="495" y="80" text-anchor="middle" class="label">3. TRIANGLE</text>
+    <line x1="495" y1="120" x2="495" y2="94" stroke="#C82828" stroke-width="2.5" marker-end="url(#arr-red)" />
+    <text x="495" y="136" text-anchor="middle" class="small" fill="#C82828">12:00 OBJ</text>
+    <polygon points="495,176 555,286 435,286" fill="#D9F2E4" fill-opacity="0.55" stroke="#2E5A3E" stroke-width="3.5" />
+    <rect x="472" y="166" width="46" height="22" rx="5" fill="#2E5A3E" />
+    <text x="495" y="181" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">SUP</text>
+    <text x="495" y="252" text-anchor="middle" class="small">HQ</text>
+    <text x="495" y="330" text-anchor="middle" class="small">Matches Patrol Base</text>
+    <text x="495" y="348" text-anchor="middle" class="small">triangle drill</text>
+
+    <!-- Long Halt (Cigar) -->
+    <rect x="598" y="54" width="174" height="330" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="685" y="80" text-anchor="middle" class="label">4. CIGAR</text>
+    <line x1="685" y1="120" x2="685" y2="94" stroke="#C82828" stroke-width="2.5" marker-end="url(#arr-red)" />
+    <text x="685" y="136" text-anchor="middle" class="small" fill="#C82828">12:00 OBJ</text>
+    <rect x="653" y="168" width="64" height="132" rx="32" fill="#D9F2E4" fill-opacity="0.55" stroke="#2E5A3E" stroke-width="3.5" />
+    <rect x="662" y="164" width="46" height="22" rx="5" fill="#2E5A3E" />
+    <text x="685" y="179" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">SUP</text>
+    <text x="685" y="242" text-anchor="middle" class="small">HQ</text>
+    <text x="685" y="330" text-anchor="middle" class="small">Long Halt / Cigar</text>
+    <text x="685" y="348" text-anchor="middle" class="small">(narrow terrain)</text>
+
+    <rect x="28" y="400" width="744" height="54" rx="8" fill="#EFECE3" stroke="#D6D2C4" stroke-width="1.5" />
+    <text x="400" y="432" text-anchor="middle" class="label">Support Element (SUP) positioned at or near 12 o'clock toward objective / most likely contact.</text>
+  
+</svg>
