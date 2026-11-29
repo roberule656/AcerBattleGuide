@@ -14,7 +14,7 @@ classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
   gate_ids: []
-  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+  notes: "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
 prompt_i18n:
   en: "Review these core patrol control & alert hand signals, then confirm recall."
 payload:
@@ -26,24 +26,44 @@ payload:
         en: "Thumbs up (mandatory reply to every hand signal, then relay rearward)."
       cue_i18n:
         en: "B-GL-392-004/FP-001 para 73"
+      back_image:
+        asset_id: "hs_acknowledge"
+        alt_i18n:
+          en: "Instructional illustration of the ACKNOWLEDGE hand signal: right hand raised giving a thumbs-up."
     - card_id: "hs-fc-halt"
       front_i18n:
         en: "HALT / FREEZE"
       back_i18n:
         en: "Hand held up, fingers together, open palm."
+      back_image:
+        asset_id: "hs_halt_freeze"
+        alt_i18n:
+          en: "Instructional illustration of the HALT / FREEZE hand signal: hand held up with fingers together and open palm facing forward."
     - card_id: "hs-fc-enemy"
       front_i18n:
         en: "ENEMY"
       back_i18n:
         en: "Thumb down."
+      back_image:
+        asset_id: "hs_enemy"
+        alt_i18n:
+          en: "Instructional illustration of the ENEMY hand signal: arm extended with fist closed and thumb pointing straight down."
     - card_id: "hs-fc-rv-orv"
       front_i18n:
         en: "RV vs. ORV"
       back_i18n:
         en: "RV: hand circled waist-high, then point to RV. ORV: same circling signal shoulder-high without the point."
+      back_image:
+        asset_id: "hs_rv_vs_orv"
+        alt_i18n:
+          en: "Two-panel instructional illustration comparing RV (hand circled waist-high then pointing) with ORV (hand circled shoulder-high without pointing)."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Every dismounted hand signal is acknowledged with a thumbs-up and relayed down the patrol. Distinguish RV (waist + point) from ORV (shoulder, no point)."
-asset_refs: []
+asset_refs:
+  - "hs_acknowledge"
+  - "hs_halt_freeze"
+  - "hs_enemy"
+  - "hs_rv_vs_orv"
 is_active: true

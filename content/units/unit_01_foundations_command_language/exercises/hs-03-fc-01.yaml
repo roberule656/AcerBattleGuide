@@ -15,7 +15,7 @@ classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
   gate_ids: []
-  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+  notes: "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
 prompt_i18n:
   en: "Review patrol group, obstacle, and night/silent-count signals, then confirm recall."
 payload:
@@ -25,16 +25,28 @@ payload:
         en: "RECCE GROUP vs. ASSAULT GROUP vs. SUPPORT / GUN GROUP"
       back_i18n:
         en: "RECCE GROUP: clenched fist, forefinger upright. ASSAULT GROUP: clenched fist. SUPPORT / GUN GROUP: fingers forming a 'V'."
+      back_image:
+        asset_id: "hs_patrol_groups"
+        alt_i18n:
+          en: "Three-panel instructional illustration of patrol group hand signals: Recce Group (clenched fist with upright index finger), Assault Group (clenched fist), and Support/Gun Group (two fingers forming a V)."
     - card_id: "hs-fc-ogp-recce"
       front_i18n:
         en: "O GROUP vs. RECCE"
       back_i18n:
         en: "O GROUP: hand open/closed in a 'talking' motion. RECCE: hand held up to eye like a monocle."
+      back_image:
+        asset_id: "hs_ogp_recce"
+        alt_i18n:
+          en: "Two-panel instructional illustration comparing O GROUP (hand opening and closing in a talking motion) with RECCE (curled hand held to the eye like a monocle)."
     - card_id: "hs-fc-obs-mines"
       front_i18n:
         en: "OBSTACLE vs. MINES vs. AMBUSH"
       back_i18n:
         en: "OBSTACLE: arm crossed with weapon forming an 'X'. MINES: open flower, fingers open, palm down. AMBUSH: hand held to chin, palm in, fingers open (ENEMY AMBUSH = preceded by ENEMY thumb-down)."
+      back_image:
+        asset_id: "hs_obstacle_mines_ambush"
+        alt_i18n:
+          en: "Three-panel instructional illustration comparing OBSTACLE (forearm crossed with rifle forming an X), MINES (hand palm down with fingers spread like an open flower), and AMBUSH (open hand held to chin, palm inward)."
     - card_id: "hs-fc-night-light"
       front_i18n:
         en: "Light Recognition Signal (Night)"
@@ -49,5 +61,8 @@ grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Distinguish OBSTACLE ('X' with weapon) from MINES (open flower palm down), and Pl WO (3 fingers against arm) from Pl/Ptl Comd (2 fingers on shoulder) and Sect Comd (2 fingers against arm)."
-asset_refs: []
+asset_refs:
+  - "hs_patrol_groups"
+  - "hs_ogp_recce"
+  - "hs_obstacle_mines_ambush"
 is_active: true

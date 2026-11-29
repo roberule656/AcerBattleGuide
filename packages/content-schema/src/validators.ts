@@ -202,6 +202,21 @@ export function validateReferentialIntegrity(bundle: ContentBundle): ValidationI
         });
       }
     }
+    if (ex.exercise_type === 'flashcards') {
+      const assetRefSet = new Set(ex.asset_refs);
+      for (const card of ex.payload.cards) {
+        for (const img of [card.front_image, card.back_image]) {
+          if (img && !assetRefSet.has(img.asset_id)) {
+            issues.push({
+              code: 'FLASHCARD_IMAGE_MISSING_ASSET_REF',
+              severity: 'error',
+              source: ex.exercise_id,
+              message: `Flashcard "${ex.exercise_id}" card "${card.card_id}" references image "${img.asset_id}" not listed in asset_refs`,
+            });
+          }
+        }
+      }
+    }
     if (ex.exercise_type === 'mcq' || ex.exercise_type === 'short_scenario_drill') {
       const optionIds = new Set(ex.payload.options.map((o) => o.id));
       if (!optionIds.has(ex.grading_rubric.correct_option_id)) {

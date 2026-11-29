@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="34" text-anchor="middle" class="title">CLASSES OF FIRE — WEAPON MANIPULATION (TOP-DOWN)</text>
+
+    <!-- 1 Fixed -->
+    <rect x="26" y="54" width="236" height="186" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="144" y="80" text-anchor="middle" class="label">1. FIXED</text>
+    <circle cx="144" cy="204" r="8" fill="#2E5A3E" />
+    <line x1="144" y1="194" x2="144" y2="146" stroke="#1A211E" stroke-width="2.5" />
+    <ellipse cx="144" cy="126" rx="14" ry="24" fill="#FADADA" stroke="#C82828" stroke-width="2.5" />
+    <text x="144" y="228" text-anchor="middle" class="small">Single point target</text>
+
+    <!-- 2 Traversing -->
+    <rect x="282" y="54" width="236" height="186" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="400" y="80" text-anchor="middle" class="label">2. TRAVERSING</text>
+    <circle cx="400" cy="204" r="8" fill="#2E5A3E" />
+    <line x1="400" y1="194" x2="340" y2="132" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="400" y1="194" x2="460" y2="132" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="4,3" />
+    <ellipse cx="342" cy="126" rx="12" ry="20" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="380" cy="126" rx="12" ry="20" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="420" cy="126" rx="12" ry="20" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="458" cy="126" rx="12" ry="20" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <line x1="336" y1="96" x2="464" y2="96" stroke="#1E64C8" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)" />
+    <text x="400" y="228" text-anchor="middle" class="small">Wide target (direction changes)</text>
+
+    <!-- 3 Searching -->
+    <rect x="538" y="54" width="236" height="186" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="656" y="80" text-anchor="middle" class="label">3. SEARCHING</text>
+    <circle cx="656" cy="204" r="8" fill="#2E5A3E" />
+    <line x1="656" y1="194" x2="656" y2="104" stroke="#1A211E" stroke-width="2" stroke-dasharray="4,3" />
+    <ellipse cx="656" cy="108" rx="11" ry="15" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="656" cy="136" rx="11" ry="15" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="656" cy="164" rx="11" ry="15" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <line x1="690" y1="100" x2="690" y2="174" stroke="#1E64C8" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)" />
+    <text x="656" y="228" text-anchor="middle" class="small">Deep target (elevation changes)</text>
+
+    <!-- 4 Traversing & Searching -->
+    <rect x="64" y="260" width="320" height="192" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="224" y="286" text-anchor="middle" class="label">4. TRAVERSING &amp; SEARCHING</text>
+    <circle cx="224" cy="414" r="8" fill="#2E5A3E" />
+    <ellipse cx="144" cy="364" rx="13" ry="18" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="196" cy="346" rx="13" ry="18" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="248" cy="328" rx="13" ry="18" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <ellipse cx="300" cy="312" rx="13" ry="18" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <line x1="138" y1="340" x2="294" y2="292" stroke="#1E64C8" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)" />
+    <text x="224" y="440" text-anchor="middle" class="small">Wide &amp; deep / oblique target</text>
+
+    <!-- 5 Swinging Traverse / Free Gun -->
+    <rect x="416" y="260" width="320" height="192" rx="10" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="576" y="286" text-anchor="middle" class="label">5. SWINGING TRAVERSE (FREE GUN)</text>
+    <circle cx="576" cy="414" r="8" fill="#2E5A3E" />
+    <path d="M 476 346 Q 576 296, 676 346" fill="none" stroke="#C82828" stroke-width="4" stroke-dasharray="8,5" marker-end="url(#arr-red)" />
+    <line x1="576" y1="404" x2="492" y2="344" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="576" y1="404" x2="660" y2="344" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="4,3" />
+    <rect x="650" y="330" width="34" height="20" rx="4" fill="#C82828" />
+    <text x="576" y="440" text-anchor="middle" class="small">Smoothly tracks moving targets</text>
+  
+</svg>

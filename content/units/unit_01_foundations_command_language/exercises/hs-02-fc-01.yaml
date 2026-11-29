@@ -15,7 +15,7 @@ classification_attestation: "unclassified_public"
 verification:
   status: "confirmed"
   gate_ids: []
-  notes: "Confirmed (V-02 cleared by MorganCameron; SVG silhouette art production from annex plates still pending)."
+  notes: "Confirmed (V-02 cleared by MorganCameron; unclassified instructional hand-signal illustrations attached)."
 prompt_i18n:
   en: "Review these CAF dismounted formation and pace hand signals, then confirm recall."
 payload:
@@ -25,29 +25,54 @@ payload:
         en: "SINGLE FILE"
       back_i18n:
         en: "Open hand, one arm swinging front-to-back."
+      back_image:
+        asset_id: "hs_single_file"
+        alt_i18n:
+          en: "Instructional illustration of the SINGLE FILE hand signal: open hand on one arm swinging front-to-back along the side."
     - card_id: "hs-fc-ext-line"
       front_i18n:
         en: "EXTENDED LINE"
       back_i18n:
         en: "Both arms raised horizontally to the sides."
+      back_image:
+        asset_id: "hs_extended_line"
+        alt_i18n:
+          en: "Instructional illustration of the EXTENDED LINE hand signal: both arms raised horizontally to the sides at shoulder height."
     - card_id: "hs-fc-arrowhead"
       front_i18n:
         en: "ARROWHEAD vs. SPEARHEAD"
       back_i18n:
         en: "ARROWHEAD: both arms held backwards or forwards at 45 degrees. SPEARHEAD: Arrowhead plus indicating gun group to move in at the rear."
+      back_image:
+        asset_id: "hs_arrowhead_spearhead"
+        alt_i18n:
+          en: "Instructional illustration of the ARROWHEAD hand signal: both arms held straight outward at 45 degrees from the torso."
     - card_id: "hs-fc-diamond"
       front_i18n:
         en: "DIAMOND"
       back_i18n:
         en: "Arms raised slightly, bent above head forming a diamond."
+      back_image:
+        asset_id: "hs_diamond"
+        alt_i18n:
+          en: "Instructional illustration of the DIAMOND formation hand signal: both arms raised and bent overhead with fingertips meeting to form a diamond."
     - card_id: "hs-fc-pace"
       front_i18n:
         en: "HURRY UP vs. SLOW DOWN"
       back_i18n:
         en: "HURRY UP: clenched fist moved up and down quickly. SLOW DOWN: open palm moved slowly up and down."
+      back_image:
+        asset_id: "hs_hurry_slow"
+        alt_i18n:
+          en: "Two-panel instructional illustration comparing HURRY UP (clenched fist pumping vertically) with SLOW DOWN (open palm facing down moving slowly up and down)."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Formation and pace signals come from B-GL-392-004/FP-001 Fig 4-13. Rehearse only the signals needed for the patrol and look both forward and backward to relay every signal."
-asset_refs: []
+asset_refs:
+  - "hs_single_file"
+  - "hs_extended_line"
+  - "hs_arrowhead_spearhead"
+  - "hs_diamond"
+  - "hs_hurry_slow"
 is_active: true

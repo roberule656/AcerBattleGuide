@@ -25,24 +25,44 @@ payload:
         en: "Classes of Fire — With Respect to GROUND"
       back_i18n:
         en: "1. Grazing Fire (cone stays low over wide danger space)  |  2. Plunging Fire (steep descent confining danger space to beaten zone)."
+      back_image:
+        asset_id: "gm_classes_ground"
+        alt_i18n:
+          en: "Side-profile diagram comparing Grazing Fire (low cone with wide danger space) against Plunging Fire (steep descent with confined danger space)."
     - card_id: "cls-target"
       front_i18n:
         en: "Classes of Fire — With Respect to TARGET"
       back_i18n:
         en: "1. Enfilade (MOST DESIRABLE: long axis of beaten zone matches long axis of target), 2. Frontal (90 deg to target front), 3. Flanking (against target flank), 4. Oblique (angle other than 90 deg)."
+      back_image:
+        asset_id: "gm_classes_target"
+        alt_i18n:
+          en: "Four-panel top-down diagram illustrating Enfilade, Frontal, Flanking, and Oblique fire relative to an enemy target."
     - card_id: "cls-enfilade-rule"
       front_i18n:
         en: "When is Frontal or Flanking Fire also Enfilade?"
       back_i18n:
         en: "Enfilade depends on target formation: FRONTAL fire on an enemy COLUMN is enfilade, AND FLANKING fire on an enemy LINE is enfilade."
+      back_image:
+        asset_id: "gm_enfilade_rule"
+        alt_i18n:
+          en: "Two-panel top-down diagram showing Frontal fire on an enemy column and Flanking fire on an enemy extended line both achieving Enfilade."
     - card_id: "cls-weapon"
       front_i18n:
         en: "Classes of Fire — With Respect to WEAPON (Manipulation)"
       back_i18n:
         en: "1. Fixed (point), 2. Traversing (wide — change direction, constant elevation), 3. Searching (deep — change elevation, constant direction), 4. Traversing & Searching (wide & deep/oblique), 5. Swinging Traverse / Free Gun (moving targets)."
+      back_image:
+        asset_id: "gm_classes_weapon"
+        alt_i18n:
+          en: "Top-down diagram of the five weapon manipulation classes: Fixed, Traversing, Searching, Traversing and Searching, and Swinging Traverse."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Enfilade fire is the gold standard of machine gun employment because it aligns the long axis of the beaten zone directly along the long axis of the enemy formation, maximizing hits per burst."
-asset_refs: []
+asset_refs:
+  - "gm_classes_ground"
+  - "gm_classes_target"
+  - "gm_enfilade_rule"
+  - "gm_classes_weapon"
 is_active: true

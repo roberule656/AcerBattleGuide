@@ -23,16 +23,28 @@ payload:
         en: "What Does GREEN Represent on a Map Trace?"
       back_i18n:
         en: "Neutral forces AND ALL OBSTACLES (minefields, wire, roadblocks, craters) — whether friendly or enemy."
+      back_image:
+        asset_id: "col_green_obstacles"
+        alt_i18n:
+          en: "Diagram showing green used for neutral forces and all obstacles including minefields, wire, roadblocks, and craters."
     - card_id: "col-black-eny"
       front_i18n:
         en: "How Are Enemy Tactical Task Graphics Drawn?"
       back_i18n:
         en: "Tactical task graphics and control measures are drawn in BLACK; enemy task graphics are annotated 'ENY' in black."
+      back_image:
+        asset_id: "cm_enemy_task_graphic"
+        alt_i18n:
+          en: "Diagram showing enemy Block and Fix tactical task graphics drawn strictly in black and explicitly annotated ENY."
     - card_id: "col-yellow"
       front_i18n:
         en: "What Does YELLOW Represent on a Map Trace?"
       back_i18n:
         en: "Unknown affiliation frames AND all CBRN/NBC contaminated areas or events."
+      back_image:
+        asset_id: "col_yellow_cbrn"
+        alt_i18n:
+          en: "Diagram showing yellow used for unknown affiliation quatrefoil frames and CBRN/NBC contaminated hazard areas."
     - card_id: "col-traces"
       front_i18n:
         en: "Four Common Platoon / Section Traces"
@@ -42,5 +54,8 @@ grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Per B-GL-331-003/FP-001, ALL obstacles are GREEN, CBRN is YELLOW, tactical task graphics are BLACK (with 'ENY' for enemy tasks), and dense overlays are split by function (Ops, Fire Plan, Intel, Route) to avoid clutter."
-asset_refs: []
+asset_refs:
+  - "col_green_obstacles"
+  - "cm_enemy_task_graphic"
+  - "col_yellow_cbrn"
 is_active: true

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title">DEFENSIVE POSITION OVAL (B-GL-331-003)</text>
+
+    <rect x="48" y="56" width="704" height="396" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+
+    <!-- Enemy direction at top -->
+    <text x="400" y="92" text-anchor="middle" class="label" fill="#C82828">ENEMY DIRECTION</text>
+    <line x1="400" y1="102" x2="400" y2="148" stroke="#C82828" stroke-width="4" marker-end="url(#arr-red)" />
+
+    <!-- Blue oval with bottom gap -->
+    <!-- Arc starting bottom-right of gap going clockwise around top to bottom-left of gap -->
+    <path d="M 455 348 A 195 92 0 1 0 345 348"
+          fill="#DCEAFF" fill-opacity="0.35" stroke="#1E64C8" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Unit size indicator in BLACK inside the bottom gap -->
+    <circle cx="378" cy="350" r="7" fill="#1A211E" />
+    <circle cx="400" cy="350" r="7" fill="#1A211E" />
+    <circle cx="422" cy="350" r="7" fill="#1A211E" />
+
+    <text x="400" y="264" text-anchor="middle" class="label" fill="#1A211E">1 PL DEFENSIVE POSITION</text>
+    <text x="400" y="288" text-anchor="middle" class="sub">(Oval in affiliation colour: BLUE = Friendly)</text>
+
+    <!-- Callout for gap -->
+    <line x1="400" y1="366" x2="400" y2="396" stroke="#1A211E" stroke-width="2.5" marker-start="url(#arr-ink)" />
+    <text x="400" y="418" text-anchor="middle" class="label">GAP ON SIDE AWAY FROM ENEMY</text>
+    <text x="400" y="438" text-anchor="middle" class="small">Contains unit size indicator (••• Platoon) drawn in BLACK</text>
+  
+</svg>

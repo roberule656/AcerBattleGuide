@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title" fill="#B8860B">YELLOW ON A MAP TRACE = UNKNOWN + CBRN / NBC</text>
+
+    <!-- Left: Unknown -->
+    <rect x="44" y="68" width="332" height="312" rx="12" fill="#FFFFFF" stroke="#B8860B" stroke-width="2.5" />
+    <text x="210" y="106" text-anchor="middle" class="label" fill="#B8860B">UNKNOWN AFFILIATION</text>
+    <path d="M 180 176 C 180 140, 240 140, 240 176 C 276 176, 276 236, 240 236 C 240 272, 180 272, 180 236 C 144 236, 144 176, 180 176 Z"
+          fill="#FFF3B0" stroke="#B8860B" stroke-width="5" />
+    <text x="210" y="324" text-anchor="middle" class="sub">Unknown affiliation frame</text>
+    <text x="210" y="346" text-anchor="middle" class="small">(Yellow quatrefoil)</text>
+
+    <!-- Right: CBRN -->
+    <rect x="424" y="68" width="332" height="312" rx="12" fill="#FFFFFF" stroke="#B8860B" stroke-width="2.5" />
+    <text x="590" y="106" text-anchor="middle" class="label" fill="#B8860B">CBRN / NBC CONTAMINATION</text>
+    <path d="M 505 215 C 500 155, 575 132, 645 154 C 700 170, 704 242, 650 268 C 590 296, 512 275, 505 215 Z"
+          fill="#FFF3B0" stroke="#B8860B" stroke-width="4" stroke-dasharray="10,6" />
+    <polygon points="590,174 624,234 556,234" fill="#FFFFFF" stroke="#1A211E" stroke-width="3" />
+    <text x="590" y="224" text-anchor="middle" class="label">C</text>
+    <text x="590" y="258" text-anchor="middle" class="small" fill="#1A211E">CHEM / BIO / RAD / NUC</text>
+    <text x="590" y="324" text-anchor="middle" class="sub">Contaminated areas &amp; events</text>
+    <text x="590" y="346" text-anchor="middle" class="small">(Chemical, Biological, Radiological, Nuclear)</text>
+
+    <rect x="44" y="398" width="712" height="52" rx="8" fill="#FFF3B0" stroke="#B8860B" stroke-width="1.5" />
+    <text x="400" y="429" text-anchor="middle" class="label" fill="#1A211E">YELLOW = Unknown affiliation frames AND all CBRN/NBC hazards.</text>
+  
+</svg>

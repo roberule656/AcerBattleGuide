@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title">FLOT vs. FEBA GRAPHIC COLOURS</text>
+    <rect x="36" y="58" width="728" height="394" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+
+    <!-- Friendly FEBA (BLACK) -->
+    <path d="M 210 108 Q 245 245, 210 382" fill="none" stroke="#1A211E" stroke-width="5.5" />
+    <text x="210" y="94" text-anchor="middle" class="label">FEBA</text>
+    <text x="210" y="406" text-anchor="middle" class="label">FEBA</text>
+    <text x="118" y="236" text-anchor="middle" class="label">Friendly FEBA</text>
+    <text x="118" y="258" text-anchor="middle" class="sub">Drawn in BLACK</text>
+
+    <!-- FLOT (BLUE) -->
+    <path d="M 382 108 Q 418 245, 382 382" fill="none" stroke="#1E64C8" stroke-width="6" />
+    <text x="382" y="94" text-anchor="middle" class="label" fill="#1E64C8">FLOT</text>
+    <text x="382" y="406" text-anchor="middle" class="label" fill="#1E64C8">FLOT</text>
+    <rect x="278" y="218" width="210" height="58" rx="8" fill="#DCEAFF" stroke="#1E64C8" stroke-width="2" />
+    <text x="383" y="242" text-anchor="middle" class="label" fill="#1E64C8">FLOT = BLUE</text>
+    <text x="383" y="263" text-anchor="middle" class="small">Forward Line of Own Troops</text>
+
+    <!-- Enemy FEBA (RED) -->
+    <path d="M 578 108 Q 545 245, 578 382" fill="none" stroke="#C82828" stroke-width="5.5" />
+    <text x="578" y="94" text-anchor="middle" class="label" fill="#C82828">ENY FEBA</text>
+    <text x="578" y="406" text-anchor="middle" class="label" fill="#C82828">ENY FEBA</text>
+    <text x="676" y="236" text-anchor="middle" class="label" fill="#C82828">Enemy FEBA</text>
+    <text x="676" y="258" text-anchor="middle" class="sub">Drawn in RED</text>
+
+    <text x="400" y="438" text-anchor="middle" class="small">Friendly FEBA = BLACK · Forward Line of Own Troops (FLOT) = BLUE · Enemy FEBA = RED</text>
+  
+</svg>

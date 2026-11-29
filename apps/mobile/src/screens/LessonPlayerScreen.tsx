@@ -11,6 +11,7 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { Exercise } from '@acer/content-schema';
+import { resolveFlashcardAsset } from '../assets/flashcardAssets';
 import type { ExerciseAttemptRecord } from '../db/database';
 import type { RootStackParamList } from '../navigation/types';
 import { useAppStore } from '../store/useAppStore';
@@ -405,6 +406,10 @@ export function LessonPlayerScreen() {
             {(() => {
               const card = currentExercise.payload.cards[cardIndex];
               if (!card) return null;
+              const activeImage = cardFlipped ? card.back_image : card.front_image;
+              const activeImageSource = activeImage
+                ? resolveFlashcardAsset(activeImage.asset_id)
+                : null;
               return (
                 <>
                   <Pressable
@@ -418,9 +423,35 @@ export function LessonPlayerScreen() {
                       CARD {cardIndex + 1} OF {currentExercise.payload.cards.length} ·{' '}
                       {cardFlipped ? 'ANSWER' : 'TAP TO FLIP'}
                     </Text>
+                    {activeImage && activeImageSource ? (
+                      <View
+                        style={[
+                          styles.flashcardImageWrap,
+                          { borderColor: palette.border },
+                        ]}
+                      >
+                        <Image
+                          source={activeImageSource}
+                          style={styles.flashcardImage}
+                          resizeMode="contain"
+                          accessible
+                          accessibilityLabel={activeImage.alt_i18n.en}
+                        />
+                        {activeImage.caption_i18n ? (
+                          <Text style={styles.flashcardImageCaption}>
+                            {activeImage.caption_i18n.en}
+                          </Text>
+                        ) : null}
+                      </View>
+                    ) : null}
                     <Text style={[styles.flashcardText, { color: palette.textPrimary }]}>
                       {cardFlipped ? card.back_i18n.en : card.front_i18n.en}
                     </Text>
+                    {cardFlipped && card.cue_i18n ? (
+                      <Text style={[styles.meta, { color: palette.textSecondary }]}>
+                        Ref: {card.cue_i18n.en}
+                      </Text>
+                    ) : null}
                   </Pressable>
                   <View style={styles.rowButtons}>
                     <Pressable
@@ -1053,6 +1084,25 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     justifyContent: 'center',
     gap: 10,
+  },
+  flashcardImageWrap: {
+    width: '100%',
+    borderRadius: 10,
+    borderWidth: 1,
+    backgroundColor: '#F7F6F1',
+    overflow: 'hidden',
+    padding: 6,
+    gap: 4,
+  },
+  flashcardImage: {
+    width: '100%',
+    height: 215,
+  },
+  flashcardImageCaption: {
+    fontSize: 11,
+    fontWeight: '600',
+    color: '#4E5A54',
+    textAlign: 'center',
   },
   flashcardText: { fontSize: 17, fontWeight: '600', lineHeight: 24 },
   rowButtons: { flexDirection: 'row', gap: 10 },

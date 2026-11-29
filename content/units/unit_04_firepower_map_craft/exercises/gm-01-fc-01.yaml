@@ -25,24 +25,44 @@ payload:
         en: "Cone of Fire"
       back_i18n:
         en: "Group of slightly differing trajectories formed by rounds fired in a burst (due to vibration, ammo variation & atmosphere); vertical dispersion exceeds horizontal dispersion."
+      back_image:
+        asset_id: "gm_cone_of_fire"
+        alt_i18n:
+          en: "Ballistic diagram of the Cone of Fire in side profile and cross-section showing vertical dispersion exceeding horizontal dispersion."
     - card_id: "gm-beaten"
       front_i18n:
         en: "Beaten Zone & Range Effect"
       back_i18n:
         en: "Elliptical (cigar/oval) ground impact pattern (~82% dense effective core). Short range = long & narrow (flat trajectory); long range = shorter & wider (steeper descent). Consult B-GL-385-004/PT-001 for range tables."
+      back_image:
+        asset_id: "gm_beaten_zone_range"
+        alt_i18n:
+          en: "Diagram comparing short-range flat trajectory (long, narrow beaten zone) with long-range steeper descent (shorter, wider beaten zone)."
     - card_id: "gm-slope"
       front_i18n:
         en: "Effect of Terrain Slope on the Beaten Zone"
       back_i18n:
         en: "Firing down a uniform slope matching trajectory ELONGATES the beaten zone (ideal); firing into rising ground or high-to-low across a valley SHORTENS the beaten zone."
+      back_image:
+        asset_id: "gm_beaten_zone_slope"
+        alt_i18n:
+          en: "Diagram comparing a uniform down-slope elongating the beaten zone with rising ground compressing and shortening the beaten zone."
     - card_id: "gm-graze-catch"
       front_i18n:
         en: "First/Last Graze vs. First/Last Catch"
       back_i18n:
         en: "First/Last Graze = nearest and farthest ground impacts; First/Last Catch = nearest and farthest impacts against a standing target."
+      back_image:
+        asset_id: "gm_graze_vs_catch"
+        alt_i18n:
+          en: "Side-profile ballistic diagram illustrating First Catch and Last Catch against standing target silhouettes versus First Graze and Last Graze on the ground."
 grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Understanding how range and terrain slope stretch or compress the beaten zone drives every C6 siting decision. Always consult official B-GL-385-004/PT-001 tables for exact range-by-range beaten-zone dimensions."
-asset_refs: []
+asset_refs:
+  - "gm_cone_of_fire"
+  - "gm_beaten_zone_range"
+  - "gm_beaten_zone_slope"
+  - "gm_graze_vs_catch"
 is_active: true

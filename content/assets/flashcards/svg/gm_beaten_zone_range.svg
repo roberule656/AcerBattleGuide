@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="34" text-anchor="middle" class="title">BEATEN ZONE &amp; RANGE EFFECT</text>
+
+    <!-- Short range -->
+    <rect x="34" y="54" width="732" height="186" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="58" y="82" class="label" fill="#2E5A3E">SHORT RANGE — FLAT TRAJECTORY → LONG &amp; NARROW BEATEN ZONE</text>
+    <line x1="64" y1="192" x2="450" y2="192" stroke="#1A211E" stroke-width="2.5" />
+    <rect x="70" y="176" width="32" height="10" rx="2" fill="#2E5A3E" />
+    <path d="M 102 180 Q 250 144, 434 192 L 296 192 Q 210 162, 102 180 Z" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <line x1="296" y1="208" x2="434" y2="208" stroke="#C82828" stroke-width="2.5" marker-start="url(#arr-red)" marker-end="url(#arr-red)" />
+    <text x="365" y="227" text-anchor="middle" class="small" fill="#C82828">Long ground intersection</text>
+
+    <!-- Top-down oval -->
+    <text x="615" y="114" text-anchor="middle" class="small">Top-Down Footprint</text>
+    <ellipse cx="615" cy="160" rx="116" ry="24" fill="#FADADA" stroke="#C82828" stroke-width="3" />
+    <ellipse cx="615" cy="160" rx="74" ry="14" fill="#C82828" fill-opacity="0.35" stroke="#C82828" stroke-width="1.5" stroke-dasharray="4,3" />
+    <text x="615" y="206" text-anchor="middle" class="small">~82% dense core · Long &amp; Narrow</text>
+
+    <!-- Long range -->
+    <rect x="34" y="258" width="732" height="192" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+    <text x="58" y="286" class="label" fill="#1E64C8">LONG RANGE — STEEPER DESCENT → SHORTER &amp; WIDER BEATEN ZONE</text>
+    <line x1="64" y1="406" x2="450" y2="406" stroke="#1A211E" stroke-width="2.5" />
+    <rect x="70" y="390" width="32" height="10" rx="2" fill="#2E5A3E" />
+    <path d="M 102 394 Q 305 264, 424 406 L 358 406 Q 275 298, 102 394 Z" fill="#FADADA" stroke="#C82828" stroke-width="2" />
+    <line x1="358" y1="422" x2="424" y2="422" stroke="#C82828" stroke-width="2.5" marker-start="url(#arr-red)" marker-end="url(#arr-red)" />
+    <text x="391" y="440" text-anchor="middle" class="small" fill="#C82828">Shorter</text>
+
+    <!-- Top-down oval -->
+    <text x="615" y="318" text-anchor="middle" class="small">Top-Down Footprint</text>
+    <ellipse cx="615" cy="368" rx="68" ry="38" fill="#FADADA" stroke="#C82828" stroke-width="3" />
+    <ellipse cx="615" cy="368" rx="44" ry="23" fill="#C82828" fill-opacity="0.35" stroke="#C82828" stroke-width="1.5" stroke-dasharray="4,3" />
+    <text x="615" y="428" text-anchor="middle" class="small">~82% dense core · Shorter &amp; Wider</text>
+  
+</svg>

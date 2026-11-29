@@ -28,11 +28,19 @@ payload:
         en: "Stand-To Weapon Position"
       back_i18n:
         en: "Each weapon is laid pointing along the centre of its primary arc of fire during Stand-To, with Primary & Secondary arcs converging on the assigned Killing Zone (KZ)."
+      back_image:
+        asset_id: "def_standto_arcs"
+        alt_i18n:
+          en: "Top-down defensive trench diagram showing weapons laid along the centre of their Primary Arcs with Primary and Secondary arcs converging on the Killing Zone."
     - card_id: "def-fc-dims"
       front_i18n:
         en: "Section & Platoon Defensive Dimensions (B-GL-309-003, 7-2-3)"
       back_i18n:
         en: "Section = 4 trenches ~10 m apart; ~150-200 m between sections; Platoon in open country = up to ~300 m frontage x ~100 m depth."
+      back_image:
+        asset_id: "def_platoon_dimensions"
+        alt_i18n:
+          en: "Top-down schematic of platoon defensive dimensions in open country: up to 300 m frontage by 100 m depth, 150-200 m between sections, and 4 trenches 10 m apart per section."
     - card_id: "def-fc-rcards"
       front_i18n:
         en: "Range Card Consolidation Chain"
@@ -42,5 +50,7 @@ grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "Checking arcs at eye/ground level before digging, marking split-locks, and consolidating range cards upward prevent dead-ground gaps across the Killing Zone."
-asset_refs: []
+asset_refs:
+  - "def_standto_arcs"
+  - "def_platoon_dimensions"
 is_active: true

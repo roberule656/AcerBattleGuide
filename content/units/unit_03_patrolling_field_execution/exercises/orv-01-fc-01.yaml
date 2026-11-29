@@ -28,6 +28,10 @@ payload:
         en: "Four Acceptable Platoon ORV Formations (p. 117)"
       back_i18n:
         en: "Circle, Box, Triangle, and Long Halt (Cigar) — with the support element placed at or near 12 o'clock (direction of objective / most likely contact)."
+      back_image:
+        asset_id: "orv_four_formations"
+        alt_i18n:
+          en: "Schematic of the four platoon ORV formations — Circle, Box, Triangle, and Long Halt (Cigar) — each showing the Support Element positioned at 12 o'clock toward the objective."
     - card_id: "orv-fc-triangle"
       front_i18n:
         en: "Triangle Drill Advantage"
@@ -42,5 +46,6 @@ grading_rubric:
   min_self_verified_ratio: 1
 explanation_i18n:
   en: "CAF patrolling doctrine (B-GL-392-004/FP-001 para 82) uses the Five-Point Contingency Plan closing with 'Confirm what I've just said' whenever any element separates from the main body."
-asset_refs: []
+asset_refs:
+  - "orv_four_formations"
 is_active: true

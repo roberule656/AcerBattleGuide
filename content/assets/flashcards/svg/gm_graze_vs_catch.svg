@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; fill: #1A211E; letter-spacing: 0.6px; }
+      .label { font-size: 15px; font-weight: 700; fill: #1A211E; }
+      .sub { font-size: 13px; font-weight: 600; fill: #4E5A54; }
+      .small { font-size: 12px; font-weight: 600; fill: #4E5A54; }
+      .badge { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A211E" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E64C8" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C82828" />
+    </marker>
+    <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2E5A3E" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#F7F6F1" />
+  
+    <text x="400" y="36" text-anchor="middle" class="title">FIRST / LAST CATCH vs. FIRST / LAST GRAZE</text>
+    <rect x="32" y="58" width="736" height="390" rx="12" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="2" />
+
+    <!-- Ground line -->
+    <line x1="56" y1="342" x2="740" y2="342" stroke="#1A211E" stroke-width="3" />
+    <!-- Standing target height dashed reference line -->
+    <line x1="56" y1="274" x2="740" y2="274" stroke="#4E5A54" stroke-width="1.5" stroke-dasharray="7,5" />
+    <text x="726" y="266" text-anchor="end" class="small">Standing Target Height (~1.8 m)</text>
+
+    <!-- MG -->
+    <rect x="64" y="314" width="36" height="12" rx="2" fill="#2E5A3E" />
+    <text x="82" y="364" text-anchor="middle" class="small">GPMG</text>
+
+    <!-- Cone of fire -->
+    <path d="M 100 320 Q 370 112, 650 342 L 455 342 Q 305 186, 100 320 Z" fill="#FADADA" fill-opacity="0.55" />
+    <path d="M 100 320 Q 370 112, 650 342" fill="none" stroke="#C82828" stroke-width="3" />
+    <path d="M 100 320 Q 305 186, 455 342" fill="none" stroke="#C82828" stroke-width="3" />
+
+    <!-- Standing silhouette at First Catch (x ~ 372 where lower edge meets y=274) -->
+    <circle cx="372" cy="283" r="8" fill="#1E64C8" />
+    <rect x="365" y="292" width="14" height="28" rx="3" fill="#1E64C8" />
+    <line x1="369" y1="320" x2="367" y2="342" stroke="#1E64C8" stroke-width="4" />
+    <line x1="375" y1="320" x2="377" y2="342" stroke="#1E64C8" stroke-width="4" />
+
+    <!-- Standing silhouette at Last Catch / Last Graze (x ~ 648) -->
+    <circle cx="648" cy="283" r="8" fill="#1E64C8" />
+    <rect x="641" y="292" width="14" height="28" rx="3" fill="#1E64C8" />
+    <line x1="645" y1="320" x2="643" y2="342" stroke="#1E64C8" stroke-width="4" />
+    <line x1="651" y1="320" x2="653" y2="342" stroke="#1E64C8" stroke-width="4" />
+
+    <!-- First Catch callout -->
+    <circle cx="372" cy="274" r="6" fill="#1E64C8" />
+    <line x1="368" y1="268" x2="255" y2="146" stroke="#1E64C8" stroke-width="2" />
+    <rect x="136" y="102" width="184" height="44" rx="6" fill="#DCEAFF" stroke="#1E64C8" stroke-width="1.5" />
+    <text x="228" y="121" text-anchor="middle" class="label" fill="#1E64C8">FIRST CATCH</text>
+    <text x="228" y="138" text-anchor="middle" class="small">Nearest standing impact</text>
+
+    <!-- First Graze callout -->
+    <circle cx="455" cy="342" r="6" fill="#C82828" />
+    <line x1="455" y1="350" x2="455" y2="380" stroke="#C82828" stroke-width="2" />
+    <text x="455" y="398" text-anchor="middle" class="label" fill="#C82828">FIRST GRAZE</text>
+    <text x="455" y="416" text-anchor="middle" class="small">Nearest ground impact</text>
+
+    <!-- Last Graze / Last Catch callout -->
+    <circle cx="650" cy="342" r="6" fill="#C82828" />
+    <line x1="650" y1="350" x2="650" y2="380" stroke="#C82828" stroke-width="2" />
+    <text x="650" y="398" text-anchor="middle" class="label" fill="#C82828">LAST GRAZE / CATCH</text>
+    <text x="650" y="416" text-anchor="middle" class="small">Farthest ground &amp; target impact</text>
+
+    <!-- Beaten zone bracket -->
+    <line x1="455" y1="342" x2="650" y2="342" stroke="#C82828" stroke-width="7" />
+    <text x="552" y="330" text-anchor="middle" class="small" fill="#C82828">BEATEN ZONE</text>
+  
+</svg>

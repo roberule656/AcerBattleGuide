@@ -1,9 +1,14 @@
-release_id: "2026.11.5-phase2-units-4-5-confirmed"
+release_id: "2026.11.6-flashcard-visuals"
 doctrine_baseline: "CAF Unclassified Study Curriculum — Units 1-5 Confirmed (V-01..V-13 cleared; V-14 CalVer watch only)"
-published_at: "2026-11-27T20:40:00Z"
+published_at: "2026-11-29T15:20:00Z"
 min_app_version: "0.1.0"
 classification_attestation: "unclassified_public"
 changelog_md: |
+  Flashcard Visual Recall Release (2026-11-29):
+  - Added unclassified instructional illustrations for Unit 1 hand-signal flashcards (hs-01, hs-02, hs-03) with zero CAF crests, rank insignia, patches, or CADPAT.
+  - Added crisp tactical/technical diagram plates for visual-heavy flashcard decks across Units 1, 3, 4, and 5 (map symbols/control measures, ORV formations, GPMG ballistics/classes of fire, and defensive siting/dimensions).
+  - Kept text/proword/numeric/procedural flashcard decks clean without unnecessary imagery.
+
   Phase 2 Units 4-5 Full Curriculum Release — Owner Sign-Off Applied (2026-11-27):
   - Stacked Unit 5 (unit_05_recce_and_operations) cleanly onto Unit 4 (unit_04_firepower_map_craft) with temporary Unit 4 DAG stubs removed.
   - Unit 5 adds 5 skill nodes (node-recce, node-hasty-attacks, node-the-defensive, node-deliberate-attacks, node-unit05-capstone), 24 lessons, 52 exercises, and 3 neutral non-sensitive map plates (map_recce_sector_charlie, map_hasty_sector_delta, map_ops_sector_echo) preserving P-04 T.REX Map Server (https://maps.trex-arms.com/) attribution.
