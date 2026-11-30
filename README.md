@@ -24,3 +24,9 @@ npm run build:web
 ## Homeserver Hosting (iPhone Safari over Tailscale)
 
 See [`deploy/homeserver/README.md`](deploy/homeserver/README.md) for ready-to-run Caddy, Docker Compose, and `tailscale serve` instructions with the COOP/COEP headers required by `expo-sqlite` (`wa-sqlite.wasm`).
+
+## License
+
+Copyright (C) 2026 roberule656
+
+This project is free software licensed under the GNU General Public License v3.0 or later (`GPL-3.0-or-later`). See [`LICENSE`](LICENSE) for the full license text.
