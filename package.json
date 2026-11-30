@@ -2,6 +2,7 @@
   "name": "acer-battle-guide",
   "version": "0.1.0",
   "private": true,
+  "license": "GPL-3.0-or-later",
   "description": "AcerBattleGuide — Unofficial offline-first CAF dismounted infantry section & platoon tactics study app",
   "workspaces": [
     "packages/*",
